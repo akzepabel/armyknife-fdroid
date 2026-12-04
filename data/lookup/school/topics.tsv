@@ -1,0 +1,159 @@
+subject	area	id	title	formula	keys
+Mathe	Zahlen & Rechnen	vorzeichen	Vorzeichenregeln	(+a)\cdot(-b)=-ab\qquad(-a)\cdot(-b)=ab	Vorzeichen|negative Zahlen|Minus mal Minus
+Mathe	Zahlen & Rechnen	rechengesetze	Rechengesetze	a+b=b+a\qquad(a+b)+c=a+(b+c)\qquad a\cdot(b+c)=a\cdot b+a\cdot c	Kommutativ|Assoziativ|Distributiv|Vertauschung
+Mathe	Zahlen & Rechnen	vorrang	Punkt vor Strich	a+b\cdot c=a+(b\cdot c)	Vorrang|Punkt vor Strich|Klammer
+Mathe	Zahlen & Rechnen	teilbarkeit	Teilbarkeitsregeln		Teilbarkeit|Quersumme|teilbar
+Mathe	Zahlen & Rechnen	primfaktor	Primfaktorzerlegung	60=2^2\cdot3\cdot5	Primfaktor|Primzahl
+Mathe	Zahlen & Rechnen	ggtkgv	ggT und kgV	\mathrm{ggT}(a,b)\cdot\mathrm{kgV}(a,b)=a\cdot b	ggT|kgV|größte gemeinsame Teiler|kleinste gemeinsame Vielfache|Hauptnenner
+Mathe	Zahlen & Rechnen	kuerzen	Erweitern und Kürzen	\frac{a}{b}=\frac{a\cdot k}{b\cdot k}	Erweitern|Kürzen
+Mathe	Zahlen & Rechnen	bruch	Brüche addieren und subtrahieren	\frac{a}{n}\pm\frac{b}{n}=\frac{a\pm b}{n}	Strichbruch|Brüche addieren|gleichnamig
+Mathe	Zahlen & Rechnen	bruchmal	Brüche multiplizieren und dividieren	\frac{a}{b}\cdot\frac{c}{d}=\frac{a\cdot c}{b\cdot d}\qquad\frac{a}{b}:\frac{c}{d}=\frac{a}{b}\cdot\frac{d}{c}	Punktbruch|Kehrwert|Brüche multiplizieren
+Mathe	Zahlen & Rechnen	gemischt	Gemischte Zahlen	2\tfrac{3}{4}=\frac{11}{4}	Gemischte Zahl|unechte
+Mathe	Zahlen & Rechnen	dezimal	Brüche und Dezimalzahlen	\frac{1}{4}=0{,}25\qquad\frac{1}{3}=0{,}\overline{3}	Dezimal|periodisch|Komma
+Mathe	Zahlen & Rechnen	potenz	Potenzen und Potenzgesetze	a^m\cdot a^n=a^{m+n}\qquad\frac{a^m}{a^n}=a^{m-n}\qquad(a^m)^n=a^{m\cdot n}\qquad a^{-n}=\frac{1}{a^n}	Potenz|Exponent|Hochzahl
+Mathe	Zahlen & Rechnen	wurzel	Wurzeln	\sqrt{a}\cdot\sqrt{b}=\sqrt{a\cdot b}\qquad\sqrt[n]{a}=a^{\frac{1}{n}}	Wurzel|Radikand|Heron
+Mathe	Zahlen & Rechnen	prozent	Prozentrechnung	W=G\cdot\frac{p}{100}	Prozent|Grundwert|Prozentsatz
+Mathe	Zahlen & Rechnen	zinsen	Zinsen und Zinseszins	Z=K\cdot\frac{p}{100}\qquad K_n=K_0\cdot\left(1+\frac{p}{100}\right)^n	Zins|Kapital|Zinseszins
+Mathe	Zahlen & Rechnen	log	Logarithmus	a^x=b\iff x=\log_a b\qquad\log_a(u\cdot v)=\log_a u+\log_a v\qquad\log_a(u^r)=r\cdot\log_a u	Logarithmus|log
+Mathe	Terme & Gleichungen	binom	Binomische Formeln	(a+b)^2=a^2+2ab+b^2\qquad(a-b)^2=a^2-2ab+b^2\qquad(a+b)(a-b)=a^2-b^2	Binomisch
+Mathe	Terme & Gleichungen	ausmult	Ausmultiplizieren und Ausklammern	(a+b)(c+d)=ac+ad+bc+bd\qquad ab+ac=a(b+c)	Ausmultiplizieren|Ausklammern|Klammern auflösen|Faktorisieren
+Mathe	Terme & Gleichungen	lingl	Lineare Gleichungen	a\cdot x+b=c\iff x=\frac{c-b}{a}	Lineare Gleichung|Äquivalenzumformung|Gleichung lösen
+Mathe	Terme & Gleichungen	umstellen	Formeln umstellen	v=\frac{s}{t}\iff s=v\cdot t\iff t=\frac{s}{v}	Umformen|Formel umstellen|nach .* auflösen
+Mathe	Terme & Gleichungen	ungl	Ungleichungen	a<b\iff a+c<b+c\qquad a<b,\;c<0\Rightarrow a\cdot c>b\cdot c	Ungleichung
+Mathe	Terme & Gleichungen	lgs	Lineare Gleichungssysteme	\begin{aligned}a_1x+b_1y&=c_1\\a_2x+b_2y&=c_2\end{aligned}	Gleichungssystem|Einsetzungsverfahren|Gleichsetzungsverfahren|Additionsverfahren
+Mathe	Terme & Gleichungen	quadrat	Quadratische Gleichungen	ax^2+bx+c=0\qquad x_{1/2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}	Quadratische Gleichung|Lösungsformel|Diskriminante|Mitternachtsformel
+Mathe	Terme & Gleichungen	biquad	Biquadratische Gleichungen	ax^4+bx^2+c=0\quad\text{mit }z=x^2	Biquadratisch|Substitution
+Mathe	Terme & Gleichungen	bruchgl	Bruchgleichungen	\frac{a}{x}=b\iff x=\frac{a}{b}\quad(x\neq0)	Bruchgleichung|Bruchterm|Definitionsmenge
+Mathe	Terme & Gleichungen	expgl	Exponentialgleichungen	a^x=b\iff x=\frac{\lg b}{\lg a}	Exponentialgleichung
+Mathe	Funktionen	linfkt	Lineare Funktionen	y=mx+t\qquad m=\frac{y_2-y_1}{x_2-x_1}	Lineare Funktion|Steigung|Achsenabschnitt|Gerade
+Mathe	Funktionen	nullst	Nullstellen und Schnittpunkte	f(x)=0\qquad f(x)=g(x)	Nullstelle|Schnittpunkt
+Mathe	Funktionen	quadfkt	Quadratische Funktionen und Scheitelpunktform	y=ax^2+bx+c\qquad y=a(x-d)^2+e\quad S(d\,|\,e)	Quadratische Funktion|Scheitel|Parabel|quadratische Ergänzung
+Mathe	Funktionen	potfkt	Potenzfunktionen	f(x)=a\cdot x^n	Potenzfunktion
+Mathe	Funktionen	expfkt	Exponentialfunktionen	f(x)=b\cdot a^x	Exponentialfunktion|exponentiell|Wachstum|Zerfall
+Mathe	Funktionen	trigfkt	Sinusfunktion mit Parametern	f(x)=a\cdot\sin(b\cdot(x-c))+d\qquad T=\frac{2\pi}{b}	Sinusfunktion|Periode|Amplitude
+Mathe	Funktionen	umkehr	Umkehrfunktion	y=f(x)\iff x=f^{-1}(y)	Umkehrfunktion
+Mathe	Funktionen	elnfkt	e-Funktion und natürlicher Logarithmus	(e^x)'=e^x\qquad\ln(e^x)=x\qquad(\ln x)'=\frac{1}{x}	e-Funktion|natürliche Logarithmus|Eulersche Zahl|ln
+Mathe	Geometrie	winkel	Winkel an Geraden	\alpha+\beta=180^\circ\ \text{(Nebenwinkel)}	Nebenwinkel|Scheitelwinkel|Stufenwinkel|Wechselwinkel
+Mathe	Geometrie	innenwinkel	Innenwinkelsumme	\text{Dreieck: }\alpha+\beta+\gamma=180^\circ\qquad\text{Viereck: }360^\circ\qquad n\text{-Eck: }(n-2)\cdot180^\circ	Innenwinkel|Winkelsumme
+Mathe	Geometrie	rechteck	Rechteck und Quadrat	A=a\cdot b\qquad u=2a+2b\qquad A=a^2	Rechteck|Quadrat
+Mathe	Geometrie	vierecke	Parallelogramm, Dreieck, Trapez	A=g\cdot h\qquad A=\frac{1}{2}g\cdot h\qquad A=\frac{a+c}{2}\cdot h	Parallelogramm|Trapez|Dreiecksfläche|Fläche des Dreiecks
+Mathe	Geometrie	kreis	Kreis	u=2\pi r\qquad A=\pi r^2	Kreis|Umfang|Kreisfläche|Kreissektor
+Mathe	Geometrie	pythagoras	Satz des Pythagoras	a^2+b^2=c^2	Pythagoras|Kathete|Hypotenuse
+Mathe	Geometrie	thales	Satz des Thales	C\text{ auf dem Kreis über }[AB]\iff\gamma=\angle ACB=90^\circ	Thales|Thaleskreis
+Mathe	Geometrie	strahlen	Strahlensätze	\frac{\overline{ZA'}}{\overline{ZA}}=\frac{\overline{ZB'}}{\overline{ZB}}=\frac{\overline{A'B'}}{\overline{AB}}	Strahlensatz|Ähnlichkeit|zentrische Streckung
+Mathe	Geometrie	trig	Sinus, Kosinus, Tangens	\sin\alpha=\frac{\text{Gegenkathete}}{\text{Hypotenuse}}\qquad\cos\alpha=\frac{\text{Ankathete}}{\text{Hypotenuse}}\qquad\tan\alpha=\frac{\text{Gegenkathete}}{\text{Ankathete}}	Sinus|Kosinus|Tangens|Gegenkathete|Ankathete
+Mathe	Geometrie	sinsatz	Sinussatz und Kosinussatz	\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}\qquad c^2=a^2+b^2-2ab\cos\gamma	Sinussatz|Kosinussatz|Cosinussatz
+Mathe	Geometrie	bogen	Bogenmaß	x=\frac{\alpha}{180^\circ}\cdot\pi	Bogenmaß|Radiant
+Mathe	Geometrie	quader	Quader und Würfel	V=a\cdot b\cdot c\qquad O=2(ab+ac+bc)	Quader|Würfel|Volumen|Oberfläche
+Mathe	Geometrie	prisma	Prisma und Zylinder	V=G\cdot h\qquad V_{\text{Zyl}}=\pi r^2h\qquad O_{\text{Zyl}}=2\pi r^2+2\pi rh	Prisma|Zylinder|Mantel
+Mathe	Geometrie	pyramide	Pyramide und Kegel	V=\frac{1}{3}G\cdot h\qquad V_{\text{Kegel}}=\frac{1}{3}\pi r^2h	Pyramide|Kegel
+Mathe	Geometrie	kugel	Kugel	V=\frac{4}{3}\pi r^3\qquad O=4\pi r^2	Kugel
+Mathe	Daten & Zufall	haeufig	Absolute und relative Häufigkeit	h=\frac{H}{n}	Häufigkeit
+Mathe	Daten & Zufall	mittel	Mittelwert, Median, Spannweite	\bar{x}=\frac{x_1+x_2+\dots+x_n}{n}	Mittelwert|Durchschnitt|arithmetisches Mittel|Median|Spannweite|Quartil|Boxplot
+Mathe	Daten & Zufall	laplace	Laplace-Wahrscheinlichkeit	P(E)=\frac{|E|}{|\Omega|}	Laplace|Wahrscheinlichkeit|Zufallsexperiment|Ergebnisraum
+Mathe	Daten & Zufall	pfad	Baumdiagramm und Pfadregeln	P=p_1\cdot p_2\qquad P(E)=P_1+P_2	Baumdiagramm|Pfadregel|Pfad
+Mathe	Daten & Zufall	vierfeld	Vierfeldertafel und bedingte Wahrscheinlichkeit	P_A(B)=\frac{P(A\cap B)}{P(A)}	Vierfeldertafel|bedingte Wahrscheinlichkeit|Bayes
+Mathe	Daten & Zufall	unabh	Stochastische Unabhängigkeit	P(A\cap B)=P(A)\cdot P(B)	unabhängig|Unabhängigkeit
+Mathe	Daten & Zufall	kombi	Binomialkoeffizient	\binom{n}{k}=\frac{n!}{k!\,(n-k)!}	Binomialkoeffizient|Fakultät|Kombinatorik
+Mathe	Daten & Zufall	binvert	Binomialverteilung	P(X=k)=\binom{n}{k}p^k(1-p)^{n-k}	Binomialverteilung|Bernoulli
+Mathe	Daten & Zufall	erwart	Erwartungswert, Varianz, Standardabweichung	E(X)=\sum x_i\cdot P(X=x_i)\qquad\mu=n\cdot p\qquad\sigma=\sqrt{n\cdot p\cdot(1-p)}	Erwartungswert|Varianz|Standardabweichung
+Mathe	Daten & Zufall	sigma	Sigma-Regeln	P(\mu-\sigma\le X\le\mu+\sigma)\approx68{,}3\,\%	Sigma-Regel|Normalverteilung
+Mathe	Daten & Zufall	test	Signifikanztest: Fehler 1. und 2. Art	\alpha=P(\text{Fehler 1. Art})\qquad\beta=P(\text{Fehler 2. Art})	Signifikanz|Hypothese|Fehler 1. Art|Testen
+Mathe	Analysis	diffq	Differenzenquotient und Ableitung	m=\frac{f(x_2)-f(x_1)}{x_2-x_1}\qquad f'(x_0)=\lim_{h\to0}\frac{f(x_0+h)-f(x_0)}{h}	Differenzenquotient|Differentialquotient|Ableitung|mittlere Änderungsrate
+Mathe	Analysis	ableitregeln	Ableitungsregeln	(x^n)'=n\cdot x^{n-1}\qquad(c\cdot f)'=c\cdot f'\qquad(f+g)'=f'+g'	Potenzregel|Faktorregel|Summenregel|Ableitungsregel
+Mathe	Analysis	produktregel	Produkt-, Quotienten- und Kettenregel	(u\cdot v)'=u'v+uv'\qquad\left(\frac{u}{v}\right)'=\frac{u'v-uv'}{v^2}\qquad(u(v(x)))'=u'(v(x))\cdot v'(x)	Produktregel|Quotientenregel|Kettenregel
+Mathe	Analysis	tangente	Tangente	t(x)=f'(x_0)\cdot(x-x_0)+f(x_0)	Tangente
+Mathe	Analysis	kurven	Kurvendiskussion	f'(x)=0\ \text{(Extremstelle)}\qquad f''(x)=0\ \text{(Wendestelle)}	Kurvendiskussion|Extremstelle|Extrempunkt|Hochpunkt|Wendepunkt|Monotonie
+Mathe	Analysis	newton	Newton-Verfahren	x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}	Newton
+Mathe	Analysis	extrem	Extremwertprobleme	A'(x)=0	Extremwertproblem|Optimierung
+Mathe	Analysis	stamm	Stammfunktion und Integral	\int x^n\,dx=\frac{x^{n+1}}{n+1}+C\qquad\int_a^b f(x)\,dx=F(b)-F(a)	Stammfunktion|Integral|Hauptsatz|Integrationsregel
+Mathe	Analysis	rotation	Rotationskörper	V=\pi\int_a^b\big(f(x)\big)^2\,dx	Rotationskörper|Rotationsvolumen
+Mathe	Vektoren	vektor	Vektoren und Betrag	\overrightarrow{AB}=\vec{B}-\vec{A}\qquad|\vec{a}|=\sqrt{a_1^2+a_2^2+a_3^2}	Vektor|Betrag|Länge eines Vektors
+Mathe	Vektoren	skalar	Skalarprodukt	\vec{a}\circ\vec{b}=a_1b_1+a_2b_2+a_3b_3\qquad\cos\varphi=\frac{\vec{a}\circ\vec{b}}{|\vec{a}|\cdot|\vec{b}|}	Skalarprodukt|Winkel zwischen
+Mathe	Vektoren	kreuz	Vektorprodukt	\vec{a}\times\vec{b}=\begin{pmatrix}a_2b_3-a_3b_2\\a_3b_1-a_1b_3\\a_1b_2-a_2b_1\end{pmatrix}	Vektorprodukt|Kreuzprodukt
+Mathe	Vektoren	gerade	Geraden und Ebenen	g:\vec{X}=\vec{A}+\lambda\cdot\vec{u}\qquad E:\vec{n}\circ(\vec{X}-\vec{A})=0	Geradengleichung|Ebenengleichung|Parameterform|Normalenform|Normalform
+Mathe	Vektoren	abstand	Abstand Punkt–Ebene	d=\frac{|\vec{n}\circ(\vec{P}-\vec{A})|}{|\vec{n}|}	Abstand|Hessesche|HNF
+Mathe	Vektoren	kugelgl	Kugelgleichung	(\vec{X}-\vec{M})^2=r^2	Kugelgleichung
+Physik	Mechanik	geschw	Geschwindigkeit	v=\frac{s}{t}	Geschwindigkeit
+Physik	Mechanik	beschl	Beschleunigung	a=\frac{\Delta v}{\Delta t}	Beschleunigung
+Physik	Mechanik	gleichbeschl	Gleichmäßig beschleunigte Bewegung	s=\frac{1}{2}at^2+v_0t\qquad v=a\cdot t+v_0	gleichmäßig beschleunigt|Bewegungsgleichung|Zeit-Ort|Weg-Zeit
+Physik	Mechanik	fall	Freier Fall	s=\frac{1}{2}g\,t^2\qquad v=g\cdot t	Freier Fall|Fallbeschleunigung
+Physik	Mechanik	wurf	Waagrechter Wurf	x=v_0\,t\qquad y=-\frac{1}{2}g\,t^2	Waagrechter Wurf|horizontaler Wurf|Wurf
+Physik	Mechanik	dichte	Dichte	\rho=\frac{m}{V}	Dichte
+Physik	Mechanik	gewicht	Gewichtskraft	F_G=m\cdot g	Gewichtskraft|Ortsfaktor|Gewicht
+Physik	Mechanik	hooke	Hookesches Gesetz	F=D\cdot s	Hooke|Federkonstante|Federhärte
+Physik	Mechanik	newton2	Kraft und Masse (2. Newtonsches Gesetz)	F=m\cdot a	Newtonsche Gesetz|newtonsche Gesetz|Grundgleichung|Trägheit|Wechselwirkung
+Physik	Mechanik	kraefte	Kräfte addieren und zerlegen	F_{\text{res}}=\sqrt{F_1^2+F_2^2}\ \ (\perp)\qquad F_H=F_G\cdot\sin\alpha	Kräfteaddition|Kräfteparallelogramm|resultierende Kraft|schiefe Ebene|Zerlegung
+Physik	Mechanik	impuls	Impuls und Impulserhaltung	p=m\cdot v\qquad m_1v_1+m_2v_2=m_1v_1'+m_2v_2'	Impuls|Stoß
+Physik	Mechanik	kreisbew	Kreisbewegung und Zentripetalkraft	\omega=\frac{2\pi}{T}\qquad v=\omega\cdot r\qquad F_Z=\frac{m\,v^2}{r}	Kreisbewegung|Zentripetal|Winkelgeschwindigkeit|Umlaufdauer
+Physik	Mechanik	gravitation	Gravitationsgesetz	F=G\cdot\frac{m_1\cdot m_2}{r^2}	Gravitation|Gravitationsgesetz
+Physik	Mechanik	kepler	Keplersche Gesetze	\frac{T_1^2}{T_2^2}=\frac{a_1^3}{a_2^3}	Kepler
+Physik	Mechanik	druck	Druck	p=\frac{F}{A}	Druck|Pascal
+Physik	Mechanik	schweredruck	Schweredruck und Auftrieb	p=\rho\cdot g\cdot h\qquad F_A=\rho_{\text{Fl}}\cdot g\cdot V	Schweredruck|Auftrieb|Archimedes|Wasserdruck
+Physik	Energie	arbeit	Arbeit	W=F\cdot s	Arbeit
+Physik	Energie	energie	Höhenenergie und kinetische Energie	E_{\text{pot}}=m\cdot g\cdot h\qquad E_{\text{kin}}=\frac{1}{2}m\,v^2	Lageenergie|Höhenenergie|potentielle Energie|kinetische Energie|Bewegungsenergie|Energieerhaltung|Spannenergie
+Physik	Energie	leistung	Leistung	P=\frac{W}{t}=\frac{E}{t}	Leistung
+Physik	Energie	wirkung	Wirkungsgrad	\eta=\frac{E_{\text{nutz}}}{E_{\text{zu}}}	Wirkungsgrad
+Physik	Wärme	waerme	Wärmekapazität	Q=c\cdot m\cdot\Delta\vartheta	Wärmekapazität|spezifische Wärme|Wärmemenge|Kalorimetrie
+Physik	Wärme	gas	Gasgesetze und absolute Temperatur	\frac{p\cdot V}{T}=\text{konst.}\qquad T=\vartheta+273{,}15\,\mathrm{K}	Gasgesetz|Boyle|absolute Temperatur|Kelvin|ideales Gas|Teilchenenergie
+Physik	Elektrizität	strom	Stromstärke und Ladung	I=\frac{Q}{t}	Stromstärke|Ladung|Ampere
+Physik	Elektrizität	ohm	Widerstand und Ohmsches Gesetz	R=\frac{U}{I}	Ohm|Widerstand
+Physik	Elektrizität	schaltung	Reihen- und Parallelschaltung	R=R_1+R_2\qquad\frac{1}{R}=\frac{1}{R_1}+\frac{1}{R_2}	Reihenschaltung|Parallelschaltung|Kirchhoff
+Physik	Elektrizität	eleistung	Elektrische Leistung und Energie	P=U\cdot I\qquad E=U\cdot I\cdot t	elektrische Leistung|elektrische Energie|Kilowattstunde
+Physik	Elektrizität	trafo	Transformator	\frac{U_1}{U_2}=\frac{N_1}{N_2}\qquad\frac{I_1}{I_2}=\frac{N_2}{N_1}	Transformator|Trafo
+Physik	Elektrizität	efeld	Elektrisches Feld	E=\frac{F}{q}\qquad E=\frac{U}{d}	elektrische Feldstärke|elektrisches Feld|Feldstärke|Plattenkondensator|Potential
+Physik	Elektrizität	coulomb	Coulombsches Gesetz	F=\frac{1}{4\pi\varepsilon_0}\cdot\frac{Q_1\cdot Q_2}{r^2}	Coulomb
+Physik	Elektrizität	kondensator	Kondensator	C=\frac{Q}{U}\qquad C=\varepsilon_0\varepsilon_r\frac{A}{d}\qquad E=\frac{1}{2}CU^2	Kondensator|Kapazität|Dielektrizität|Permittivität
+Physik	Elektrizität	bfeld	Magnetische Flussdichte und Lorentzkraft	F=q\cdot v\cdot B\qquad F=I\cdot l\cdot B	Lorentzkraft|Flussdichte|Magnetfeld|magnetische Feld
+Physik	Elektrizität	teilchenb	Geladene Teilchen in Feldern	r=\frac{m\cdot v}{q\cdot B}\qquad v=\frac{E}{B}	Kreisbahn|Wien-Filter|Geschwindigkeitsfilter|Massenspektrometer|Fadenstrahl|spezifische Ladung|Hall
+Physik	Elektrizität	induktion	Induktion	U_{\text{ind}}=-N\cdot\frac{\Delta\Phi}{\Delta t}\qquad\Phi=B\cdot A	Induktion|magnetischer Fluss|Lenz
+Physik	Elektrizität	spule	Spule und Selbstinduktion	L=\mu_0\mu_r\frac{N^2A}{l}\qquad U=-L\cdot\frac{\Delta I}{\Delta t}	Selbstinduktion|Induktivität|Spule|RL
+Physik	Elektrizität	rcglied	Auf- und Entladen eines Kondensators	U(t)=U_0\cdot e^{-\frac{t}{RC}}\qquad\tau=R\cdot C	RC|Entladung|Aufladung|Zeitkonstante
+Physik	Elektrizität	wechsel	Wechselstromwiderstände	X_L=\omega L\qquad X_C=\frac{1}{\omega C}	Wechselstrom|Blindwiderstand|Zeigerdiagramm|Impedanz
+Physik	Optik	brechung	Brechung	n_1\cdot\sin\alpha=n_2\cdot\sin\beta	Brechung|Brechungsgesetz|Brechzahl|Brechungsindex|Snellius
+Physik	Optik	linse	Linsengleichung	\frac{1}{f}=\frac{1}{g}+\frac{1}{b}\qquad\frac{B}{G}=\frac{b}{g}	Linse|Brennweite|Abbildung
+Physik	Schwingungen und Wellen	schwingung	Harmonische Schwingung	y(t)=\hat{y}\cdot\sin(\omega t)\qquad T=2\pi\sqrt{\frac{m}{D}}	Schwingung|Federpendel|Fadenpendel|Pendel|Periodendauer|Resonanz|gedämpft
+Physik	Schwingungen und Wellen	lc	Elektromagnetischer Schwingkreis	T=2\pi\sqrt{L\cdot C}	Schwingkreis|Thomson
+Physik	Schwingungen und Wellen	welle	Wellen	c=\lambda\cdot f\qquad y(x,t)=\hat{y}\sin\left(2\pi\left(\frac{t}{T}-\frac{x}{\lambda}\right)\right)	Welle|Wellenlänge|Ausbreitungsgeschwindigkeit|Frequenz
+Physik	Schwingungen und Wellen	interferenz	Interferenz am Doppelspalt und Gitter	\Delta s=k\cdot\lambda\qquad\frac{d\cdot a_k}{e}=k\cdot\lambda\qquad d\cdot\sin\alpha_k=k\cdot\lambda	Interferenz|Doppelspalt|Gitter|Gangunterschied|Einfachspalt|Beugung
+Physik	Schwingungen und Wellen	bragg	Bragg-Reflexion	2d\cdot\sin\vartheta=k\cdot\lambda	Bragg
+Physik	Schwingungen und Wellen	doppler	Doppler-Effekt	f'=f\cdot\frac{c}{c\mp v}	Doppler
+Physik	Schwingungen und Wellen	schall	Schallpegel	L=10\cdot\lg\frac{I}{I_0}\,\mathrm{dB}	Schallpegel|Schallintensität|Dezibel|Lautstärke
+Physik	Atom- und Kernphysik	kern	Atomkern	A=Z+N	Nukleon|Massenzahl|Kernladungszahl|Isotop|Atomkern
+Physik	Atom- und Kernphysik	zerfall	Zerfallsgesetz und Halbwertszeit	N(t)=N_0\cdot\left(\frac{1}{2}\right)^{\frac{t}{T_{1/2}}}\qquad A=\lambda\cdot N	Halbwertszeit|Zerfallsgesetz|Aktivität|radioaktiv|C14|Radiokarbon
+Physik	Atom- und Kernphysik	dosis	Energiedosis und Äquivalentdosis	D=\frac{E}{m}\qquad H=w_R\cdot D	Energiedosis|Äquivalentdosis|Sievert|Gray
+Physik	Atom- und Kernphysik	masse	Massendefekt und Bindungsenergie	E=m\cdot c^2\qquad E_B=\Delta m\cdot c^2	Massendefekt|Bindungsenergie|Äquivalenz von Masse und Energie|Kernreaktion|Kernspaltung|Kernfusion
+Physik	Quanten	photon	Photonen und Photoeffekt	E=h\cdot f\qquad h\cdot f=W_A+E_{\text{kin}}	Photon|Photoeffekt|Lichtquant|Plancksche|Wirkungsquantum|Austrittsarbeit
+Physik	Quanten	debroglie	Materiewellen	\lambda=\frac{h}{p}=\frac{h}{m\cdot v}	de Broglie|Materiewelle|Elektronenbeugung
+Physik	Quanten	unschaerfe	Unschärferelation	\Delta x\cdot\Delta p\geq\frac{h}{4\pi}	Unschärfe|Unbestimmtheit|Heisenberg
+Physik	Quanten	topf	Potentialtopf	E_n=\frac{h^2}{8mL^2}\cdot n^2	Potentialtopf|Potenzialtopf
+Physik	Quanten	wasserstoff	Energieniveaus des Wasserstoffatoms	E_n=-13{,}6\,\mathrm{eV}\cdot\frac{1}{n^2}	Wasserstoff|Bohr|Energieniveau|Spektrallinie|Franck-Hertz|Moseley|Röntgen
+Physik	Astrophysik	parallaxe	Parallaxe und Entfernung	r=\frac{1}{p}\ \text{(r in pc, p in Bogensekunden)}\qquad 1\,\mathrm{pc}=3{,}26\,\mathrm{Lj}	Parallaxe|Astronomische Einheit|Parsec|Lichtjahr|Entfernung|Cepheiden|Hubble
+Physik	Astrophysik	helligkeit	Scheinbare und absolute Helligkeit	m-M=5\cdot\lg\frac{r}{10\,\mathrm{pc}}\qquad m_1-m_2=-2{,}5\cdot\lg\frac{E_1}{E_2}	Helligkeit|Magnitude|Leuchtkraft
+Physik	Astrophysik	strahlung	Strahlungsgesetze	L=4\pi R^2\,\sigma\,T^4\qquad\lambda_{\max}\cdot T=2{,}898\cdot10^{-3}\,\mathrm{m\,K}	Stefan-Boltzmann|Wien|schwarzer Körper|Oberflächentemperatur
+Physik	Astrophysik	umlauf	Siderische und synodische Umlaufdauer	\frac{1}{T_{\text{syn}}}=\frac{1}{T_{\text{Erde}}}-\frac{1}{T_{\text{sid}}}\ \text{(äußere Planeten)}	synodisch|siderisch|Umlaufzeit
+Physik	Astrophysik	cepheiden	Cepheiden und Perioden-Leuchtkraft-Beziehung	M=-1{,}84-2{,}24\cdot\lg\frac{P}{1\,\mathrm{d}}	cepheid
+Physik	Astrophysik	hubble	Hubble-Gesetz	v=H_0\cdot r	hubble
+Physik	Astrophysik	bahn	Umlaufzeit, Bahn- und Fluchtgeschwindigkeit	T^2=\frac{4\pi^2}{G\cdot M}\cdot r^3\qquad v=\sqrt{\frac{G\cdot M}{r}}\qquad v_F=\sqrt{\frac{2G\cdot M}{r}}	satellite
+Physik	Astrophysik	masse2	Massenbestimmung bei Doppelsternen	T^2\cdot G\cdot(m_1+m_2)=4\pi^2\cdot a^3\qquad m_1\cdot a_1=m_2\cdot a_2	binary
+Chemie	Stoffmenge	stoffmenge	Stoffmenge und molare Masse	n=\frac{m}{M}\qquad N=n\cdot N_A	Stoffmenge|molare Masse|Mol|Avogadro|Teilchenzahl|Atommasse
+Chemie	Stoffmenge	molvol	Molares Volumen	V=n\cdot V_m\qquad V_m\approx22{,}4\,\tfrac{\mathrm{L}}{\mathrm{mol}}\ \text{(0 °C, 1013 hPa)}	Molares Volumen|Molvolumen|Gasvolumen
+Chemie	Stoffmenge	formel	Verhältnisformel und Molekülformel	\mathrm{N(A)}:\mathrm{N(B)}=\frac{m(A)}{M(A)}:\frac{m(B)}{M(B)}	Verhältnisformel|Molekülformel|Summenformel|Formel ermitteln
+Chemie	Reaktionen	gleichung	Reaktionsgleichungen aufstellen	2\,\mathrm{H_2}+\mathrm{O_2}\longrightarrow2\,\mathrm{H_2O}	Reaktionsgleichung|ausgleichen|Koeffizient|Erhaltung der Masse
+Chemie	Reaktionen	stoffumsatz	Stöchiometrisches Rechnen	\frac{n(A)}{n(B)}=\frac{\nu(A)}{\nu(B)}\qquad m(B)=\frac{\nu(B)}{\nu(A)}\cdot\frac{m(A)}{M(A)}\cdot M(B)	Chemisches Rechnen|Stöchiometrie|Stoffumsatz|Massenberechnung
+Chemie	Reaktionen	oxzahl	Oxidationszahlen und Redoxgleichungen	\mathrm{\overset{+1}{H}_2\overset{-2}{O}}	Oxidationszahl|Redox|Oxidation|Reduktion|Elektronenübergang|Ionenladung|Ionen
+Chemie	Lösungen	konz	Konzentration	c=\frac{n}{V}\qquad w=\frac{m(\text{Stoff})}{m(\text{Lösung})}	Konzentration|Stoffmengenkonzentration|Massenanteil|Molarität
+Chemie	Säuren und Basen	ph	pH-Wert und pOH-Wert	\mathrm{pH}=-\lg\frac{c(\mathrm{H_3O^+})}{\mathrm{mol/L}}\qquad\mathrm{pH}+\mathrm{pOH}=14	pH|pOH|Ionenprodukt|Autoprotolyse
+Chemie	Säuren und Basen	titration	Neutralisation und Titration	c(\text{Säure})\cdot V(\text{Säure})=c(\text{Base})\cdot V(\text{Base})	Neutralisation|Titration|Äquivalenzpunkt|Maßlösung|Halbtitration
+Chemie	Säuren und Basen	pks	Säurestärke (Ks, pKs)	K_S=\frac{c(\mathrm{H_3O^+})\cdot c(\mathrm{A^-})}{c(\mathrm{HA})}\qquad\mathrm{p}K_S=-\lg K_S	Säurekonstante|pKs|Säurestärke|Basenkonstante|pKb
+Chemie	Säuren und Basen	puffer	Puffer und Henderson-Hasselbalch	\mathrm{pH}=\mathrm{p}K_S+\lg\frac{c(\mathrm{A^-})}{c(\mathrm{HA})}	Puffer|Henderson
+Chemie	Gleichgewicht	mwg	Massenwirkungsgesetz	K_c=\frac{c^c(\mathrm{C})\cdot c^d(\mathrm{D})}{c^a(\mathrm{A})\cdot c^b(\mathrm{B})}	Massenwirkungsgesetz|Gleichgewicht|Le Chatelier|Gleichgewichtskonstante
+Chemie	Gleichgewicht	lp	Löslichkeitsprodukt	K_L=c(\mathrm{A^+})\cdot c(\mathrm{B^-})	Löslichkeitsprodukt
+Chemie	Gleichgewicht	rgt	Reaktionsgeschwindigkeit und RGT-Regel	v=\frac{\Delta c}{\Delta t}	Reaktionsgeschwindigkeit|RGT|Katalysator|Aktivierungsenergie
+Chemie	Energetik	enthalpie	Reaktionsenthalpie und Satz von Hess	\Delta_rH=\sum\Delta_fH(\text{Produkte})-\sum\Delta_fH(\text{Edukte})	Enthalpie|Hess|exotherm|endotherm|Bildungsenthalpie|Reaktionswärme|Kalorimetrie|Hauptsatz
+Chemie	Energetik	gibbs	Freie Enthalpie und Entropie	\Delta G=\Delta H-T\cdot\Delta S	Gibbs|freie Enthalpie|Entropie
+Chemie	Elektrochemie	spannung	Standardpotential und Spannungsreihe	\Delta E=E(\text{Kathode})-E(\text{Anode})	Spannungsreihe|Standardpotential|Redoxpotential|galvanisch|Daniell|Korrosion|Akkumulator|Batterie|Brennstoffzelle
+Chemie	Elektrochemie	nernst	Nernst-Gleichung	E=E^0+\frac{0{,}059\,\mathrm{V}}{z}\cdot\lg\frac{c(\text{Ox})}{c(\text{Red})}	Nernst|Konzentrationszelle
+Chemie	Elektrochemie	faraday	Elektrolyse und Faraday-Gesetz	Q=n\cdot z\cdot F\qquad Q=I\cdot t	Elektrolyse|Faraday|Zersetzungsspannung|Überspannung|Überpotential
+Chemie	Analytik	beer	Lambert-Beer-Gesetz	E=\varepsilon\cdot c\cdot d	Lambert|Extinktion|Photometrie
+Chemie	Analytik	rf	Rf-Wert	R_f=\frac{\text{Laufstrecke der Substanz}}{\text{Laufstrecke des Laufmittels}}	Rf-Wert|Chromatographie|Chromatografie

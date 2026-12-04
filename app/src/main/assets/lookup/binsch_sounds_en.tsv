@@ -1,0 +1,35 @@
+note					Sound signals, except the bell strokes, are one blast or several blasts in succession, with these characteristics: – short blast: a blast of about one second; – long blast: a blast of about four seconds. The interval between two successive blasts is about one second. The signal “series of very short blasts”, however, is a series of at least six blasts of about a quarter of a second each, with intervals of the same length. A group of bell strokes must last about four seconds. It may be replaced by strokes of metal on metal of the same length.			
+A	General signals			L	1 long blast	Attention		
+A	General signals			S	1 short blast	I am altering course to starboard		
+A	General signals			SS	2 short blasts	I am altering course to port		
+A	General signals			SSS	3 short blasts	My engines are going astern		
+A	General signals			SSSS	4 short blasts	I am unable to manoeuvre		
+A	General signals			V	Series of very short blasts	Danger of collision		
+A	General signals			L*	Repeated long blasts	Distress signal		§ 4.04 no. 1
+A	General signals			B	Group of bell strokes	Distress signal		§ 4.04 no. 1
+A	General signals			SL*	At least 15 minutes of uninterrupted repetition of alternately a short and a long blast, together with the light signal under § 4.01 no. 2	Keep-away signal		§ 8.09 no. 2 with no. 1
+B	Meeting signals	Passing on the port side requested	Normal case	S	1 short blast	I want to pass on the port side	by the upstream vessel	§ 6.04 no. 4 (a)
+B	Meeting signals	Passing on the port side requested	Normal case	S	1 short blast	Agreed, pass on the port side	by the downstream vessel	§ 6.04 no. 5
+B	Meeting signals	Passing on the port side requested	Deviation	SS	2 short blasts	Not agreed, pass on the starboard side	by the downstream vessel	§ 6.05 no. 2 (b)
+B	Meeting signals	Passing on the port side requested	Deviation	SS	2 short blasts	Agreed, I will pass on the starboard side	by the upstream vessel	§ 6.05 no. 3 (b)
+B	Meeting signals	Passing on the starboard side requested	Normal case	SS	2 short blasts	I want to pass on the starboard side	by the upstream vessel	§ 6.04 no. 4 (b)
+B	Meeting signals	Passing on the starboard side requested	Normal case	SS	2 short blasts	Agreed, pass on the starboard side	by the downstream vessel	§ 6.04 no. 5
+B	Meeting signals	Passing on the starboard side requested	Deviation	S	1 short blast	Not agreed, pass on the port side	by the downstream vessel	§ 6.05 no. 2 (a)
+B	Meeting signals	Passing on the starboard side requested	Deviation	S	1 short blast	Agreed, I will pass on the port side	by the upstream vessel	§ 6.05 no. 3 (a)
+C	Overtaking signals	Overtaking on the port side of the vessel ahead requested		LLSS	2 long blasts, 2 short blasts	I want to overtake on your port side	by the overtaking vessel	§ 6.10 no. 2 (a)
+C	Overtaking signals	Overtaking on the port side of the vessel ahead requested	Normal case		No signal	Agreed, you may overtake on my port side	by the vessel ahead	§ 6.10 no. 3
+C	Overtaking signals	Overtaking on the port side of the vessel ahead requested	Deviation	SS	2 short blasts	Not agreed, overtake on my starboard side	by the vessel ahead	§ 6.10 no. 4 sentence 1 (b)
+C	Overtaking signals	Overtaking on the port side of the vessel ahead requested	Deviation	S	1 short blast	Agreed, I will overtake on your starboard side	by the overtaking vessel	§ 6.10 no. 4 sentence 2 (b)
+C	Overtaking signals	Overtaking on the starboard side of the vessel ahead requested		LLS	2 long blasts, 1 short blast	I want to overtake on your starboard side	by the overtaking vessel	§ 6.10 no. 2 (b)
+C	Overtaking signals	Overtaking on the starboard side of the vessel ahead requested	Normal case		No sound signal	Agreed, you may overtake on my starboard side	by the vessel ahead	§ 6.10 no. 3
+C	Overtaking signals	Overtaking on the starboard side of the vessel ahead requested	Deviation	S	1 short blast	Not agreed, overtake on my port side	by the vessel ahead	§ 6.10 no. 4 sentence 1 (a)
+C	Overtaking signals	Overtaking on the starboard side of the vessel ahead requested	Deviation	SS	2 short blasts	Agreed, I will overtake on your port side	by the overtaking vessel	§ 6.10 no. 4 sentence 2 (a)
+C	Overtaking signals	Overtaking impossible		SSSSS	5 short blasts	I cannot be overtaken	by the vessel ahead	§ 6.10 no. 5
+D	Turning signals			LS	1 long blast, 1 short blast	I am turning to starboard		§ 6.13 no. 2 (a), § 6.16 no. 2 (c) (aa)
+D	Turning signals			LSS	1 long blast, 2 short blasts	I am turning to port		§ 6.13 no. 2 (b), § 6.16 no. 2 (c) (bb)
+E	Signals when entering and leaving harbours and side waterways			LLLS	3 long blasts, 1 short blast	I intend to alter course to starboard		§ 6.16 no. 2 sentence 1 (a)
+E	Signals when entering and leaving harbours and side waterways			LLLSS	3 long blasts, 2 short blasts	I intend to alter course to port		§ 6.16 no. 2 sentence 1 (b)
+E	Signals when entering and leaving harbours and side waterways			LLL	3 long blasts	I intend to cross		§ 6.16 no. 2 sentence 1 (c)
+G	Signals in poor visibility	a) Vessel proceeding alone or convoy not using radar		L*	1 long blast, repeated at least once a minute			§ 6.33 no. 2 sentence 1, § 6.34 no. 3, also with no. 8 sentence 1
+G	Signals in poor visibility	c) Vessel navigating by radar when no radiotelephone contact can be made		L*	1 long blast, repeated			§ 6.32 no. 2 (d) (aa)
+G	Signals in poor visibility	d) Stationary vessel		B*	1 group of bell strokes, repeated at least once a minute			§ 6.31 no. 2, also with no. 3 sentence 2

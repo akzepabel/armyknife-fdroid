@@ -1,0 +1,133 @@
+[
+ {
+  "id": "log",
+  "mode": "replace",
+  "src": "precalculus-2e/m49365",
+  "sec": "fs-id1165134049414",
+  "label": "Rechenregeln",
+  "en": [
+   "We can use the product rule of logarithms to rewrite the log of a product as a sum of logarithms.",
+   "We can use the quotient rule of logarithms to rewrite the log of a quotient as a difference of logarithms.",
+   "We can use the power rule for logarithms to rewrite the log of a power as the product of the exponent and the log of its base.",
+   "We can convert a logarithm with any base to a quotient of logarithms with any other base using the change-of-base formula.",
+   "That way a calculator can be used to evaluate."
+  ],
+  "de": "<ul><li>Produktregel: Der Logarithmus eines Produkts ist die Summe der Logarithmen: $\\log_a(u\\cdot v)=\\log_a u+\\log_a v$.</li><li>Quotientenregel: Der Logarithmus eines Quotienten ist die Differenz der Logarithmen: $\\log_a\\frac{u}{v}=\\log_a u-\\log_a v$.</li><li>Potenzregel: Der Logarithmus einer Potenz ist der Exponent mal der Logarithmus der Basis: $\\log_a(u^r)=r\\cdot\\log_a u$.</li><li>Mit der Basiswechsel-Formel schreibt man einen Logarithmus zu beliebiger Basis als Quotient von Logarithmen zu einer anderen Basis, etwa $\\log_a b=\\frac{\\lg b}{\\lg a}$. So kann man ihn mit dem Taschenrechner ausrechnen.</li></ul>"
+ },
+ {
+  "id": "pythagoras",
+  "mode": "add",
+  "src": "elementary-algebra-2e/m82476",
+  "sec": "fs-id1168345542977",
+  "label": "Der Satz",
+  "en": [
+   "The Pythagorean Theorem In any right triangle,",
+   "where c is the length of the hypotenuse and a and b are the lengths of the legs."
+  ],
+  "de": "<p>In jedem rechtwinkligen Dreieck gilt $a^2+b^2=c^2$; dabei ist $c$ die Länge der Hypotenuse und $a$ und $b$ sind die Längen der Katheten.</p>"
+ },
+ {
+  "id": "strahlen",
+  "mode": "replace",
+  "src": "elementary-algebra-2e/m82539",
+  "sec": "fs-id1169597466383",
+  "label": "Ähnliche Dreiecke",
+  "en": [
+   "is similar to",
+   "then their corresponding angle measures are equal and their corresponding sides are in the same ratio."
+  ],
+  "de": "<p>Ist das Dreieck $ABC$ ähnlich zum Dreieck $XYZ$, so sind die einander entsprechenden Winkel gleich groß, und die einander entsprechenden Seiten stehen im selben Verhältnis.</p>"
+ },
+ {
+  "id": "binvert",
+  "mode": "replace",
+  "src": "introductory-statistics-2e/m46950",
+  "sec": "fs-idm59813888",
+  "label": "Wann ist ein Versuch binomialverteilt?",
+  "en": [
+   "A statistical experiment can be classified as a binomial experiment if the following conditions are met:",
+   "There are a fixed number of trials, n.",
+   "There are only two possible outcomes",
+   "The n trials are independent and are repeated using identical conditions.",
+   "The random variable X = the number of successes obtained in the n independent trials. The mean of X can be calculated using the formula μ = np"
+  ],
+  "de": "<p>Ein Zufallsversuch ist ein Binomialversuch (Bernoulli-Kette), wenn gilt:</p><ul><li>Die Anzahl der Durchführungen $n$ steht fest.</li><li>Jede Durchführung hat nur zwei mögliche Ausgänge, „Treffer“ und „Niete“. $p$ ist die Trefferwahrscheinlichkeit bei einer Durchführung, $q=1-p$ die einer Niete.</li><li>Die $n$ Durchführungen sind unabhängig voneinander und laufen unter gleichen Bedingungen ab.</li></ul><p>Die Zufallsgröße $X$ ist die Anzahl der Treffer bei $n$ Durchführungen. Ihr Erwartungswert ist $\\mu=n\\cdot p$, ihre Standardabweichung $\\sigma=\\sqrt{n\\cdot p\\cdot q}$.</p>"
+ },
+ {
+  "id": "erwart",
+  "mode": "add",
+  "src": "introductory-statistics-2e/m46959",
+  "sec": "fs-idp17559008",
+  "label": "Bedeutung",
+  "en": [
+   "The expected value, or mean, of a discrete random variable predicts the long-term results of a statistical experiment that has been repeated many times. The standard deviation of a probability distribution is used to measure the variability of possible outcomes."
+  ],
+  "de": "<p>Der Erwartungswert einer Zufallsgröße sagt voraus, welches Ergebnis man im Mittel erhält, wenn man einen Zufallsversuch sehr oft wiederholt. Die Standardabweichung misst, wie stark die möglichen Ergebnisse streuen.</p>"
+ },
+ {
+  "id": "rotation",
+  "mode": "replace",
+  "src": "calculus-volume-1/m53642",
+  "sec": "fs-id1167793912199",
+  "label": "Merke",
+  "en": [
+   "Definite integrals can be used to find the volumes of solids. Using the slicing method, we can find a volume by integrating the cross-sectional area.",
+   "For solids of revolution, the volume slices are often disks and the cross-sections are circles.",
+   "If a solid of revolution has a cavity in the center, the volume slices are washers."
+  ],
+  "de": "<ul><li>Mit bestimmten Integralen kann man Volumina berechnen: Man zerlegt den Körper in dünne Scheiben und integriert die Querschnittsfläche.</li><li>Bei Rotationskörpern sind die Scheiben meist Kreisscheiben; die Querschnitte sind Kreise.</li><li>Hat der Rotationskörper innen einen Hohlraum, sind die Scheiben Ringe: Man zieht die Fläche des inneren Kreises von der des äußeren ab, bevor man integriert.</li></ul>"
+ },
+ {
+  "id": "lgs",
+  "mode": "replace",
+  "src": "elementary-algebra-2e/m82495",
+  "sec": "fs-id1168345723902",
+  "label": "Additionsverfahren: So geht's",
+  "en": [
+   "Write both equations in standard form. If any coefficients are fractions, clear them.",
+   "Make the coefficients of one variable opposites.",
+   "Multiply one or both equations so that the coefficients of that variable are opposites.",
+   "Add the equations resulting from Step 2 to eliminate one variable.",
+   "Solve for the remaining variable.",
+   "Substitute the solution from Step 4 into one of the original equations. Then solve for the other variable.",
+   "Write the solution as an ordered pair.",
+   "Check that the ordered pair is a solution to both original equations."
+  ],
+  "de": "<ol><li>Bring beide Gleichungen in die Form $ax+by=c$. Stehen Brüche als Koeffizienten da, multipliziere sie weg.</li><li>Mach die Koeffizienten einer Variablen zu Gegenzahlen: Multipliziere eine oder beide Gleichungen so, dass vor dieser Variablen entgegengesetzte Zahlen stehen.</li><li>Addiere die beiden Gleichungen; dabei fällt eine Variable weg.</li><li>Löse nach der übrigen Variablen auf.</li><li>Setz das Ergebnis in eine der Ausgangsgleichungen ein und löse nach der anderen Variablen auf.</li><li>Schreib die Lösung als Zahlenpaar $(x\\,|\\,y)$.</li><li>Prüfe, ob das Zahlenpaar beide Ausgangsgleichungen erfüllt.</li></ol>"
+ },
+ {
+  "id": "lp",
+  "mode": "replace",
+  "src": "chemistry-2e/m68811",
+  "sec": "fs-idp13497520",
+  "label": "Merke",
+  "en": [
+   "The equilibrium constant for an equilibrium involving the precipitation or dissolution of a slightly soluble ionic solid is called the solubility product",
+   "The solubility product of a slightly soluble electrolyte can be calculated from its solubility; conversely, its solubility can be calculated from its Ksp",
+   "A slightly soluble electrolyte begins to precipitate when the magnitude of the reaction quotient for the dissolution reaction exceeds the magnitude of the solubility product. Precipitation continues until the reaction quotient equals the solubility product."
+  ],
+  "de": "<ul><li>Die Gleichgewichtskonstante für das Ausfallen oder Auflösen eines schwer löslichen Salzes heißt Löslichkeitsprodukt $K_L$ des Salzes.</li><li>Aus der Löslichkeit eines schwer löslichen Salzes kann man sein Löslichkeitsprodukt berechnen, und umgekehrt, sofern beim Lösen nur seine Ionen entstehen.</li><li>Ein schwer lösliches Salz beginnt auszufallen, sobald das Produkt der Ionenkonzentrationen größer wird als das Löslichkeitsprodukt. Es fällt so lange aus, bis beide wieder gleich sind.</li></ul>"
+ },
+ {
+  "id": "mwg",
+  "mode": "add",
+  "src": "chemistry-2e/m68798",
+  "sec": "fs-idp284371824",
+  "label": "Reaktionsquotient und Gleichgewichtskonstante",
+  "en": [
+   "The composition of a reaction mixture may be represented by a mathematical function known as the reaction quotient, Q. For a reaction at equilibrium, the composition is constant, and Q is called the equilibrium constant, K."
+  ],
+  "de": "<p>Die Zusammensetzung eines Reaktionsgemisches lässt sich durch eine mathematische Größe beschreiben, den Reaktionsquotienten $Q$. Im Gleichgewicht ist die Zusammensetzung konstant, und $Q$ heißt dann Gleichgewichtskonstante $K$.</p>"
+ },
+ {
+  "id": "gleichung",
+  "mode": "replace",
+  "src": "chemistry-2e/m68709",
+  "sec": "fs-idp114420064",
+  "label": "Merke",
+  "en": [
+   "Chemical equations are symbolic representations of chemical and physical changes. Formulas for the substances undergoing the change (reactants) and substances generated by the change (products) are separated by an arrow and preceded by integer coefficients indicating their relative numbers. Balanced equations are those whose coefficients result in equal numbers of atoms for each element in the reactants and products."
+  ],
+  "de": "<p>Reaktionsgleichungen sind Formelschreibweisen für chemische und physikalische Vorgänge. Die Formeln der Ausgangsstoffe (Edukte) und der entstehenden Stoffe (Produkte) werden durch einen Pfeil getrennt; vor ihnen stehen ganze Zahlen (Koeffizienten), die die Anzahlverhältnisse angeben. Ausgeglichen ist eine Gleichung, wenn die Koeffizienten für jedes Element auf beiden Seiten dieselbe Anzahl an Atomen ergeben.</p>"
+ }
+]

@@ -1,0 +1,34 @@
+<resources>
+    <color name="background">#F3F1EC</color>
+    <color name="icon_background">#17181A</color>
+    <!-- Home-screen widgets -->
+    <color name="widget_surface">#FFFFFF</color>
+    <color name="widget_surface2">#EFECE6</color>
+    <color name="widget_text">#17181A</color>
+    <color name="widget_muted">#5C5D61</color>
+    <color name="widget_wc_tint">#E6EDD0</color>
+    <color name="widget_wc_ink">#384A08</color>
+    <color name="widget_night_badge">#26282C</color>
+    <color name="widget_night_ink">#C3D98A</color>
+    <color name="widget_timer_tint">#FDDDD2</color>
+    <color name="widget_timer_ink">#7A2408</color>
+    <color name="widget_timer_accent">#C4502F</color>
+    <color name="widget_spot_tint">#D3E7F0</color>
+    <color name="widget_spot_ink">#0E3A4D</color>
+    <color name="widget_spot_accent">#2B6E8F</color>
+    <color name="widget_sun_tint">#F6E8C6</color>
+    <color name="widget_sun_ink">#563A00</color>
+    <color name="widget_moon_dark">#E3D3AA</color>
+    <color name="widget_moon_lit">#FFFFFF</color>
+    <color name="widget_sun_accent">#B07A12</color>
+    <color name="widget_sun_on_sky">#FFFFFF</color>
+    <color name="widget_sky_day">#FFFFFF</color>
+    <color name="widget_sky_civil">#F2B98A</color>
+    <color name="widget_sky_nautical">#7D7BB0</color>
+    <color name="widget_sky_astronomical">#4F5283</color>
+    <color name="widget_sky_night">#2B2F55</color>
+    <color name="widget_dates_tint">#F5DCE9</color>
+    <color name="widget_dates_ink">#5C1840</color>
+    <color name="widget_dates_accent">#A3407A</color>
+    <color name="widget_dates_track">#265C1840</color>
+</resources>

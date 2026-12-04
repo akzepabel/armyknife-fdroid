@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_spot_accent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="4dp">
+    <ImageView
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_widget_pin_add" />
+    <TextView
+        android:id="@+id/spot_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:importantForAccessibility="no"
+        android:singleLine="true"
+        android:text="@string/spot_save_short"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp" />
+</LinearLayout>

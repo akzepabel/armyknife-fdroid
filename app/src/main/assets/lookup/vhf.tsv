@@ -1,0 +1,59 @@
+60	156,025	160,625	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+01	156,050	160,650	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+61	156,075	160,675	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+02	156,100	160,700	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+62	156,125	160,725	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+03	156,150	160,750	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+63	156,175	160,775	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+04	156,200	160,800	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+64	156,225	160,825	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+05	156,250	160,850	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+65	156,275	160,875	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+06	156,300	156,300	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+66	156,325	160,925	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+07	156,350	160,950	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+67	156,375	156,375	Sprechfunk analog, simplex	Sprechfunk analog, simplex
+08	156,400	156,400	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+68	156,425	156,425	Sprechfunk analog, simplex	Sprechfunk analog, simplex
+09	156,450	156,450	Sprechfunk analog, simplex	Sprechfunk analog, simplex
+69	156,475	156,475	Sprechfunk analog, simplex	Sprechfunk analog, simplex
+10	156,500	156,500	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+70	156,525	156,525	Frequenznutzung nur für digitalen Selekivruf (DSC) zulässig	Frequenznutzung nicht zulässig
+11	156,550	156,550	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+71	156,575	156,575	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+12	156,600	156,600	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+72	156,625	156,625	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+13	156,650	156,650	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+73	156,675	156,675	Sprechfunk analog, simplex	Sprechfunk analog, simplex
+14	156,700	156,700	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+74	156,725	156,725	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+15	156,750	156,750	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+75	156,775	156,775	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+16	156,800	156,800	Sprechfunk analog, simplex, Frequenznutzung nur für Notverkehr, Dringlichkeits- und Sicherheitsanrufe, sowie als Anrufkanal	Sprechfunk analog, simplex
+76	156,825	156,825	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+17	156,850	156,850	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+77	156,875	156,875	Sprechfunk analog, simplex	Sprechfunk analog, simplex, automatische Leistungsreduzierung ≤ 1,0 W
+18	156,900	161,500	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+78	156,925	161,525	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+19	156,950	161,550	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+79	156,975	161,575	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+20	157,000	161,600	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+80	157,025	161,625	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+21	157,050	161,650	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+81	157,075	161,675	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+22	157,100	161,700	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+82	157,125	161,725	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+23	157,150	161,750	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+83	157,175	161,775	Sprechfunk analog, duplex	Sprechfunk analog, duplex
+24	157,200	161,800	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+84	157,225	161,825	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+25	157,250	161,850	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+85	157,275	161,875	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+26	157,300	161,900	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+86	157,325	161,925	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+27	157,350	161,950	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+1027	157,350	157,350	Sprechfunk analog, simplex, Frequenznutzung ab 01.01.2028	Sprechfunk analog, simplex, Frequenznutzung ab 01.01.2028
+87	157,375	157,375	Sprechfunk analog, simplex	Sprechfunk analog, simplex
+28	157,400	162,000	keine analoge Frequenznutzung für Sprache zulässig	keine analoge Frequenznutzung für Sprache zulässig
+1028	157,400	157,400	Sprechfunk analog, simplex, Frequenznutzung ab 01.01.2028	Sprechfunk analog, simplex, Frequenznutzung ab 01.01.2028
+88	157,425	157,425	Sprechfunk analog, simplex	Sprechfunk analog, simplex

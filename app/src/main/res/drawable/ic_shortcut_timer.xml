@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the tool's design icon: accent disc with the glyph centred. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#C4502F" android:pathData="M0 24a24 24 0 1 0 48 0a24 24 0 1 0-48 0z" />
+    <group android:translateX="12" android:translateY="12">
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M5 3h14 M5 21h14 M7 3v2.5c0 2.6 2.2 4.6 5 6.5 2.8-1.9 5-3.9 5-6.5V3 M7 21v-2.5c0-2.6 2.2-4.6 5-6.5 2.8 1.9 5 3.9 5 6.5V21" />
+    </group>
+</vector>

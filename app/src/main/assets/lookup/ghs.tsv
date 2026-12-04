@@ -1,0 +1,247 @@
+EUH014	Reacts violently with water.	Reagiert heftig mit Wasser.	
+EUH018	In use may form flammable/explosive vapour-air mixture.	Kann bei Verwendung explosionsfähige/entzündbare Dampf/Luft-Gemische bilden.	
+EUH019	May form explosive peroxides.	Kann explosionsfähige Peroxide bilden.	
+EUH029	Contact with water liberates toxic gas.	Entwickelt bei Berührung mit Wasser giftige Gase.	
+EUH031	Contact with acids liberates toxic gas.	Entwickelt bei Berührung mit Säure giftige Gase.	
+EUH032	Contact with acids liberates very toxic gas.	Entwickelt bei Berührung mit Säure sehr giftige Gase.	
+EUH044	Risk of explosion if heated under confinement.	Explosionsgefahr bei Erhitzen unter Einschluss.	
+EUH066	Repeated exposure may cause skin dryness or cracking.	Wiederholter Kontakt kann zu spröder oder rissiger Haut führen.	
+EUH070	Toxic by eye contact.	Giftig bei Berührung mit den Augen.	
+EUH071	Corrosive to the respiratory tract.	Wirkt ätzend auf die Atemwege.	
+H201	Explosive; mass explosion hazard.	Explosiv, Gefahr der Massenexplosion.	GHS01
+H202	Explosive, severe projection hazard.	Explosiv; große Gefahr durch Splitter, Spreng- und Wurfstücke.	GHS01
+EUH202	Cyanoacrylate. Danger. Bonds skin and eyes in seconds. Keep out of the reach of children.	Cyanacrylat. Gefahr. Klebt innerhalb von Sekunden Haut und Augenlider zusammen. Darf nicht in die Hände von Kindern gelangen.	
+H203	Explosive; fire, blast or projection hazard.	Explosiv; Gefahr durch Feuer, Luftdruck oder Splitter, Spreng- und Wurfstücke.	GHS01
+EUH203	Contains chromium (VI). May produce an allergic reaction.	Enthält Chrom (VI). Kann allergische Reaktionen hervorrufen.	
+H204	Fire or projection hazard.	Gefahr durch Feuer oder Splitter, Spreng- und Wurfstücke.	GHS01 GHS07
+EUH204	Contains isocyanates. May produce an allergic reaction.	Enthält Isocyanate. Kann allergische Reaktionen hervorrufen.	
+H205	May mass explode in fire.	Gefahr der Massenexplosion bei Feuer.	
+EUH205	Contains epoxy constituents. May produce an allergic reaction.	Enthält epoxidhaltige Verbindungen. Kann allergische Reaktionen hervorrufen.	
+H206	Fire, blast or projection hazard; increased risk of explosion if desensitising agent is reduced.	Gefahr durch Feuer, Druckstoß oder Sprengstücke; erhöhte Explosionsgefahr wenn das Desensibilisierungsmittel reduziert wird.	GHS02
+EUH206	Warning! Do not use together with other products. May release dangerous gases (chlorine).	Achtung! Nicht zusammen mit anderen Produkten verwenden, da gefährliche Gase (Chlor) freigesetzt werden können.	
+H207	Fire or projection hazard; increased risk of explosion if desensitising agent is reduced.	Gefahr durch Feuer oder Sprengstücke; erhöhte Explosionsgefahr wenn das Desensibilisierungsmittel reduziert wird.	GHS02
+EUH207	Warning! Contains cadmium. Dangerous fumes are formed during use. See information supplied by the manufacturer. Comply with the safety instructions.	Achtung! Enthält Cadmium. Bei der Verwendung entstehen gefährliche Dämpfe. Hinweise des Herstellers beachten. Sicherheitsanweisungen einhalten.	
+H208	Fire hazard; increased risk of explosion if desensitising agent is reduced.	Gefahr durch Feuer; erhöhte Explosionsgefahr wenn das Desensibilisierungsmittel reduziert wird.	GHS02
+EUH208	Contains [name of sensitising substance]. May produce an allergic reaction.	Enthält [Name des sensibilisierenden Stoffes]. Kann allergische Reaktionen hervorrufen.	
+EUH210	Safety data sheet available on request.	Sicherheitsdatenblatt auf Anfrage erhältlich.	
+EUH211	Warning! Hazardous respirable droplets may be formed when sprayed. Do not breathe spray or mist.	Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen.	
+EUH212	Warning! Hazardous respirable dust may be formed when used. Do not breathe dust.	Achtung! Bei der Verwendung kann gefährlicher lungengängiger Staub entstehen. Staub nicht einatmen.	
+H220	Extremely flammable gas.	Extrem entzündbares Gas.	GHS02
+H221	Flammable gas.	Entzündbares Gas.	
+H222	Extremely flammable aerosol.	Extrem entzündbares Aerosol.	GHS02
+H223	Flammable aerosol.	Entzündbares Aerosol.	GHS02
+H224	Extremely flammable liquid and vapour.	Flüssigkeit und Dampf extrem entzündbar.	GHS02
+H225	Highly flammable liquid and vapour.	Flüssigkeit und Dampf leicht entzündbar.	GHS02
+H226	Flammable liquid and vapour.	Flüssigkeit und Dampf entzündbar.	GHS02
+H228	Flammable solid.	Entzündbarer Feststoff.	GHS02
+H229	Pressurised container: May burst if heated.	Behälter steht unter Druck: Kann bei Erwärmung bersten.	
+H230	May react explosively even in the absence of air.	Kann auch in Abwesenheit von Luft explosionsartig reagieren.	GHS02
+H231	May react explosively even in the absence of air at elevated pressure and/or temperature.	Kann auch in Abwesenheit von Luft bei erhöhtem Druck und/oder erhöhter Temperatur explosionsartig reagieren.	
+H232	May ignite spontaneously if exposed to air.	Kann sich bei Kontakt mit Luft spontan entzünden.	GHS02
+H240	Heating may cause an explosion.	Erwärmung kann Explosion verursachen.	GHS01
+H241	Heating may cause a fire or explosion.	Erwärmung kann Brand oder Explosion verursachen.	GHS01 GHS02
+H242	Heating may cause a fire.	Erwärmung kann Brand verursachen.	GHS02
+H250	Catches fire spontaneously if exposed to air.	Entzündet sich in Berührung mit Luft von selbst.	GHS02
+H251	Self-heating: may catch fire.	Selbsterhitzungsfähig; kann in Brand geraten.	GHS02
+H252	Self-heating in large quantities; may catch fire.	In großen Mengen selbsterhitzungsfähig; kann in Brand geraten.	GHS02
+H260	In contact with water releases flammable gases which may ignite spontaneously.	In Berührung mit Wasser entstehen entzündbare Gase, die sich spontan entzünden können.	GHS02
+H261	In contact with water releases flammable gases.	In Berührung mit Wasser entstehen entzündbare Gase.	GHS02
+H270	May cause or intensify fire; oxidiser.	Kann Brand verursachen oder verstärken; Oxidationsmittel.	GHS03
+H271	May cause fire or explosion; strong oxidiser.	Kann Brand oder Explosion verursachen; starkes Oxidationsmittel.	GHS03
+H272	May intensify fire; oxidiser.	Kann Brand verstärken; Oxidationsmittel.	GHS03
+H280	Contains gas under pressure; may explode if heated.	Enthält Gas unter Druck; kann bei Erwärmung explodieren.	GHS04
+H281	Contains refrigerated gas; may cause cryogenic burns or injury.	Enthält tiefgekühltes Gas; kann Kälteverbrennungen oder -verletzungen verursachen.	GHS04
+H290	May be corrosive to metals.	Kann gegenüber Metallen korrosiv sein.	GHS05
+H300	Fatal if swallowed.	Lebensgefahr bei Verschlucken.	GHS06
+H300 + H310	Fatal if swallowed or in contact with skin	Lebensgefahr bei Verschlucken oder Hautkontakt	GHS06
+H300 + H310 + H330	Fatal if swallowed, in contact with skin or if inhaled	Lebensgefahr bei Verschlucken, Hautkontakt oder Einatmen	GHS06
+H300 + H330	Fatal if swallowed or if inhaled	Lebensgefahr bei Verschlucken oder Einatmen	GHS06
+H301	Toxic if swallowed.	Giftig bei Verschlucken.	GHS06
+H301 + H311	Toxic if swallowed or in contact with skin	Giftig bei Verschlucken oder Hautkontakt	GHS06
+H301 + H311 + H331	Toxic if swallowed, in contact with skin or if inhaled	Giftig bei Verschlucken, Hautkontakt oder Einatmen	GHS06
+H301 + H331	Toxic if swallowed or if inhaled	Giftig bei Verschlucken oder Einatmen	GHS06
+H302	Harmful if swallowed.	Gesundheitsschädlich bei Verschlucken.	GHS07
+H302 + H312	Harmful if swallowed or in contact with skin	Gesundheitsschädlich bei Verschlucken oder Hautkontakt	GHS07
+H302 + H312 + H332	Harmful if swallowed, in contact with skin or if inhaled	Gesundheitsschädlich bei Verschlucken, Hautkontakt oder Einatmen	GHS07
+H302 + H332	Harmful if swallowed or if inhaled	Gesundheitsschädlich bei Verschlucken oder Einatmen	GHS07
+H304	May be fatal if swallowed and enters airways.	Kann bei Verschlucken und Eindringen in die Atemwege tödlich sein.	GHS08
+H310	Fatal in contact with skin.	Lebensgefahr bei Hautkontakt.	GHS06
+H310 + H330	Fatal in contact with skin or if inhaled	Lebensgefahr bei Hautkontakt oder Einatmen	GHS06
+H311	Toxic in contact with skin.	Giftig bei Hautkontakt.	GHS06
+H311 + H331	Toxic in contact with skin or if inhaled	Giftig bei Hautkontakt oder Einatmen	GHS06
+H312	Harmful in contact with skin.	Gesundheitsschädlich bei Hautkontakt.	GHS07
+H312 + H332	Harmful in contact with skin or if inhaled	Gesundheitsschädlich bei Hautkontakt oder Einatmen	GHS07
+H314	Causes severe skin burns and eye damage.	Verursacht schwere Verätzungen der Haut und schwere Augenschäden.	GHS05
+H315	Causes skin irritation.	Verursacht Hautreizungen.	GHS07
+H317	May cause an allergic skin reaction.	Kann allergische Hautreaktionen verursachen.	GHS07
+H318	Causes serious eye damage.	Verursacht schwere Augenschäden.	GHS05
+H319	Causes serious eye irritation.	Verursacht schwere Augenreizung.	GHS07
+H330	Fatal if inhaled.	Lebensgefahr bei Einatmen.	GHS06
+H331	Toxic if inhaled.	Giftig bei Einatmen.	GHS06
+H332	Harmful if inhaled.	Gesundheitsschädlich bei Einatmen.	GHS07
+H334	May cause allergy or asthma symptoms or breathing difficulties if inhaled.	Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen.	GHS08
+H335	May cause respiratory irritation.	Kann die Atemwege reizen.	GHS07
+H336	May cause drowsiness or dizziness.	Kann Schläfrigkeit und Benommenheit verursachen.	GHS07
+H340	May cause genetic defects [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann genetische Defekte verursachen [Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H341	Suspected of causing genetic defects [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann vermutlich genetische Defekte verursachen [Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H350	May cause cancer [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann Krebs erzeugen [Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H350i	May cause cancer by inhalation.	Kann bei Einatmen Krebs erzeugen.	GHS08
+H351	Suspected of causing cancer [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann vermutlich Krebs erzeugen [Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H360	May damage fertility or the unborn child [state specific effect if known] [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann die Fruchtbarkeit beeinträchtigen oder das Kind im Mutterleib schädigen [konkrete Wirkung angeben, sofern bekannt] [Expositionsweg angeben, sofern schlüssig belegt ist, dass die Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H360D	May damage the unborn child.	Kann das Kind im Mutterleib schädigen.	GHS08
+H360Df	May damage the unborn child. Suspected of damaging fertility.	Kann das Kind im Mutterleib schädigen. Kann vermutlich die Fruchtbarkeit beeinträchtigen.	GHS08
+H360F	May damage fertility.	Kann die Fruchtbarkeit beeinträchtigen.	GHS08
+H360FD	May damage fertility. May damage the unborn child.	Kann die Fruchtbarkeit beeinträchtigen. Kann das Kind im Mutterleib schädigen.	GHS08
+H360Fd	May damage fertility. Suspected of damaging the unborn child.	Kann die Fruchtbarkeit beeinträchtigen. Kann vermutlich das Kind im Mutterleib schädigen.	GHS08
+H361	Suspected of damaging fertility or the unborn child [state specific effect if known] [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann vermutlich die Fruchtbarkeit beeinträchtigen oder das Kind im Mutterleib schädigen [konkrete Wirkung angeben, sofern bekannt] [Expositionsweg angeben, sofern schlüssig belegt ist, dass die Gefahr bei keinem anderen Expositionsweg besteht]	GHS08
+H361d	Suspected of damaging the unborn child.	Kann vermutlich das Kind im Mutterleib schädigen.	GHS08
+H361f	Suspected of damaging fertility.	Kann vermutlich die Fruchtbarkeit beeinträchtigen.	GHS08
+H361fd	Suspected of damaging fertility. Suspected of damaging the unborn child.	Kann vermutlich die Fruchtbarkeit beeinträchtigen. Kann vermutlich das Kind im Mutterleib schädigen.	GHS08
+H362	May cause harm to breast-fed children.	Kann Säuglinge über die Muttermilch schädigen.	
+H370	Causes damage to organs [or state all organs affected, if known] [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Schädigt die Organe [oder alle betroffenen Organe nennen, sofern bekannt] [Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H371	May cause damage to organs [or state all organs affected, if known] [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann die Organe schädigen [oder alle betroffenen Organe nennen, sofern bekann] [Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H372	Causes damage to organs [or state all organs affected, if known] through prolonged or repeated exposure [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Schädigt die Organe [alle betroffenen Organe nennen] bei längerer oder wiederholter Exposition [Expositionsweg angeben, wenn schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+H373	May cause damage to organs [or state all organs affected, if known] through prolonged or repeated exposure [state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard].	Kann die Organe schädigen [alle betroffenen Organe nennen, sofern bekannt] bei längerer oder wiederholter Exposition [Expositionsweg angeben, wenn schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht].	GHS08
+EUH380	May cause endocrine disruption in humans	Kann beim Menschen endokrine Störungen verursachen	
+EUH381	Suspected of causing endocrine disruption in humans	Steht in dem Verdacht, beim Menschen endokrine Störungen zu verursachen	
+H400	Very toxic to aquatic life.	Sehr giftig für Wasserorganismen.	GHS09
+EUH401	To avoid risks to human health and the environment, comply with the instructions for use.	Zur Vermeidung von Risiken für Mensch und Umwelt die Gebrauchsanleitung einhalten.	
+H410	Very toxic to aquatic life with long lasting effects.	Sehr giftig für Wasserorganismen mit langfristiger Wirkung.	GHS09
+H411	Toxic to aquatic life with long lasting effects.	Giftig für Wasserorganismen, mit langfristiger Wirkung.	GHS09
+H412	Harmful to aquatic life with long lasting effects.	Schädlich für Wasserorganismen, mit langfristiger Wirkung.	
+H413	May cause long lasting harmful effects to aquatic life.	Kann für Wasserorganismen schädlich sein, mit langfristiger Wirkung.	
+H420	Harms public health and the environment by destroying ozone in the upper atmosphere	Schädigt die öffentliche Gesundheit und die Umwelt durch Ozonabbau in der äußeren Atmosphäre	GHS07
+EUH430	May cause endocrine disruption in the environment	Kann endokrine Störungen in der Umwelt verursachen	
+EUH431	Suspected of causing endocrine disruption in the environment	Steht in dem Verdacht, endokrine Störungen in der Umwelt zu verursachen	
+EUH440	Accumulates in the environment and living organisms including in humans	Anreicherung in der Umwelt und in lebenden Organismen einschließlich Menschen	
+EUH441	Strongly accumulates in the environment and living organisms including in humans	Starke Anreicherung in der Umwelt und in lebenden Organismen einschließlich Menschen	
+EUH450	Can cause long-lasting and diffuse contamination of water resources	Kann lang anhaltende und diffuse Verschmutzung von Wasserressourcen verursachen	
+EUH451	Can cause very long-lasting and diffuse contamination of water resources	Kann sehr lang anhaltende und diffuse Verschmutzung von Wasserressourcen verursachen	
+P101	If medical advice is needed, have product container or label at hand.	Ist ärztlicher Rat erforderlich, Verpackung oder Kennzeichnungsetikett bereithalten.	
+P102	Keep out of reach of children.	Darf nicht in die Hände von Kindern gelangen.	
+P103	Read label before use.	Vor Gebrauch Kennzeichnungsetikett lesen.	
+P201	Obtain special instructions before use.	Vor Gebrauch besondere Anweisungen einholen.	
+P202	Do not handle until all safety precautions have been read and understood.	Vor Gebrauch alle Sicherheitshinweise lesen und verstehen.	
+P210	Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.	Von Hitze, heißen Oberflächen, Funken, offenen Flammen sowie anderen Zündquellenarten fernhalten. Nicht rauchen.	
+P211	Do not spray on an open flame or other ignition source.	Nicht gegen offene Flamme oder andere Zündquelle sprühen.	
+P212	Avoid heating under confinement or reduction of the desensitising agent.	Erhitzen unter Einschluss und Reduzierung des Desensibilisierungsmittels vermeiden.	
+P220	Keep away from clothing and other combustible materials.	Von Kleidung und anderen brennbaren Materialien fernhalten.	
+P222	Do not allow contact with air.	Keinen Kontakt mit Luft zulassen.	
+P223	Do not allow contact with water.	Keinen Kontakt mit Wasser zulassen.	
+P230	Keep wetted with…	Feucht halten mit …	
+P231	Handle and store contents under inert gas/…	Inhalt unter inertem Gas/… handhaben und aufbewahren.	
+P231 + P232	Handle and store contents under inert gas/…. Protect from moisture.	Inhalt unter inertem Gas/… handhaben und aufbewahren. Vor Feuchtigkeit schützen.	
+P232	Protect from moisture.	Vor Feuchtigkeit schützen.	
+P233	Keep container tightly closed.	Behälter dicht verschlossen halten.	
+P234	Keep only in original packaging.	Nur in Originalverpackung aufbewahren.	
+P235	Keep cool.	Kühl halten.	
+P240	Ground and bond container and receiving equipment.	Behälter und zu befüllende Anlage erden.	
+P241	Use explosion-proof [electrical/ventilating/lighting/…] equipment.	Explosionsgeschützte [elektrische/Lüftungs-/Beleuchtungs-/…] Geräte verwenden.	
+P242	Use non-sparking tools.	Funkenarmes Werkzeug verwenden.	
+P243	Take action to prevent static discharges.	Maßnahmen gegen elektrostatische Entladungen treffen.	
+P244	Keep valves and fittings free from oil and grease.	Ventile und Ausrüstungsteile öl- und fettfrei halten.	
+P250	Do not subject to grinding/shock/friction/….	Nicht schleifen/stoßen/reiben/….	
+P251	Do not pierce or burn, even after use.	Nicht durchstechen oder verbrennen, auch nicht nach Gebrauch.	
+P260	Do not breathe dust/fume/gas/mist/vapours/spray.	Staub/Rauch/Gas/Nebel/Dampf/Aerosol nicht einatmen.	
+P261	Avoid breathing dust/fume/gas/mist/vapours/spray.	Einatmen von Staub/Rauch/Gas/Nebel/Dampf/Aerosol vermeiden.	
+P262	Do not get in eyes, on skin, or on clothing.	Nicht in die Augen, auf die Haut oder auf die Kleidung gelangen lassen.	
+P263	Avoid contact during pregnancy and while nursing.	Berührung während Schwangerschaft und Stillzeit vermeiden.	
+P264	Wash … thoroughly after handling.	Nach Gebrauch … gründlich waschen.	
+P270	Do not eat, drink or smoke when using this product.	Bei Gebrauch nicht essen, trinken oder rauchen.	
+P271	Use only outdoors or in a well-ventilated area.	Nur im Freien oder in gut belüfteten Räumen verwenden.	
+P272	Contaminated work clothing should not be allowed out of the workplace.	Kontaminierte Arbeitskleidung nicht außerhalb des Arbeitsplatzes tragen.	
+P273	Avoid release to the environment.	Freisetzung in die Umwelt vermeiden.	
+P280	Wear protective gloves/protective clothing/eye protection/face protection.	Schutzhandschuhe/Schutzkleidung/Augenschutz/Gesichtsschutz tragen.	
+P282	Wear cold insulating gloves and either face shield or eye protection.	Schutzhandschuhe mit Kälteisolierung und zusätzlich Gesichtsschild oder Augenschutz tragen.	
+P283	Wear fire resistant or flame retardant clothing.	Schwer entflammbare oder flammhemmende Kleidung tragen.	
+P284	[In case of inadequate ventilation] wear respiratory protection.	[Bei unzureichender Belüftung] Atemschutz tragen.	
+P301	IF SWALLOWED:	BEI VERSCHLUCKEN:	
+P301 + P310	IF SWALLOWED: Immediately call a POISON CENTER/doctor/…	BEI VERSCHLUCKEN: Sofort GIFTINFORMATIONSZENTRUM/Arzt/…/anrufen.	
+P301 + P312	IF SWALLOWED: Call a POISON CENTRE/doctor/… if you feel unwell.	BEI VERSCHLUCKEN: Bei Unwohlsein GIFTINFORMATIONSZENTRUM/Arzt/… anrufen.	
+P301 + P330 + P331	IF SWALLOWED: Rinse mouth. Do NOT induce vomiting.	BEI VERSCHLUCKEN: Mund ausspülen. KEIN Erbrechen herbeiführen.	
+P302	IF ON SKIN:	BEI BERÜHRUNG MIT DER HAUT:	
+P302 + P334	IF ON SKIN: Immerse in cool water or wrap in wet bandages.	BEI BERÜHRUNG MIT DER HAUT: In kaltes Wasser tauchen oder nassen Verband anlegen.	
+P302 + P335 + P334	IF ON SKIN: Brush off loose particles from skin. Immerse in cool water [or wrap in wet bandages].	BEI BERÜHRUNG MIT DER HAUT: Lose Partikel von der Haut abbürsten. In kaltes Wasser tauchen [oder nassen Verband anlegen].	
+P302 + P352	IF ON SKIN: Wash with plenty of water/…	BEI BERÜHRUNG MIT DER HAUT: Mit viel Wasser/…/waschen.	
+P303	IF ON SKIN (or hair):	BEI BERÜHRUNG MIT DER HAUT (oder dem Haar):	
+P303 + P361 + P353	IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water [or shower].	BEI BERÜHRUNG MIT DER HAUT (oder dem Haar): Alle kontaminierten Kleidungsstücke sofort ausziehen. Haut mit Wasser abwaschen [oder duschen].	
+P304	IF INHALED:	BEI EINATMEN:	
+P304 + P340	IF INHALED: Remove person to fresh air and keep comfortable for breathing.	BEI EINATMEN: Die Person an die frische Luft bringen und für ungehinderte Atmung sorgen.	
+P305	IF IN EYES:	BEI KONTAKT MIT DEN AUGEN:	
+P305 + P351 + P338	IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.	BEI KONTAKT MIT DEN AUGEN: Einige Minuten lang behutsam mit Wasser spülen. Eventuell vorhandene Kontaktlinsen nach Möglichkeit entfernen. Weiter spülen.	
+P306	IF ON CLOTHING:	BEI KONTAKT MIT DER KLEIDUNG:	
+P306 + P360	IF ON CLOTHING: rinse immediately contaminated clothing and skin with plenty of water before removing clothes.	BEI KONTAKT MIT DER KLEIDUNG: Kontaminierte Kleidung und Haut sofort mit viel Wasser abwaschen und danach Kleidung ausziehen.	
+P308	IF exposed or concerned:	BEI Exposition oder falls betroffen	
+P308 + P311	IF exposed or concerned: Call a POISON CENTER/doctor/…	BEI Exposition oder falls betroffen: GIFTINFORMATIONSZENTRUM/Arzt/…/anrufen.	
+P308 + P313	IF exposed or concerned: Get medical advice/attention.	BEI Exposition oder falls betroffen: Ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P310	Immediately call a POISON CENTER/doctor/…	Sofort GIFTINFORMATIONSZENTRUM/Arzt/…/anrufen.	
+P311	Call a POISON CENTER/doctor/…	GIFTINFORMATIONSZENTRUM/Arzt/…/anrufen.	
+P312	Call a POISON CENTRE/doctor/… if you feel unwell.	Bei Unwohlsein GIFTINFORMATIONSZENTRUM/Arzt/… anrufen.	
+P313	Get medical advice/attention.	Ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P314	Get medical advice/attention if you feel unwell.	Bei Unwohlsein ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P315	Get immediate medical advice/attention.	Sofort ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P320	Specific treatment is urgent (see … on this label).	Besondere Behandlung dringend erforderlich (siehe … auf diesem Kennzeichnungsetikett).	
+P321	Specific treatment (see … on this label).	Besondere Behandlung (siehe … auf diesem Kennzeichnungsetikett).	
+P330	Rinse mouth.	Mund ausspülen.	
+P331	Do NOT induce vomiting.	KEIN Erbrechen herbeiführen.	
+P332	If skin irritation occurs:	Bei Hautreizung:	
+P332 + P313	If skin irritation occurs: Get medical advice/attention.	Bei Hautreizung: Ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P333	If skin irritation or rash occurs:	Bei Hautreizung oder -ausschlag:	
+P333 + P313	If skin irritation or rash occurs: Get medical advice/attention.	Bei Hautreizung oder -ausschlag: Ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P334	Immerse in cool water [or wrap in wet bandages].	In kaltes Wasser tauchen [oder nassen Verband anlegen].	
+P335	Brush off loose particles from skin.	Lose Partikel von der Haut abbürsten.	
+P336	Thaw frosted parts with lukewarm water. Do no rub affected area.	Vereiste Bereiche mit lauwarmem Wasser auftauen. Betroffenen Bereich nicht reiben.	
+P336 + P315	Thaw frosted parts with lukewarm water. Do not rub affected area. Get immediate medical advice/attention.	Vereiste Bereiche mit lauwarmem Wasser auftauen. Betroffenen Bereich nicht reiben. Sofort ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P337	If eye irritation persists:	Bei anhaltender Augenreizung:	
+P337 + P313	If eye irritation persists: Get medical advice/attention.	Bei anhaltender Augenreizung: Ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen.	
+P338	Remove contact lenses, if present and easy to do. Continue rinsing.	Eventuell Vorhandene Kontaktlinsen nach Möglichkeit entfernen. Weiter ausspülen.	
+P340	Remove person to fresh air and keep comfortable for breathing.	Die Person an die frische Luft bringen und für ungehinderte Atmung sorgen.	
+P342	If experiencing respiratory symptoms:	Bei Symptomen der Atemwege:	
+P342 + P311	If experiencing respiratory symptoms: Call a POISON CENTER/doctor/…	Bei Symptomen der Atemwege: GIFTINFORMATIONSZENTRUM/Arzt/…/anrufen.	
+P351	Rinse cautiously with water for several minutes.	Einige Minuten lang behutsam mit Wasser ausspülen.	
+P352	Wash with plenty of water/…	Mit viel Wasser/…/waschen.	
+P353	Rinse skin with water [or shower].	Haut mit Wasser abwaschen [oder duschen].	
+P360	Rinse immediately contaminated clothing and skin with plenty of water before removing clothes.	Kontaminierte Kleidung und Haut sofort mit viel Wasser abwaschen und danach Kleidung ausziehen.	
+P361	Take off immediately all contaminated clothing.	Alle kontaminierten Kleidungsstücke sofort ausziehen.	
+P361 + P364	Take off immediately all contaminated clothing and wash it before reuse.	Alle kontaminierten Kleidungsstücke sofort ausziehen und vor erneutem Tragen waschen.	
+P362	Take off contaminated clothing.	Kontaminierte Kleidung ausziehen.	
+P362 + P364	Take off contaminated clothing and wash it before reuse.	Kontaminierte Kleidung ausziehen und vor erneutem Tragen waschen.	
+P363	Wash contaminated clothing before reuse.	Kontaminierte Kleidung vor erneutem Tragen waschen.	
+P364	And wash it before reuse.	Und vor erneutem Tragen waschen.	
+P370	In case of fire:	Bei Brand:	
+P370 + P372 + P380 + P373	In case of fire: Explosion risk. Evacuate area. DO NOT fight fire when fire reaches explosives.	Bei Brand: Explosionsgefahr. Umgebung räumen. KEINE Brandbekämpfung, wenn das Feuer explosive Stoffe/Gemische/Erzeugnisse erreicht.	
+P370 + P376	In case of fire: Stop leak if safe to do so.	Bei Brand: Undichtigkeit beseitigen, wenn gefahrlos möglich.	
+P370 + P378	In case of fire: Use… to extinguish.	Bei Brand: … zum Löschen verwenden.	
+P370 + P380 + P375	In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion.	Bei Brand: Umgebung räumen. Wegen Explosionsgefahr Brand aus der Entfernung bekämpfen.	
+P371	In case of major fire and large quantities:	Bei Großbrand und großen Mengen:	
+P371 + P380 + P375	In case of major fire and large quantities: Evacuate area. Fight fire remotely due to the risk of explosion.	Bei Großbrand und großen Mengen: Umgebung räumen. Wegen Explosionsgefahr Brand aus der Entfernung bekämpfen.	
+P372	Explosion risk.	Explosionsgefahr.	
+P373	DO NOT fight fire when fire reaches explosives.	KEINE Brandbekämpfung, wenn das Feuer explosive Stoffe/Gemische/Erzeugnisse erreicht.	
+P375	Fight fire remotely due to the risk of explosion.	Wegen Explosionsgefahr Brand aus der Entfernung bekämpfen.	
+P376	Stop leak if safe to do so.	Undichtigkeit beseitigen, wenn gefahrlos möglich.	
+P377	Leaking gas fire: Do not extinguish, unless leak can be stopped safely.	Brand von ausströmendem Gas: Nicht löschen, bis Undichtigkeit gefahrlos beseitigt werden kann.	
+P378	Use… to extinguish.	… zum Löschen verwenden.	
+P380	Evacuate area.	Umgebung räumen.	
+P381	In case of leakage, eliminate all ignition sources.	Bei Undichtigkeit alle Zündquellen entfernen.	
+P390	Absorb spillage to prevent material damage.	Verschüttete Mengen aufnehmen, um Materialschäden zu vermeiden.	
+P391	Collect spillage.	Verschüttete Mengen aufnehmen.	
+P401	Store in accordance with….	Aufbewahren gemäß ….	
+P402	Store in a dry place.	An einem trockenen Ort aufbewahren.	
+P402 + P404	Store in a dry place. Store in a closed container.	An einem trockenen Ort aufbewahren. In einem geschlossenen Behälter aufbewahren.	
+P403	Store in a well-ventilated place.	An einem gut belüfteten Ort aufbewahren.	
+P403 + P233	Store in a well-ventilated place. Keep container tightly closed.	An einem gut belüfteten Ort aufbewahren. Behälter dicht verschlossen halten.	
+P403 + P235	Store in a well-ventilated place. Keep cool.	An einem gut belüfteten Ort aufbewahren. Kühl halten.	
+P404	Store in a closed container.	In einem geschlossenen Behälter aufbewahren.	
+P405	Store locked up.	Unter Verschluss aufbewahren.	
+P406	Store in a corrosion-resistant/… container with a resistant inner liner.	In korrosionsbeständigem/… Behälter mit korrosionsbeständiger Innenauskleidung aufbewahren.	
+P407	Maintain air gap between stacks or pallets.	Luftspalt zwischen Stapeln oder Paletten lassen.	
+P410	Protect from sunlight.	Vor Sonnenbestrahlung schützen.	
+P410 + P403	Protect from sunlight. Store in a well-ventilated place.	Vor Sonnenbestrahlung schützen. An einem gut belüfteten Ort aufbewahren.	
+P410 + P412	Protect from sunlight. Do no expose to temperatures exceeding 50 o C/122 o F.	Vor Sonnenbestrahlung schützen und nicht Temperaturen über 50 o C/122 o F aussetzen.	
+P411	Store at temperatures not exceeding … o C/… o F.	Bei Temperaturen nicht über … o C/… o F aufbewahren.	
+P412	Do not expose to temperatures exceeding 50 o C/122 o F.	Nicht Temperaturen über 50 o C/122 o F aussetzen.	
+P413	Store bulk masses greater than … kg/… lbs at temperatures not exceeding … o C/… o F.	Schüttgut in Mengen von mehr als … kg/… lbs bei Temperaturen nicht über … o C/… o F aufbewahren.	
+P420	Store separately.	Getrennt aufbewahren.	
+P501	Dispose of contents/container to …	Inhalt/Behälter … zuführen.	
+P502	Refer to manufacturer or supplier for information on recovery or recycling.	Informationen zur Wiederverwendung oder Wiederverwertung beim Hersteller oder Lieferanten erfragen.	
+P503	Refer to manufacturer/supplier/… for information on disposal/recovery/recycling	Informationen zur Entsorgung/Wiederverwendung/Wiederverwertung beim Hersteller/Lieferanten/… erfragen	

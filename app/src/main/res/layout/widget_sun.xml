@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sun and moon, 4×2, "sky arc": the sun's height through the day drawn over a twilight sky (one
+  bitmap, now marked); the place and the moon (its rise and set, how much is lit) at the top, rise and set with their three twilights
+  each (in time order, the deeper fainter) and the day length along the bottom, on the night sky.
+-->
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_sun"
+    android:clipToOutline="true">
+    <ImageView
+        android:id="@+id/sky"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_sun_sky_preview" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:gravity="top"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp">
+        <TextView
+            android:id="@+id/place"
+            android:layout_width="0dp"
+            android:layout_height="22dp"
+            android:gravity="center_vertical"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-black"
+            android:singleLine="true"
+            android:text="Berlin"
+            android:textColor="@color/widget_sun_ink"
+            android:textSize="13sp" />
+        <!-- the moon: how much is lit, then its rise and set; a glow in the sky's tint keeps the times
+             readable where the sun's curve crosses them, without hiding the curve or now on it -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/moon_lit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-black"
+                    android:singleLine="true"
+                    android:text="45 %"
+                    android:textColor="@color/widget_sun_ink"
+                    android:textSize="13sp" />
+                <FrameLayout
+                    android:layout_width="6dp"
+                    android:layout_height="1dp" />
+                <ImageView
+                    android:id="@+id/moon_disc"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/moon_times"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"
+                android:shadowColor="@color/widget_sun_tint"
+                android:shadowRadius="6"
+                android:text="↑ 14:23  ↓ 20:48"
+                android:textColor="@color/widget_sun_ink"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="12dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/sun_rise"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"
+                android:text="↑ 07:36"
+                android:textColor="@color/widget_sun_on_sky"
+                android:textSize="20sp" />
+            <TextView
+                android:id="@+id/dawn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"
+                android:text="05:41  06:21  07:01"
+                android:textColor="@color/widget_sun_on_sky"
+                android:textSize="11sp" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/day_length"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:alpha="0.85"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:paddingBottom="2dp"
+            android:singleLine="true"
+            android:text="10 h 31 min"
+            android:textColor="@color/widget_sun_on_sky"
+            android:textSize="11sp" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/sun_set"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"
+                android:text="↓ 18:07"
+                android:textColor="@color/widget_sun_on_sky"
+                android:textSize="20sp" />
+            <TextView
+                android:id="@+id/dusk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"
+                android:text="18:42  19:22  20:02"
+                android:textColor="@color/widget_sun_on_sky"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

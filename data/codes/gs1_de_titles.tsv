@@ -1,0 +1,207 @@
+# GS1 Application Identifier Tool, German translations; https://ref.gs1.org/ai/; retrieved 2026-11-07
+00	Serial Shipping Container Code (SSCC)
+01	Global Trade Item Number (GTIN)
+02	Global Trade Item Number (GTIN) der Handelseinheiten enthalten in einer Transporteinheit
+03	Identifikationsschlüssel einer auftragsspezifischen (Made-to-Order - MtO) Handelseinheit (GTIN)
+10	Los-/Chargennummer
+11	Produktionsdatum (JJMMTT)
+12	Fälligkeitsdatum (JJMMTT)
+13	Packdatum (JJMMTT)
+15	Mindesthaltbarkeitsdatum (JJMMTT)
+16	”Zu verkaufen bis”-Datum (JJMMTT)
+17	Verfallsdatum (JJMMTT)
+20	Interne Produktvariante
+21	Seriennummer
+22	Verbraucherproduktvariante
+235	Serielle Erweiterung der GTIN durch Dritte (TPX)
+240	Zusätzliche Produktidentifikation des Herstellers
+241	Kundenteilenummer
+242	unternehmensspezifische Variationsnummer
+243	Verpackungskomponentennummer
+250	Seriennummer eines integrierten Bauteiles
+251	Bezug auf die Ursprungseinheit
+253	Global Document Type Identifier (GDTI)
+254	Global Location Number (GLN) Erweiterungskomponente
+255	Global Coupon Number (GCN)
+30	Variable Menge in Stück (Mengenvariable Einheiten)
+310n	Nettogewicht, Kilogramm (Mengenvariable Einheiten)
+311n	Länge oder 1. Dimension, Meter Handelsinformation (Mengenvariable Einheiten)
+312n	Breite, Durchmesser oder 2. Dimension, Meter Handelsinformation (Mengenvariable Einheiten)
+313n	Dicke, Tiefe, Höhe oder 3. Dimension, Meter Handelsinformation (Mengenvariable Einheiten)
+314n	Fläche, Handelsinformation, Quadratmeter (Mengenvariable Einheiten)
+315n	Nettovolumen, Liter (Mengenvariable Einheiten)
+316n	Nettovolumen, Kubikmeter (Mengenvariable Einheiten)
+320n	Nettogewicht, Pfund (Mengenvariable Einheiten)
+321n	Länge oder 1. Dimension, Inch, Handelsinformation (Mengenvariable Einheiten)
+322n	Länge oder 1. Dimension, Feet, Handelsinformation (Mengenvariable Einheiten)
+323n	Länge oder 1. Dimension, Yard, Handelsinformation (Mengenvariable Einheiten)
+324n	Breite, Durchmesser oder 2. Dimension, Inch, Handelsinformation (Mengenvariable Einheiten)
+325n	Breite, Durchmesser oder 2. Dimension, Feet, Handelsinformation (Mengenvariable Einheiten)
+326n	Breite, Durchmesser oder 2. Dimension, Yard, Handelsinformation (Mengenvariable Einheiten)
+327n	Tiefe, Dicke, Höhe oder 3. Dimension, Inch, Handelsinformation (Mengenvariable Einheiten)
+328n	Tiefe, Dicke, Höhe oder 3. Dimension, Feet, Handelsinformation (Mengenvariable Einheiten)
+329n	Tiefe, Dicke, Höhe oder 3. Dimension, Yard, Handelsinformation (Mengenvariable Einheiten)
+330n	Bruttogewicht, Kilogramm
+331n	Länge oder 1. Dimension, Meter
+332n	Breite, Durchmesser oder 2. Dimension, Meter
+333n	Dicke, Tiefe, Höhe oder 3. Dimension, Meter
+334n	Fläche, Quadratmeter
+335n	Bruttovolumen, Liter
+336n	Bruttovolumen, Kubikmeter
+337n	Kilogramm pro Quadratmeter
+340n	Bruttogewicht, Pfund
+341n	Länge oder 1. Dimension, Inch
+342n	Länge oder 1. Dimension, Feet
+343n	Länge oder 1. Dimension, Yard
+344n	Breite, Durchmesser oder 2. Dimension, Inch
+345n	Breite, Durchmesser oder 2. Dimension, Feet
+346n	Breite, Durchmesser oder 2. Dimension, Yard
+347n	Dicke, Tiefe, Höhe oder 3. Dimension, Inch
+348n	Dicke, Tiefe, Höhe oder 3. Dimension, Feet
+349n	Dicke, Tiefe, Höhe oder 3. Dimension, Yard
+350n	Fläche, Square Inch (Mengenvariable Handelseinheiten)
+351n	Fläche, Square Feet (Mengenvariable Handelseinheiten)
+352n	Fläche, Square Yards (Mengenvariable Handelseinheiten)
+353n	Fläche, Square Inch
+354n	Fläche, Square Feet
+355n	Fläche, Square Yard
+356n	Nettogewicht, Troy-Unze (Mengenvariable Handelseinheiten)
+357n	Nettogewicht (oder Volumen), Unze (Mengenvariable Handelseinheiten)
+360n	Nettovolumen, Quart (Mengenvariable Handelseinheiten)
+361n	Nettovolumen, Gallone U.S. (Mengenvariable Handelseinheiten)
+362n	Bruttovolumen, Quart
+363n	Bruttovolumen, Gallone U.S.
+364n	Nettovolumen, Cubic Inch (Mengenvariable Handelseinheiten)
+365n	Nettovolumen, Cubic Feet (Mengenvariable Handelseinheiten)
+366n	Nettovolumen, Cubic Yard (Mengenvariable Handelseinheiten)
+367n	Bruttovolumen, Cubic Inch
+368n	Bruttovolumen, Cubic Feet
+369n	Bruttovolumen, Cubic Yard
+37	Anzahl in einer Transporteinheit enthaltenen Einheiten oder Teile einer Handelseinheit
+390n	Fälliger Betrag oder Couponwert – gegebener Währungsbereich
+391n	Fälliger Betrag – mit ISO Währungscode
+392n	Zu zahlender Betrag – gegebener Währungsbereich
+393n	Zu zahlender Betrag – mit ISO Währungscode
+394n	Prozentrabatt eines Coupons
+395n	Zu zahlender Betrag pro Maßeinheit in der lokalen Währung (Mengenvariable Handelseinheiten)
+400	Bestell-/Auftragsnummer des Warenempfängers
+401	Global Identification Number for Consignment (GINC)
+402	Global Shipment Identification Number (GSIN)
+403	Leitcode, Routing Code
+410	Global Location Number (GLN) des Warenempfängers
+411	Global Location Number (GLN) des Rechnungsempfängers
+412	Global Location Number (GLN) des Lieferanten
+413	Global Location Number (GLN) des Endempfängers (bei gebrochenem Transport)
+414	Global Location Number (GLN) zur Identifikation einer physischen Lokation
+415	Global Location Number (GLN) des fakturierenden Teilnehmers
+416	Global Location Number (GLN) des Produktions- oder Servicestandorts
+417	Global Location Number (GLN) einer Organisation
+420	Postleitzahl des Empfängers (ohne Ländercode)
+421	Postleitzahl des Empfängers (mit vorangestelltem 3-stelligen ISO Ländercode)
+422	Ursprungsland der Ware
+423	Länder der ersten Verarbeitungsstufe
+424	Land der Verarbeitung
+425	Land der Zerlegung
+426	Land aller Verarbeitungsstufen
+427	Region des Ursprungslandes der Handelseinheit
+4300	Empfänger-Unternehmen
+4301	Empfänger-Kontakt
+4302	Empfänger-Adresszeile 1
+4303	Empfänger-Adresszeile 2
+4304	Empfänger-Ortsteil
+4305	Empfänger-Ort
+4306	Empfänger-Region
+4307	Empfänger-Ländercode
+4308	Empfänger-Telefonnummer
+4309	Empfänger-GEO Lokation
+4310	Retoure an-Unternehmen
+4311	Retoure an-Kontakt
+4312	Retoure an-Adresszeile 1
+4313	Retoure an-Adresszeile 2
+4314	Retoure an-Ortsteil
+4315	Retoure an-Ort
+4316	Retoure an-Region
+4317	Retoure an-Ländercode
+4318	Retoure an-Postleitzahl
+4319	Retoure an-Telefonnummer
+4320	Erläuterung des Liefercodes
+4321	Kennzeichen für Gefahrgut
+4322	Zustellung ohne persönliche Entgegennahme
+4323	Kennzeichen für - Unterschrift erforderlich
+4324	Keine Zustellung vor Datum/Zeit (JJMMTTSSMM)
+4325	Keine Zustellung nach Datum/Zeit (JJMMTTSSMM)
+4326	Freigabedatum für Auslieferung
+4330	Maximale Temperatur in Fahrenheit
+4331	Maximale Temperatur in Celsius
+4332	Minimale Temperatur in Fahrenheit
+4333	Minimale Temperatur in Celsius
+7001	NATO Stock Number
+7002	UNECE Fleischkarkassen und Schnittklassifizierung
+7003	Verfallsdatum und -zeit (JJMMTTSSMM)
+7004	Aktive Potenz
+7005	Fanggebiet
+7006	Erstes Einfrierdatum (JJMMTT)
+7007	Erntedatum (JJMMTT[JJMMTT])
+7008	Fischspezies
+7009	Fanggerätekategorie
+7010	Produktionsmethode
+7011	Prüfdatum (JJMMTT[SSMM])
+7020	Losnummer der Wiederaufbereitung
+7021	Funktionaler Status
+7022	Revisionsstatus
+7023	Global Individual Asset Identifier (GIAI) einer Baugruppe
+703s	Nummer des Verarbeitungsbetriebes mit ISO Ländercode
+7040	GS1 UIC mit Erweiterung 1 und Importeur Index
+7041	Art der UN/CEFACT-Frachteinheit 
+710	National Healthcare Reimbursement Number (NHRN) – Deutschland PZN
+711	National Healthcare Reimbursement Number (NHRN) – Frankreich CIP
+712	National Healthcare Reimbursement Number (NHRN) – Spanien CN
+713	National Healthcare Reimbursement Number (NHRN) – Brasilien DRN
+714	National Healthcare Reimbursement Number (NHRN) – Portugal AIM
+715	National Healthcare Reimbursement Number (NHRN) – USA NDC
+716	National Healthcare Reimbursement Number (NHRN) – Italien AIC
+717	National Healthcare Reimbursement Number (NHRN) – Costa Rica Sanitary Register Number
+723n	Zertifizierungsnummer
+7240	Protokoll ID
+7241	AIDC Trägertyp
+7242	Versions-Kontrollnummer (VCN)
+7250	Geburtsdatum (JJJJMMTT)
+7251	Geburtsdatum und -zeit (JJJJMMTTSSMM)
+7252	Biologisches Geschlecht
+7253	Familienname
+7254	Vorname
+7255	Namenszusatz
+7256	vollständiger Name
+7257	Wohnadresse
+7258	Geburtsreihenfolge
+7259	Baby der Familie
+8001	Sonderanwendung Rollenprodukte (Breite, Länge, Durchmesser, Richtung, Spleißungen)
+8002	Cellular Mobile Telephone Identifier
+8003	Global Returnable Asset Identifier (GRAI)
+8004	Global Individual Asset Identifier (GIAI)
+8005	Preis pro Maßeinheit
+8006	Identifikation eines einzelnen Teils einer Handelseinheit
+8007	Internationale Bankenverrechnungsnummer (IBAN)
+8008	Produktionsdatum und -zeit (JJMMTTSS[MM[SS]])
+8009	Indikator für einen optisch interpretierbaren Sensor
+8010	Component/Part Identifier (CPID)
+8011	Component/Part Identifier Serial Number (CPID SERIAL)
+8012	Software Version
+8013	Global Model Number (GMN)
+8014	Highly Individualised Device Registration Identifier (HIDRI)
+8017	Global Service Relation Number (GSRN) zur Identifizierung der Beziehung zwischen Anbieter des Services und dem Erbringer
+8018	Global Service Relation Number (GSRN) zur Identifizierung der Beziehung zwischen Anbieter des Services und dem Empfänger
+8019	Service Relation Instance Number (SRIN) Vorgangsnummer einer Servicebeziehung
+8020	Zahlscheinbezugsnummer
+8026	Identifikation von Teilen einer Handelseinheit (ITIP) enthalten in einer Transporteinheit
+8030	Digitale Signatur (DigSig)
+8040	International Mobile Equipment Identity (IMEI)
+8041	International Mobile Equipment Identity 2 (IMEI2)
+8042	digitale SIM
+8043	physische SIM
+8110	Coupon Code für Nordamerika
+8111	Treuepunkte eines Coupon
+8112	„Positive Offer File“ Couponidentifikation in Nordamerika 
+8200	Extended Packaging URL
+90	Information für bilateral abgestimmte Anwendung
+91-99	Unternehmensinterne Anwendung

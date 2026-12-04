@@ -1,0 +1,366 @@
+[
+ {
+  "id": "gleichbeschl",
+  "src": "physics/m54116",
+  "sec": "fs-idp44340096",
+  "label": "Merke",
+  "en": [
+   "The kinematic equations show how time, displacement, velocity, and acceleration are related for objects in motion.",
+   "In general, kinematic problems can be solved by identifying the kinematic equation that expresses the unknown in terms of the knowns.",
+   "The kinematic equations in this section are valid only for constant acceleration."
+  ],
+  "de": "<ul><li>Die Bewegungsgleichungen zeigen, wie Zeit, Weg, Geschwindigkeit und Beschleunigung bei bewegten Körpern zusammenhängen.</li><li>Meist löst man eine Aufgabe, indem man die Gleichung wählt, die die gesuchte Größe durch die bekannten Größen ausdrückt.</li><li>Diese Gleichungen gelten nur bei konstanter Beschleunigung.</li></ul>"
+ },
+ {
+  "id": "fall",
+  "src": "college-physics-2e/m42102",
+  "sec": "fs-id1822906",
+  "label": "Merke",
+  "en": [
+   "An object in free-fall experiences constant acceleration if air resistance is negligible.",
+   "On Earth, all free-falling objects have an acceleration due to gravity",
+   "Since acceleration is constant, the kinematic equations above can be applie"
+  ],
+  "de": "<ul><li>Ein frei fallender Körper wird gleichmäßig beschleunigt, wenn man den Luftwiderstand vernachlässigen kann.</li><li>Auf der Erde haben alle frei fallenden Körper dieselbe Fallbeschleunigung $g$, im Mittel $g=9{,}81\\,\\mathrm{m/s^2}$.</li><li>Weil die Beschleunigung konstant ist, gelten die Gleichungen der gleichmäßig beschleunigten Bewegung mit $a=g$.</li></ul>"
+ },
+ {
+  "id": "wurf",
+  "src": "physics/m54162",
+  "sec": "fs-id1167067176494",
+  "label": "Merke",
+  "en": [
+   "Projectile motion is the motion of an object through the air that is subject only to the acceleration of gravity.",
+   "Projectile motion in the horizontal and vertical directions are independent of one another.",
+   "The range is the maximum horizontal distance traveled by a projectile.",
+   "To solve projectile problems: choose a coordinate system; analyze the motion in the vertical and horizontal direction separately; then, recombine the horizontal and vertical components using vector addition equations."
+  ],
+  "de": "<ul><li>Ein Wurf ist die Bewegung eines Körpers durch die Luft, auf den nur die Fallbeschleunigung wirkt.</li><li>Die Bewegung in waagrechter und in senkrechter Richtung sind voneinander unabhängig.</li><li>Die Wurfweite ist die größte waagrechte Strecke, die der Körper zurücklegt.</li><li>So löst man Wurfaufgaben: Koordinatensystem wählen, die senkrechte und die waagrechte Bewegung getrennt untersuchen, dann beide Anteile wieder vektoriell zusammensetzen.</li></ul>"
+ },
+ {
+  "id": "gewicht",
+  "src": "college-physics-2e/m42073",
+  "sec": "fs-id2691902",
+  "label": "Merke",
+  "en": [
+   "is defined as the force of gravity acting on an object of mass",
+   "If the only force acting on an object is due to gravity, the object is in free fall."
+  ],
+  "de": "<p>Die Gewichtskraft $F_G$ eines Körpers ist die Schwerkraft, die auf einen Körper der Masse $m$ wirkt; er erfährt dabei die Fallbeschleunigung $g$: $F_G=m\\cdot g$. Wirkt auf einen Körper nur die Schwerkraft, so fällt er frei.</p>"
+ },
+ {
+  "id": "newton2",
+  "src": "physics/m54142",
+  "sec": "fs-idm26581792",
+  "label": "Merke",
+  "en": [
+   "Acceleration is a change in velocity, meaning a change in speed, direction, or both.",
+   "Newton’s second law of motion states that the acceleration of a system is directly proportional to and in the same direction as the net external force acting on the system, and inversely proportional to the system’s mass.",
+   "In equation form, Newton’s second law of motion is"
+  ],
+  "de": "<ul><li>Beschleunigung ist eine Änderung der Geschwindigkeit, also des Betrags, der Richtung oder beider.</li><li>Das zweite Newtonsche Gesetz besagt: Die Beschleunigung eines Körpers ist proportional zur resultierenden äußeren Kraft, zeigt in deren Richtung und ist umgekehrt proportional zur Masse des Körpers. Als Gleichung: $F=m\\cdot a$.</li></ul>"
+ },
+ {
+  "id": "kraefte",
+  "src": "physics/m54159",
+  "sec": "fs-id1167067188636",
+  "label": "Schiefe Ebene",
+  "en": [
+   "When objects rest on an inclined plane that makes an angle",
+   "the weight of the object can be broken into components that act perpendicular",
+   "A normal force is always perpendicular to the contact surface between systems."
+  ],
+  "de": "<p>Liegt ein Körper auf einer schiefen Ebene mit dem Neigungswinkel $\\alpha$, so kann man seine Gewichtskraft in zwei Anteile zerlegen: einen senkrecht zur Ebene und einen parallel zur Ebene. Die Normalkraft steht immer senkrecht auf der Berührfläche.</p>"
+ },
+ {
+  "id": "kreisbew",
+  "src": "physics/m54181",
+  "sec": "fs-id1167065712628",
+  "label": "Merke",
+  "en": [
+   "Centripetal acceleration ac is the acceleration experienced while in uniform circular motion.",
+   "Centripetal acceleration force is a center-seeking force that always points toward the center of rotation",
+   "Centripetal force Fc is any net force causing uniform circular motion."
+  ],
+  "de": "<ul><li>Die Zentripetalbeschleunigung ist die Beschleunigung bei einer gleichförmigen Kreisbewegung.</li><li>Die Zentripetalkraft zeigt immer zum Mittelpunkt der Kreisbahn, senkrecht zur Bahngeschwindigkeit.</li><li>Zentripetalkraft heißt jede resultierende Kraft, die einen Körper auf einer Kreisbahn hält.</li></ul>"
+ },
+ {
+  "id": "kepler",
+  "src": "physics/m54192",
+  "sec": "fs-id1167065057963",
+  "label": "Die drei Keplerschen Gesetze",
+  "en": [
+   "All satellites follow elliptical orbits.",
+   "The line from the satellite to the parent body sweeps out equal areas in equal time.",
+   "The radius cubed divided by the period squared is a constant for all satellites orbiting the same parent body."
+  ],
+  "de": "<ol><li>Alle Trabanten bewegen sich auf Ellipsenbahnen.</li><li>Die Verbindungslinie zwischen Trabant und Zentralkörper überstreicht in gleichen Zeiten gleiche Flächen.</li><li>Für alle Trabanten desselben Zentralkörpers ist der Bahnradius hoch drei geteilt durch die Umlaufzeit zum Quadrat konstant.</li></ol>"
+ },
+ {
+  "id": "druck",
+  "src": "college-physics-2e/m42189",
+  "sec": "fs-id1997800",
+  "label": "Merke",
+  "en": [
+   "Pressure is the force per unit perpendicular area over which the force is applied.",
+   "The SI unit of pressure is pascal"
+  ],
+  "de": "<p>Druck ist die Kraft pro Fläche, auf die die Kraft senkrecht wirkt: $p=\\frac{F}{A}$. Die SI-Einheit des Drucks ist das Pascal, $1\\,\\mathrm{Pa}=1\\,\\mathrm{N/m^2}$.</p>"
+ },
+ {
+  "id": "schweredruck",
+  "src": "college-physics-2e/m42192",
+  "sec": "fs-id2382465",
+  "label": "Merke",
+  "en": [
+   "Pressure is the weight of the fluid",
+   "Pressure due to the weight of a liquid is given by"
+  ],
+  "de": "<p>Der Druck ist die Gewichtskraft der Flüssigkeit $m\\cdot g$ geteilt durch die Fläche $A$, auf der sie lastet (die Bodenfläche des Gefäßes). Für den Druck durch das Gewicht einer Flüssigkeit gilt $p=\\rho\\cdot g\\cdot h$; dabei ist $h$ die Höhe der Flüssigkeitssäule, $\\rho$ die Dichte der Flüssigkeit und $g$ die Fallbeschleunigung.</p>"
+ },
+ {
+  "id": "arbeit",
+  "src": "physics/m54271",
+  "sec": "fs-id1167065823798",
+  "label": "Merke",
+  "en": [
+   "Doing work on a system or object changes its energy.",
+   "The work–energy theorem states that an amount of work that changes the velocity of an object is equal to the change in kinetic energy of that object."
+  ],
+  "de": "<ul><li>Wird an einem Körper Arbeit verrichtet, ändert sich seine Energie.</li><li>Arbeit, die die Geschwindigkeit eines Körpers ändert, ist gleich der Änderung seiner kinetischen Energie.</li></ul>"
+ },
+ {
+  "id": "leistung",
+  "src": "physics/m54271",
+  "sec": "fs-id1167065823798",
+  "label": "Merke",
+  "en": [
+   "Power is the rate at which work is done."
+  ],
+  "de": "<p>Leistung ist die pro Zeit verrichtete Arbeit.</p>"
+ },
+ {
+  "id": "wirkung",
+  "src": "physics/m54307",
+  "sec": "fs-id1167067232567",
+  "label": "Merke",
+  "en": [
+   "The thermal efficiency of a heat engine is the ratio of work output divided by the amount of energy input.",
+   "more waste heat leads to less work output."
+  ],
+  "de": "<p>Der Wirkungsgrad einer Wärmekraftmaschine ist das Verhältnis aus abgegebener Arbeit und zugeführter Energie. Mehr Abwärme bedeutet weniger abgegebene Arbeit.</p>"
+ },
+ {
+  "id": "waerme",
+  "src": "physics/m54290",
+  "sec": "fs-id1167065943098",
+  "label": "Merke",
+  "en": [
+   "Heat is thermal (internal) energy transferred due to a temperature difference.",
+   "leads to a change",
+   "where c is the specific heat of the material."
+  ],
+  "de": "<p>Wärme ist innere Energie, die wegen eines Temperaturunterschieds übertragen wird. Die Wärme $Q$, die bei einem Körper der Masse $m$ die Temperatur um $\\Delta\\vartheta$ ändert, ist $Q=c\\cdot m\\cdot\\Delta\\vartheta$; $c$ ist die spezifische Wärmekapazität des Stoffes.</p>"
+ },
+ {
+  "id": "gas",
+  "src": "college-physics-2e/m42216",
+  "sec": "fs-id1698840",
+  "label": "Merke",
+  "en": [
+   "The ideal gas law relates the pressure and volume of a gas to the number of gas molecules and the temperature of the gas.",
+   "The ideal gas law can also be written and solved in terms of the number of moles of gas:",
+   "The ideal gas law is generally valid at temperatures well above the boiling temperature."
+  ],
+  "de": "<p>Die Zustandsgleichung des idealen Gases verbindet Druck und Volumen eines Gases mit der Teilchenzahl und der Temperatur. Mit der Stoffmenge $n$ lautet sie $p\\cdot V=n\\cdot R\\cdot T$ mit der allgemeinen Gaskonstante $R=8{,}31\\,\\mathrm{J/(mol\\cdot K)}$. Sie gilt meist gut bei Temperaturen weit über der Siedetemperatur.</p>"
+ },
+ {
+  "id": "eleistung",
+  "src": "college-physics-2e/m42714",
+  "sec": "fs-id2401134",
+  "label": "Merke",
+  "en": [
+   "is the rate (in watts) that energy is supplied by a source or dissipated by a device.",
+   "Three expressions for electrical power are",
+   "over a time"
+  ],
+  "de": "<p>Die elektrische Leistung $P$ gibt an, wie viel Energie pro Zeit (in Watt) eine Quelle liefert oder ein Gerät umsetzt. Drei Formeln dafür sind $P=U\\cdot I$, $P=\\frac{U^2}{R}$ und $P=I^2\\cdot R$. Ein Gerät mit der Leistung $P$ braucht in der Zeit $t$ die Energie $E=P\\cdot t$.</p>"
+ },
+ {
+  "id": "trafo",
+  "src": "college-physics-2e/m42414",
+  "sec": "fs-id1169737988916",
+  "label": "Merke",
+  "en": [
+   "Transformers use induction to transform voltages from one value to another.",
+   "A step-up transformer increases voltage and decreases current, whereas a step-down transformer decreases voltage and increases current.",
+   "For a transformer, the voltages across the primary and secondary coils are related by",
+   "in the primary and secondary coils are related by"
+  ],
+  "de": "<p>Transformatoren nutzen die Induktion, um eine Spannung in eine andere umzuwandeln. Die Spannungen an Primär- und Sekundärspule verhalten sich wie die Windungszahlen, die Stromstärken umgekehrt. Ein Transformator, der die Spannung erhöht, verringert die Stromstärke, und umgekehrt.</p>"
+ },
+ {
+  "id": "teilchenb",
+  "src": "college-physics-2e/m42375",
+  "sec": "fs-id2150775",
+  "label": "Merke",
+  "en": [
+   "Magnetic force can supply centripetal force and cause a charged particle to move in a circular path of radius"
+  ],
+  "de": "<p>Die magnetische Kraft kann als Zentripetalkraft wirken und ein geladenes Teilchen auf eine Kreisbahn mit dem Radius $r=\\frac{m\\cdot v}{q\\cdot B}$ zwingen; $v$ ist dabei der Anteil der Geschwindigkeit senkrecht zu $B$, $m$ die Masse und $q$ die Ladung des Teilchens.</p>"
+ },
+ {
+  "id": "wechsel",
+  "src": "college-physics-2e/m42427",
+  "sec": "fs-id1169737784611",
+  "label": "Merke",
+  "en": [
+   "the voltage leads the current by one-fourth of a cycle",
+   "has units of ohms and is greatest at high frequencies.",
+   "the voltage follows the current by one-fourth of a cycle",
+   "has units of ohms and is greatest at low frequencies."
+  ],
+  "de": "<ul><li>An einer Spule eilt die Spannung dem Strom um eine Viertelperiode (90°) voraus. Ihr induktiver Widerstand $X_L=2\\pi fL$ wird in Ohm gemessen und ist bei hohen Frequenzen am größten.</li><li>An einem Kondensator läuft die Spannung dem Strom um eine Viertelperiode (90°) hinterher. Sein kapazitiver Widerstand $X_C=\\frac{1}{2\\pi fC}$ wird in Ohm gemessen und ist bei niedrigen Frequenzen am größten.</li></ul>"
+ },
+ {
+  "id": "linse",
+  "src": "physics/m54361",
+  "sec": "fs-id1167063102580",
+  "label": "Merke",
+  "en": [
+   "The characteristics of images formed by concave and convex lenses can be predicted using ray tracing.",
+   "Characteristics of images formed by lenses can be calculated using the mirror/lens equation.",
+   "Characteristics include real versus virtual, inverted versus upright, and size."
+  ],
+  "de": "<p>Die Eigenschaften der Bilder von Sammel- und Zerstreuungslinsen kann man mit Strahlengängen vorhersagen: reell oder virtuell, umgekehrt oder aufrecht, und die Größe. Berechnen lassen sie sich mit der Linsengleichung.</p>"
+ },
+ {
+  "id": "welle",
+  "src": "physics/m54321",
+  "sec": "fs-id1167064873390",
+  "label": "Merke",
+  "en": [
+   "A wave has a wavelength",
+   "The time for one complete wave cycle is the period T.",
+   "The number of waves per unit time is the frequency",
+   "The wave frequency and the period are inversely related to one another.",
+   "The wave velocity and the wavelength are related to the wave’s frequency and period by"
+  ],
+  "de": "<ul><li>Die Wellenlänge $\\lambda$ ist der Abstand zwischen zwei benachbarten gleichen Stellen der Welle.</li><li>Die Zeit für eine vollständige Schwingung ist die Periodendauer $T$; die Anzahl der Wellen pro Zeit ist die Frequenz $f$. Frequenz und Periodendauer sind Kehrwerte voneinander.</li><li>Ausbreitungsgeschwindigkeit, Wellenlänge, Frequenz und Periodendauer hängen zusammen: $c=\\frac{\\lambda}{T}=\\lambda\\cdot f$.</li></ul>"
+ },
+ {
+  "id": "doppler",
+  "src": "physics/m54334",
+  "sec": "fs-id1167067183598",
+  "label": "Merke",
+  "en": [
+   "The Doppler effect is a shift in the observed frequency of a sound due to motion of either the source or the observer.",
+   "The observed frequency is greater than the actual source’s frequency when the source and the observer are moving closer together"
+  ],
+  "de": "<p>Der Doppler-Effekt ist eine Verschiebung der wahrgenommenen Frequenz eines Schalls, weil sich die Quelle oder der Beobachter bewegt. Nähern sich Quelle und Beobachter einander, ist die wahrgenommene Frequenz höher als die der Quelle.</p>"
+ },
+ {
+  "id": "schall",
+  "src": "physics/m54333",
+  "sec": "fs-id1167065081144",
+  "label": "Merke",
+  "en": [
+   "The intensity of a sound is proportional to its amplitude squared.",
+   "Sound intensity level is not the same as sound intensity",
+   "it tells you the levelof the sound relative to a reference intensity"
+  ],
+  "de": "<p>Die Schallintensität ist proportional zum Quadrat der Amplitude. Der Schallpegel (in Dezibel) ist nicht dasselbe wie die Schallintensität (in $\\mathrm{W/m^2}$): Er gibt die Stärke eines Schalls im Vergleich zu einer Bezugsintensität $I_0$ an.</p>"
+ },
+ {
+  "id": "dosis",
+  "src": "college-physics-2e/m42652",
+  "sec": "fs-id2989927",
+  "label": "Merke",
+  "en": [
+   "The SI unit for radiation dose is the gray (Gy)",
+   "To account for the effect of the type of particle creating the ionization",
+   "The SI equivalent of the rem is the sievert (Sv)"
+  ],
+  "de": "<p>Die SI-Einheit der Energiedosis ist das Gray: $1\\,\\mathrm{Gy}=1\\,\\mathrm{J/kg}$. Um die Wirkung der jeweiligen Strahlungsart zu berücksichtigen, multipliziert man mit einem Wichtungsfaktor; das Ergebnis, die Äquivalentdosis, misst man in Sievert.</p>"
+ },
+ {
+  "id": "parallaxe",
+  "src": "astronomy-2e/m59905",
+  "sec": "fs-id1165722301782",
+  "label": "Merke",
+  "en": [
+   "Half the shift in a nearby star’s position relative to very distant background stars, as viewed from opposite sides of Earth’s orbit, is called the parallax of that star and is a measure of its distance.",
+   "1 parsec = 3.26 light-years",
+   "The units used to measure stellar distance are the light-year"
+  ],
+  "de": "<p>Die halbe Verschiebung eines nahen Sterns vor sehr weit entfernten Hintergrundsternen, gesehen von gegenüberliegenden Punkten der Erdbahn, heißt Parallaxe des Sterns; sie ist ein Maß für seine Entfernung. Entfernungen von Sternen misst man in Lichtjahren (die Strecke, die Licht in einem Jahr zurücklegt) und in Parsec (pc), der Entfernung eines Sterns mit 1 Bogensekunde Parallaxe: 1 pc = 3,26 Lichtjahre.</p>"
+ },
+ {
+  "id": "helligkeit",
+  "src": "astronomy-2e/m59890",
+  "sec": "fs-id1170326280780",
+  "label": "Merke",
+  "en": [
+   "The total energy emitted per second by a star is called its luminosity.",
+   "The apparent brightness of a star depends on both its luminosity and its distance from Earth.",
+   "The apparent brightnesses of stars are often expressed in terms of magnitudes",
+   "Thus, the determination of apparent brightness and measurement of the distance to a star provide enough information to calculate its luminosity."
+  ],
+  "de": "<p>Die gesamte Energie, die ein Stern pro Sekunde abstrahlt, heißt Leuchtkraft. Wie hell ein Stern von der Erde aus erscheint, ist seine scheinbare Helligkeit; sie hängt von der Leuchtkraft und der Entfernung ab. Kennt man die scheinbare Helligkeit und die Entfernung, kann man also die Leuchtkraft berechnen. Scheinbare Helligkeiten gibt man oft in Größenklassen (mag) an, einem alten System, das darauf beruht, wie das Auge Helligkeiten vergleicht.</p>"
+ },
+ {
+  "id": "cepheiden",
+  "src": "astronomy-2e/m59906",
+  "sec": "fs-id1165720904078",
+  "label": "Merke",
+  "en": [
+   "cepheid variables obey a period-luminosity relation, so measuring their periods can tell us their luminosities.",
+   "Cepheids and RR Lyrae stars are two types of pulsating variable stars.",
+   "we can calculate their distances by comparing their luminosities with their apparent brightnesses"
+  ],
+  "de": "<p>Cepheiden sind pulsierende veränderliche Sterne; ihre Leuchtkraft schwankt mit einer regelmäßigen Periode. Für sie gilt eine Perioden-Leuchtkraft-Beziehung: Aus der gemessenen Periode erhält man die Leuchtkraft. Vergleicht man sie mit der scheinbaren Helligkeit, ergibt sich die Entfernung, bis über 60 Millionen Lichtjahre.</p>"
+ },
+ {
+  "id": "hubble",
+  "src": "astronomy-2e/m62195",
+  "sec": "fs-id1168047533125",
+  "label": "Merke",
+  "en": [
+   "The universe is expanding.",
+   "their recession velocities are proportional to their distances from us, a relationship known as Hubble’s law.",
+   "The rate of recession, called the Hubble constant, is approximately 22 kilometers per second per million light-years.",
+   "We are not at the center of this expansion"
+  ],
+  "de": "<p>Das Universum dehnt sich aus. Die Spektrallinien ferner Galaxien sind rotverschoben, und ihre Fluchtgeschwindigkeiten sind proportional zu ihren Entfernungen von uns; das ist das Hubble-Gesetz. Die Hubble-Konstante beträgt etwa 22 km/s pro Million Lichtjahre. Wir sind nicht im Zentrum dieser Ausdehnung: Ein Beobachter in jeder anderen Galaxie sähe dasselbe Muster.</p>"
+ },
+ {
+  "id": "bahn",
+  "src": "college-physics-2e/m42144",
+  "sec": "fs-id3028914",
+  "label": "Umlaufzeit und Zentralmasse",
+  "en": [
+   "The period and radius of a satellite’s orbit about a larger body"
+  ],
+  "de": "<p>Umlaufzeit $T$ und Bahnradius $r$ eines Trabanten um einen viel größeren Körper der Masse $M$ hängen so zusammen: $T^2=\\frac{4\\pi^2}{G\\cdot M}\\cdot r^3$.</p>"
+ },
+ {
+  "id": "masse2",
+  "src": "astronomy-2e/m59899",
+  "sec": "fs-id1164754877533",
+  "label": "Merke",
+  "en": [
+   "The masses of stars can be determined by analysis of the orbit of binary stars—two stars that orbit a common center of mass."
+  ],
+  "de": "<p>Die Massen von Sternen bestimmt man aus den Bahnen von Doppelsternen, also zwei Sternen, die um einen gemeinsamen Schwerpunkt kreisen.</p>"
+ },
+ {
+  "id": "strahlung",
+  "src": "astronomy-2e/m59798",
+  "sec": "fs-id1163976463708",
+  "label": "Merke",
+  "en": [
+   "The emission of electromagnetic radiation is intimately connected to the temperature of the source. The higher the temperature of an idealized emitter of electromagnetic radiation, the shorter is the wavelength at which the maximum amount of radiation is emitted.",
+   "The total power emitted per square meter increases with increasing temperature."
+  ],
+  "de": "<p>Wie ein Körper elektromagnetische Strahlung aussendet, hängt eng mit seiner Temperatur zusammen. Je höher die Temperatur eines idealen Strahlers (schwarzer Körper), desto kürzer ist die Wellenlänge, bei der er am meisten Strahlung abgibt; das beschreibt das Wiensche Verschiebungsgesetz. Die pro Quadratmeter abgestrahlte Leistung steigt mit der Temperatur; das beschreibt das Stefan-Boltzmann-Gesetz.</p>"
+ }
+]

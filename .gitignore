@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+*.jks
+
+# Third-party reference material (calculator manual and emulator), never committed
+/calc-specs/
+
+# fetched pages of data/lookup/build_guide.py
+data/lookup/.guide_cache/
+data/lookup/raw/
+
+data/dates/raw/
+__pycache__/
+
+# Local copies of third-party manuals, handbooks and books used as references: copyrighted, never committed
+/sources/

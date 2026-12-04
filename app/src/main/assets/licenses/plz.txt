@@ -1,0 +1,11 @@
+PLZ und Vorwahlen: Gemeinden, PLZ areas, street names and the streets' PLZ come from OpenStreetMap (Geofabrik's Germany extract of 13 November 2026). Changes made for this app: outlines simplified to about 50 to 80 m; each street reduced to its Gemeinde, PLZ, Vorwahl and one point in its middle (data/plz/build_plz.py in the app's source).
+
+Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/1-0/
+© OpenStreetMap contributors: https://www.openstreetmap.org/copyright
+The database in this app (assets/plz/places.bin, streets.bin, plz_shapes.bin, gem_shapes.bin) is a derived database under the same licence.
+
+Vorwahlen: Bundesnetzagentur, Vorwahlverzeichnis (Ortsnetzkennzahlen), Datenlizenz Deutschland – Namensnennung – Version 2.0: https://www.govdata.de/dl-de/by-2-0
+Which Vorwahl a street, PLZ and Gemeinde has was worked out with the Bundesnetzagentur's Ortsnetzbereich outlines (as of 10 August 2026); the outlines themselves are not part of the app.
+https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/ONRufnr/Einteilung_ONB/start.html
+
+Map tiles shown on request (online) come from OpenStreetMap's tile servers: © OpenStreetMap contributors.

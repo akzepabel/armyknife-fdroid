@@ -1,0 +1,97 @@
+20	asphyxiant gas or gas with no subsidiary hazard	erstickendes Gas oder Gas, das keine Nebengefahr aufweist
+22	refrigerated liquefied gas, asphyxiant	tiefgekühlt verflüssigtes Gas, erstickend
+223	refrigerated liquefied gas, flammable	tiefgekühlt verflüssigtes Gas, entzündbar
+225	refrigerated liquefied gas, oxidizing (fire-intensifying)	tiefgekühlt verflüssigtes Gas, oxidierend (brandfördernd)
+23	flammable gas	entzündbares Gas
+238	flammable gas, corrosive	entzündbares Gas, ätzend
+239	flammable gas, which can spontaneously lead to violent reaction	entzündbares Gas, das spontan zu einer heftigen Reaktion führen kann
+25	oxidizing (fire-intensifying) gas	oxidierendes (brandförderndes) Gas
+26	toxic gas	giftiges Gas
+263	toxic gas, flammable	giftiges Gas, entzündbar
+265	toxic gas, oxidizing (fire-intensifying)	giftiges Gas, oxidierend (brandfördernd)
+268	toxic gas, corrosive	giftiges Gas, ätzend
+28	gas, corrosive	ätzendes Gas
+30	flammable liquid (flash-point between 23 °C and 60 °C, inclusive) or flammable liquid or solid in the molten state with a flash-point above 60 °C, heated to a temperature equal to or above its flash-point, or self-heating liquid	entzündbarer flüssiger Stoff (Flammpunkt von 23 °C bis einschließlich 60 °C) oder entzündbarer flüssiger Stoff oder fester Stoff in geschmolzenem Zustand mit einem Flammpunkt über 60 °C, auf oder über seinen Flammpunkt erwärmt, oder selbsterhitzungsfähiger flüssiger Stoff
+323	flammable liquid which reacts with water, emitting flammable gases	entzündbarer flüssiger Stoff, der mit Wasser reagiert und entzündbare Gase bildet
+X323	flammable liquid which reacts dangerously with water, emitting flammable gases	entzündbarer flüssiger Stoff, der mit Wasser gefährlich reagiert und entzündbare Gase bildet
+33	highly flammable liquid (flash-point below 23 °C)	leicht entzündbarer flüssiger Stoff (Flammpunkt unter 23 °C)
+333	pyrophoric liquid	pyrophorer flüssiger Stoff
+X333	pyrophoric liquid which reacts dangerously with water	pyrophorer flüssiger Stoff, der mit Wasser gefährlich reagiert
+336	highly flammable liquid, toxic	leicht entzündbarer flüssiger Stoff, giftig
+338	highly flammable liquid, corrosive	leicht entzündbarer flüssiger Stoff, ätzend
+X338	highly flammable liquid, corrosive, which reacts dangerously with water	leicht entzündbarer flüssiger Stoff, ätzend, der mit Wasser gefährlich reagiert
+339	highly flammable liquid which can spontaneously lead to violent reaction	leicht entzündbarer flüssiger Stoff, der spontan zu einer heftigen Reaktion führen kann
+36	flammable liquid (flash-point between 23 °C and 60 °C, inclusive), slightly toxic, or self-heating liquid, toxic	entzündbarer flüssiger Stoff (Flammpunkt von 23 °C bis einschließlich 60 °C), schwach giftig, oder selbsterhitzungsfähiger flüssiger Stoff, giftig
+362	flammable liquid, toxic, which reacts with water, emitting flammable gases	entzündbarer flüssiger Stoff, giftig, der mit Wasser reagiert und entzündbare Gase bildet
+X362	flammable liquid, toxic, which reacts dangerously with water, emitting flammable gases	entzündbarer flüssiger Stoff, giftig, der mit Wasser gefährlich reagiert und entzündbare Gase bildet
+368	flammable liquid, toxic, corrosive	entzündbarer flüssiger Stoff, giftig, ätzend
+38	flammable liquid (flash-point between 23 °C and 60 °C, inclusive), slightly corrosive, or self-heating liquid, corrosive	entzündbarer flüssiger Stoff (Flammpunkt von 23 °C bis einschließlich 60 °C), schwach ätzend, oder selbsterhitzungsfähiger flüssiger Stoff, ätzend
+382	flammable liquid, corrosive, which reacts with water, emitting flammable gases	entzündbarer flüssiger Stoff, ätzend, der mit Wasser reagiert und entzündbare Gase bildet
+X382	flammable liquid, corrosive, which reacts dangerously with water, emitting flammable gases	entzündbarer flüssiger Stoff, ätzend, der mit Wasser gefährlich reagiert und entzündbare Gase bildet
+39	flammable liquid, which can spontaneously lead to violent reaction	entzündbarer flüssiger Stoff, der spontan zu einer heftigen Reaktion führen kann
+40	flammable solid, or self-reactive substance, or self-heating substance, or polymerizing substance	entzündbarer fester Stoff oder selbsterhitzungsfähiger Stoff oder selbstzersetzlicher Stoff oder polymerisierender Stoff
+423	solid which reacts with water, emitting flammable gases, or flammable solid which reacts with water, emitting flammable gases, or self-heating solid which reacts with water, emitting flammable gases	fester Stoff, der mit Wasser reagiert und entzündbare Gase bildet, oder entzündbarer fester Stoff, der mit Wasser reagiert und entzündbare Gase bildet, oder selbsterhitzungsfähiger fester Stoff, der mit Wasser reagiert und entzündbare Gase bildet
+X423	solid which reacts dangerously with water, emitting flammable gases, or flammable solid which reacts dangerously with water, emitting flammable gases, or self-heating solid which reacts dangerously with water, emitting flammable gases	fester Stoff, der mit Wasser gefährlich reagiert und entzündbare Gase bildet, oder entzündbarer fester Stoff, der mit Wasser gefährlich reagiert und entzündbare Gase bildet, oder selbsterhitzungsfähiger fester Stoff, der mit Wasser gefährlich reagiert und entzündbare Gase bildet
+43	spontaneously flammable (pyrophoric) solid	selbstentzündlicher (pyrophorer) fester Stoff
+X432	spontaneously flammable (pyrophoric) solid which reacts dangerously with water, emitting flammable gases	selbstentzündlicher (pyrophorer) fester Stoff, der mit Wasser gefährlich reagiert und entzündbare Gase bildet
+44	flammable solid, in the molten state at an elevated temperature	entzündbarer fester Stoff, der sich bei erhöhter Temperatur in geschmolzenem Zustand befindet
+446	flammable solid, toxic, in the molten state, at an elevated temperature	entzündbarer fester Stoff, giftig, der sich bei erhöhter Temperatur in geschmolzenem Zustand befindet
+46	flammable or self-heating solid, toxic	entzündbarer oder selbsterhitzungsfähiger fester Stoff, giftig
+462	toxic solid which reacts with water, emitting flammable gases	fester Stoff, giftig, der mit Wasser reagiert und entzündbare Gase bildet
+X462	solid which reacts dangerously with water, emitting toxic gases	fester Stoff, der mit Wasser gefährlich reagiert und giftige Gase bildet
+48	flammable or self-heating solid, corrosive	entzündbarer oder selbsterhitzungsfähiger fester Stoff, ätzend
+482	corrosive solid which reacts with water, emitting flammable gases	fester Stoff, ätzend, der mit Wasser reagiert und entzündbare Gase bildet
+X482	solid which reacts dangerously with water, emitting corrosive gases	fester Stoff, der mit Wasser gefährlich reagiert und ätzende Gase bildet
+50	oxidizing (fire-intensifying) substance	oxidierender (brandfördernder) Stoff
+539	flammable organic peroxide	entzündbares organisches Peroxid
+55	strongly oxidizing (fire-intensifying) substance	stark oxidierender (brandfördernder) Stoff
+556	strongly oxidizing (fire-intensifying) substance, toxic	stark oxidierender (brandfördernder) Stoff, giftig
+558	strongly oxidizing (fire-intensifying) substance, corrosive	stark oxidierender (brandfördernder) Stoff, ätzend
+559	strongly oxidizing (fire-intensifying) substance, which can spontaneously lead to violent reaction	stark oxidierender (brandfördernder) Stoff, der spontan zu einer heftigen Reaktion führen kann
+56	oxidizing substance (fire-intensifying), toxic	oxidierender (brandfördernder) Stoff, giftig
+568	oxidizing substance (fire-intensifying), toxic, corrosive	oxidierender (brandfördernder) Stoff, giftig, ätzend
+58	oxidizing substance (fire-intensifying), corrosive	oxidierender (brandfördernder) Stoff, ätzend
+59	oxidizing substance (fire-intensifying) which can spontaneously lead to violent reaction	oxidierender (brandfördernder) Stoff, der spontan zu einer heftigen Reaktion führen kann
+60	toxic or slightly toxic substance	giftiger oder schwach giftiger Stoff
+606	infectious substance	ansteckungsgefährlicher Stoff
+623	toxic liquid, which reacts with water, emitting flammable gases	giftiger flüssiger Stoff, der mit Wasser reagiert und entzündbare Gase bildet
+63	toxic substance, flammable (flash-point between 23 °C and 60 °C, inclusive)	giftiger Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C)
+638	toxic substance, flammable (flash-point between 23 °C and 60 °C, inclusive), corrosive	giftiger Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C), ätzend
+639	toxic substance, flammable (flash-point not above 60 °C) which can spontaneously lead to violent reaction	giftiger Stoff, entzündbar (Flammpunkt nicht über 60 °C), der spontan zu einer heftigen Reaktion führen kann
+64	toxic solid, flammable or self-heating	giftiger fester Stoff, entzündbar oder selbsterhitzungsfähig
+642	toxic solid, which reacts with water, emitting flammable gases	giftiger fester Stoff, der mit Wasser reagiert und entzündbare Gase bildet
+65	toxic substance, oxidizing (fire-intensifying)	giftiger Stoff, oxidierend (brandfördernd)
+66	highly toxic substance	sehr giftiger Stoff
+663	highly toxic substance, flammable (flash-point not above 60 °C)	sehr giftiger Stoff, entzündbar (Flammpunkt nicht über 60 °C)
+664	highly toxic solid, flammable or self-heating	sehr giftiger fester Stoff, entzündbar oder selbsterhitzungsfähig
+665	highly toxic substance, oxidizing (fire-intensifying)	sehr giftiger Stoff, oxidierend (brandfördernd)
+668	highly toxic substance, corrosive	sehr giftiger Stoff, ätzend
+X668	highly toxic substance, corrosive, which reacts dangerously with water	sehr giftiger Stoff, ätzend, der mit Wasser gefährlich reagiert
+669	highly toxic substance which can spontaneously lead to violent reaction	sehr giftiger Stoff, der spontan zu einer heftigen Reaktion führen kann
+68	toxic substance, corrosive	giftiger Stoff, ätzend
+69	toxic or slightly toxic substance, which can spontaneously lead to violent reaction	giftiger oder schwach giftiger Stoff, der spontan zu einer heftigen Reaktion führen kann
+70	radioactive material	radioaktiver Stoff
+768	radioactive material, toxic, corrosive	radioaktiver Stoff, giftig, ätzend
+80	corrosive or slightly corrosive substance	ätzender oder schwach ätzender Stoff
+X80	corrosive or slightly corrosive substance, which reacts dangerously with water	ätzender oder schwach ätzender Stoff, der mit Wasser gefährlich reagiert
+823	corrosive liquid which reacts with water, emitting flammable gases	ätzender flüssiger Stoff, der mit Wasser reagiert und entzündbare Gase bildet
+83	corrosive or slightly corrosive substance, flammable (flash-point between 23 °C and 60 °C, inclusive)	ätzender oder schwach ätzender Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C)
+X83	corrosive or slightly corrosive substance, flammable (flash-point between 23 °C and 60 °C, inclusive), which reacts dangerously with water	ätzender oder schwach ätzender Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C), der mit Wasser gefährlich reagiert
+836	corrosive or slightly corrosive substance, flammable (flash-point between 23 °C and 60 °C, inclusive) and toxic	ätzender oder schwach ätzender Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C) und giftig
+839	corrosive or slightly corrosive substance, flammable (flash-point between 23 °C and 60 °C, inclusive) which can spontaneously lead to violent reaction	ätzender oder schwach ätzender Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C), der spontan zu einer heftigen Reaktion führen kann
+X839	corrosive or slightly corrosive substance, flammable (flash-point between 23 °C and 60 °C, inclusive), which can spontaneously lead to violent reaction and which reacts dangerously with water	ätzender oder schwach ätzender Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C), der spontan zu einer heftigen Reaktion führen kann und der mit Wasser gefährlich reagiert
+84	corrosive solid, flammable or self-heating	ätzender fester Stoff, entzündbar oder selbsterhitzungsfähig
+842	corrosive solid which reacts with water, emitting flammable gases	ätzender fester Stoff, der mit Wasser reagiert und entzündbare Gase bildet
+85	corrosive or slightly corrosive substance, oxidizing (fire-intensifying)	ätzender oder schwach ätzender Stoff, oxidierend (brandfördernd)
+856	corrosive or slightly corrosive substance, oxidizing (fire-intensifying) and toxic	ätzender oder schwach ätzender Stoff, oxidierend (brandfördernd) und giftig
+86	corrosive or slightly corrosive substance, toxic	ätzender oder schwach ätzender Stoff, giftig
+88	highly corrosive substance	stark ätzender Stoff
+X88	highly corrosive substance, which reacts dangerously with water	stark ätzender Stoff, der mit Wasser gefährlich reagiert
+883	highly corrosive substance, flammable (flash-point between 23 °C and 60 °C, inclusive)	stark ätzender Stoff, entzündbar (Flammpunkt von 23 °C bis einschließlich 60 °C)
+884	highly corrosive solid, flammable or self-heating	stark ätzender fester Stoff, entzündbar oder selbsterhitzungsfähig
+885	highly corrosive substance, oxidizing (fire-intensifying)	stark ätzender Stoff, oxidierend (brandfördernd)
+886	highly corrosive substance, toxic	stark ätzender Stoff, giftig
+X886	highly corrosive substance, toxic, which reacts dangerously with water	stark ätzender Stoff, giftig, der mit Wasser gefährlich reagiert
+89	corrosive or slightly corrosive substance, which can spontaneously lead to violent reaction	ätzender oder schwach ätzender Stoff, der spontan zu einer heftigen Reaktion führen kann
+90	environmentally hazardous substance; miscellaneous dangerous substances	umweltgefährdender Stoff; verschiedene gefährliche Stoffe
+99	miscellaneous dangerous substance carried at an elevated temperature	verschiedene gefährliche erwärmte Stoffe

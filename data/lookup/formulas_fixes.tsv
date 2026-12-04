@@ -1,0 +1,54 @@
+# Corrections to the Formel-Editor edition: scope (an entry id, or * for any), the text as read, the text meant.
+# Texts are lines as build_formulas.py reads them, $…$ around math; " ¶ " in the third column splits a line.
+# Checked against the Braille edition of the same document unless said otherwise.
+*	$\rho:\ Dichte $m: Masse	$\rho$: Dichte ¶ m: Masse
+*	7 Scheitelwert der elektrischen Spannung	$U_{\max}$: Scheitelwert der elektrischen Spannung
+*	\parallel \ \backslash inc\ \overrightarrow{s}\ gilt:$	\parallel \ \mathrm{\Delta}\overrightarrow{s}$ gilt:
+# both editions write the neutrino as v; it is ν
+*	+_{0\overline{v_{e}}}^{0}$	+ {}_{0}^{0}\overline{\nu}_{e}$
+*	+_{0}^{0}v_{e}$	+ {}_{0}^{0}\nu_{e}$
+*	$\overline{v_{e}}:$ Elektron-Antineutrino	$\overline{\nu}_{e}$: Elektron-Antineutrino
+*	$v_{e}:$ Elektron-Neutrino	$\nu_{e}$: Elektron-Neutrino
+*	$pK_{W} = pH +$ pOH	$pK_{W} = pH + pOH$
+*	pOH $= - \lg\left\{ c\left( OH^{-} \right) \right\}$	$pOH = - \lg\left\{ c\left( OH^{-} \right) \right\}$
+*	Freisetzung von ${\alpha - ,\ \beta - ,\ \gamma - Strahlung}$	Freisetzung von α-, β-, γ-Strahlung
+# both editions miss the minus: the reactant A is used up, Δc(A) < 0, and the rate is positive
+*	$\overline{v}\ = \frac{\mathrm{\Delta}c(A)}{\mathrm{\Delta}t} = \ + \ \frac{\mathrm{\Delta}c(B)}{\mathrm{\Delta}t}$	$\overline{v}\ = - \frac{\mathrm{\Delta}c(A)}{\mathrm{\Delta}t} = \ + \ \frac{\mathrm{\Delta}c(B)}{\mathrm{\Delta}t}$
+*	Elektron, Proton, Neutron, ${\alpha}$-Teilchen	Elektron, Proton, Neutron, α-Teilchen
+*	Gewebe-Wichtungsfaktoren ${w}_{{T}}$	Gewebe-Wichtungsfaktoren
+*	Säureexponent ${p}{K}_{{S}}$ und Basenexponent ${p}{K}_{{B}}$	Säureexponent pKS und Basenexponent pKB
+# tables: words the source breaks across lines, and typos
+*	Grad Cel-sius	Grad Celsius
+*	Ionenäquivalentleit-fähigkeit	Ionenäquivalentleitfähigkeit
+*	Masse-einheit	Masseeinheit
+*	Polyvinylchorid	Polyvinylchlorid
+*	Volumenausdehnungskoeffzienten	Volumenausdehnungskoeffizienten
+# the constants: an exponent written into a fraction
+*	*\frac{10^{7}1}{m}$	*10^{7}\frac{1}{m}$
+*	*\frac{10^{8}m}{s}$	*10^{8}\frac{m}{s}$
+*	$E^{0}inV$	$E^{0}$ in V
+*	$v\ in\frac{m}{s}$	$v$ in $\frac{m}{s}$
+# both editions: a minus for the product μ₀·μᵣ (the other two formulas for B multiply), and l for the intensity I the legend names
+*	\mu_{0} - \mu_{r}*\frac{I}{2\pi	\mu_{0}*\mu_{r}*\frac{I}{2\pi
+*	\frac{l}{l_{0}}	\frac{I}{I_{0}}
+# the arrows belong on the forces, not on brackets around them (printed edition, p. 9)
+*	\overrightarrow{\left( F_{12} \right)}\  = - \overrightarrow{\left( F_{21} \right)}	\overrightarrow{F_{12}} = - \overrightarrow{F_{21}}
+# the base exponent is pK_B, as in the acid's legend (pK_S)
+*	$K_{B}:$ Basenexponent	$pK_{B}:$ Basenexponent
+# words before a formula, not a legend line and a formula (printed edition, p. 13)
+*	Grundschwingung: k =0	Grundschwingung bei $k = 0$
+*	Oberschwingungen: k =1, 2, 3, ...	Oberschwingungen bei $k = 1, 2, 3, \ldots$
+# (t) is the argument, not part of the index, as on the charging card beside it
+*	U_{C(t)} = U_{0}	U_{C}(t) = U_{0}
+# the hydroxide ion's charge, as in the text beside it
+*	\left\{ c(OH - ) \right\}	\left\{ c\left( OH^{-} \right) \right\}
+# x₁ is a formula of its own like x₂ below it; "und" between them
+*	\right)^{2} - q}$ und	\right)^{2} - q}$ ¶ und
+# (t) is the argument, not part of the index
+*	v_{y(t)} = 	v_{y}(t) = 
+*	U_{(ind)(t)} = 	U_{ind}(t) = 
+# the sum runs over i, as the legend says (r_i: distance of the i-th point mass)
+*	m_{i}*r_{1}^{2}	m_{i}*r_{i}^{2}
+# a space after "sonst:"
+*	sonst: \psi_{n}(x) = 0	sonst:\ \psi_{n}(x) = 0
+*	\frac{J}{S}	\frac{J}{s}

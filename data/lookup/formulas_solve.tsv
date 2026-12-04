@@ -1,0 +1,259 @@
+# What can be worked out: one relation per line, for the solve sheet (see FormulaSolver.kt).
+# entry id · formula (0 = the entry's first) · the relation (a = b; + − * / ^, sqrt sin cos tan asin acos atan exp ln lg abs, pi)
+# · its quantities "name:unit[=value][@legend symbol]" · names for those the legend lacks "name=tex|Deutsch".
+# A unit is a family (see FormulaUnits) or 'literal' (taken as typed, no conversion); a value is in the family's first unit.
+# A quantity takes its symbol and name from the legend line whose symbol reads as its name (F_{G} → F_G, \rho → rho,
+# \mathrm{\Delta}E → DeltaE), or the one after @. The first quantity is the one worked out at first.
+dreieck	0	A = 1/2*g*h	A:m2 g:m h:m	A=A|Flächeninhalt;g=g|Grundseite;h=h|Höhe
+parallelogramm	0	A = g*h	A:m2 g:m h:m	A=A|Flächeninhalt;g=g|Grundseite;h=h|Höhe
+trapez	0	A = 1/2*(a + c)*h	A:m2 a:m c:m h:m	A=A|Flächeninhalt;a=a|Seite a;c=c|Seite c;h=h|Höhe
+drachenviereck	0	A = 1/2*e*f	A:m2 e:m f:m	A=A|Flächeninhalt;e=e|Diagonale e;f=f|Diagonale f
+kreis	0	A = pi*r^2	A:m2 r:m	A=A|Flächeninhalt;r=r|Radius
+kreis	1	U = 2*pi*r	U:m r:m	U=U|Umfang;r=r|Radius
+prisma	0	V = A_G*h	V:m3 A_G:m2 h:m	V=V|Volumen;A_G=A_{G}|Grundfläche;h=h|Höhe
+pyramide	0	V = 1/3*A_G*h	V:m3 A_G:m2 h:m	V=V|Volumen;A_G=A_{G}|Grundfläche;h=h|Höhe
+zylinder	0	V = A_G*h	V:m3 A_G:m2 h:m	V=V|Volumen;A_G=A_{G}|Grundfläche;h=h|Höhe
+zylinder	1	A_O = 2*A_G + 2*pi*r*h	A_O:m2 A_G:m2 r:m h:m	A_O=A_{O}|Oberflächeninhalt;A_G=A_{G}|Grundfläche;r=r|Radius;h=h|Höhe
+kegel	0	V = 1/3*A_G*h	V:m3 A_G:m2 h:m	V=V|Volumen;A_G=A_{G}|Grundfläche;h=h|Höhe
+kegel	1	A_O = A_G + pi*r*m	A_O:m2 A_G:m2 r:m m:m	A_O=A_{O}|Oberflächeninhalt;A_G=A_{G}|Grundfläche;r=r|Radius;m=m|Mantellinie
+kugel	0	V = 4/3*pi*r^3	V:m3 r:m	V=V|Volumen;r=r|Radius
+kugel	1	A_O = 4*pi*r^2	A_O:m2 r:m	A_O=A_{O}|Oberflächeninhalt;r=r|Radius
+quadratische-gleichung	1	x^2 + p*x + q = 0	x:1 p:1 q:1	x=x|Lösung;p=p|Koeffizient p;q=q|Koeffizient q
+rechtwinkliges-dreieck	0	sin(varphi) = u/w	varphi:deg u:m w:m	varphi=\varphi|Winkel bei U;u=u|Gegenkathete;w=w|Hypotenuse
+rechtwinkliges-dreieck	1	cos(varphi) = v/w	varphi:deg v:m w:m	varphi=\varphi|Winkel bei U;v=v|Ankathete;w=w|Hypotenuse
+rechtwinkliges-dreieck	2	tan(varphi) = u/v	varphi:deg u:m v:m	varphi=\varphi|Winkel bei U;u=u|Gegenkathete;v=v|Ankathete
+satz-des-pythagoras	0	w^2 = u^2 + v^2	w:m u:m v:m	w=w|Hypotenuse;u=u|Kathete u;v=v|Kathete v
+zueinander-senkrechte-geraden	0	m_1*m_2 = -1	m_2:1 m_1:1	m_1=m_{1}|Steigung der ersten Geraden;m_2=m_{2}|Steigung der zweiten Geraden
+fur-eine-binomialverteilte-zufallsgrosse	1	mu = n*p	mu:1 n:1 p:1	mu=\mu|Erwartungswert;n=n|Anzahl der Versuche;p=p|Trefferwahrscheinlichkeit
+fur-eine-binomialverteilte-zufallsgrosse	2	sigma = sqrt(n*p*(1 - p))	sigma:1 n:1 p:1	sigma=\sigma|Standardabweichung;n=n|Anzahl der Versuche;p=p|Trefferwahrscheinlichkeit
+dichtefunktion-einer-normalverteilten-zu	0	varphi = 1/(sigma*sqrt(2*pi))*exp(-1/2*((x - mu)/sigma)^2)	varphi:1 x:1 mu:1 sigma:1	varphi=\varphi(x)|Wert der Dichtefunktion;x=x|Stelle;mu=\mu|Erwartungswert;sigma=\sigma|Standardabweichung
+prognoseintervall-und-konfidenzintervall	1	abs(h - p) = c*sqrt(p*(1 - p)/n)	p:1 h:1 c:1=1.96 n:1	p=p|Wahrscheinlichkeit;h=h|relative Häufigkeit;c=c|Faktor (z. B. 1,96 für 95 %);n=n|Stichprobenumfang
+avogadro-konstante	0	N_A = N/n	N_A:pmol=6.02214076e23 N:1 n:mol
+molare-masse	0	M = m/n	M:kgpmol m:kg n:mol
+molares-volumen	0	V_m = V/n	V_m:m3pmol V:m3 n:mol
+allgemeine-gasgleichung	0	p*V = n*R*T	p:Pa V:m3 n:mol R:JpmolK=8.314462618 T:K
+stoffmengenkonzentration	0	cA = nA/VL	cA:molpL@c(A) nA:mol@n(A) VL:m3@V(Lsg)
+massenkonzentration	0	bA = mA/VL	bA:kgpm3@beta(A) mA:kg@m(A) VL:m3@V(Lsg)
+massenanteil	0	wA = mA/mG	wA:1@omega(A) mA:kg@m(A) mG:kg@m(Gem)
+volumenanteil	0	phiA = VA/(VA + VB)	phiA:1@varphi(A) VA:m3@V(A) VB:m3@V(B)
+ionenprodukt-des-wassers	1	pK_W = -lg(K_W)	pK_W:1 K_W:1@leftK_wright	pK_W=pK_{W}|Exponent des Ionenprodukts
+ph-wert-und-poh-wert	0	pH = -lg(cH)	pH:1 cH:1@leftcleft(H_3O^+right)right	pH=pH|pH-Wert
+saurekonstante-und-saureexponent	1	pK_S = -lg(K_S)	pK_S:1 K_S:1@leftK_Sright
+basenkonstante-und-basenexponent	1	pK_B = -lg(K_B)	pK_B:1 K_B:1@leftK_Bright	pK_B=pK_{B}|Basenexponent
+oxonium-ionen-konzentration-in-sauren-lo	0	cH = -K_S/2 + sqrt((K_S/2)^2 + K_S*c_0)	cH:molpL@c K_S:molpL c_0:molpL	cH=c(H_{3}O^{+})|Oxonium-Ionen-Konzentration
+ph-wert-bei-vollstandiger-protolyse	0	pH = -lg(c0)	pH:1 c0:1@leftc_0(HA)right	pH=pH|pH-Wert
+ph-wert-bei-unvollstandiger-protolyse	0	pH = 1/2*(pK_S - lg(c0))	pH:1 pK_S:1 c0:1@leftc_0(HA)right	pH=pH|pH-Wert
+ph-wert-von-pufferlosungen-henderson-has	0	pH = pK_S + lg(cA/cHA)	pH:1 pK_S:1 cA:molpL cHA:molpL	pH=pH|pH-Wert;cA=c(A^{-})|Konzentration der Base A⁻;cHA=c(HA)|Konzentration der Säure HA
+berechnung-der-zellspannung	0	DeltaE = EK - EA	DeltaE:V EK:V@E(K) EA:V@E(A)
+nernst-gleichung	0	E = E0 + 0.059/z*lg(cOx/cRed)	E:V E0:V@E^0 z:1 cOx:molpL@c(Ox) cRed:molpL@c(Red)
+faraday-gleichung	0	n = I*t/(z*F)	n:mol I:A t:s z:1 F:Cpmol=96485.33212
+elektrolyse	0	U_Z = EA + etaA - (EK + etaK)	U_Z:V EA:V@E(A) etaA:V@eta(A) EK:V@E(K) etaK:V@eta(K)
+mittlere-reaktionsgeschwindigkeit	0	v = -DcA/Dt	v:molpLs@v DcA:molpL@Deltac(A) Dt:s@Deltat
+erster-hauptsatz-der-thermodynamik	0	DeltaU = Q + W	DeltaU:J Q:J W:J
+volumenarbeit	0	W = -p*DeltaV	W:J p:Pa DeltaV:m3
+kalorimetrie	0	Q = c*m*DeltaT	Q:J c:JpkgK=4.183 m:kg DeltaT:dK
+kalorimetrie	1	DrH = -Q/nX	DrH:Jpmol@Delta_rH Q:J nX:mol@n(X)
+gibbs-helmholtz-gleichung	0	DeltaG = DeltaH - T*DeltaS	DeltaG:Jpmol DeltaH:Jpmol T:K DeltaS:JpmolK
+qualitative-analyse-chromatografie	0	R_f = S/F	R_f:1 S:m F:m
+lambert-beer-sches-gesetz	0	E = eps*c*d	E:1@E_lambda eps:Lpmolcm@varepsilon_lambda c:molpL d:m
+2-newton-sches-gesetz-grundgleichung-der	0	F = m*a	F:N m:kg a:mps2
+2-newton-sches-gesetz-grundgleichung-der	1	F*Dt = m*Dv	F:N Dt:s m:kg Dv:mps	Dt=\mathrm{\Delta}t|Zeitspanne;Dv=\mathrm{\Delta}v|Geschwindigkeitsänderung
+betrag-der-gesamtkraft-bei-der-addition-	0	F_ges = sqrt(F_1^2 + F_2^2 + 2*F_1*F_2*cos(alpha))	F_ges:N F_1:N F_2:N alpha:deg	F_1=F_{1}|erste Kraft;F_2=F_{2}|zweite Kraft
+gewichtskraft	0	F_G = m*g	F_G:N m:kg g:mps2=9.81
+radialkraft-zentripetalkraft	0	F_r = m*v^2/r	F_r:N m:kg v:mps r:m
+radialkraft-zentripetalkraft	0	F_r = m*omega^2*r	F_r:N m:kg omega:radps r:m
+federspannkraft-hooke-sches-gesetz	0	F_S = D*s	F_S:N D:Npm s:m
+reibungskraft	0	F_R = mu*F_N	F_R:N mu:1 F_N:N
+newton-scher-stromungswiderstand	0	F_W = 1/2*c_w*A*rho*v^2	F_W:N c_w:1 A:m2 rho:kgpm3=1.2 v:mps
+stokes-scher-stromungswiderstand	0	F_W = 6*pi*eta*r*v	F_W:N eta:Pas r:m v:mps
+auftriebskraft	0	F_A = rho*g*V	F_A:N rho:kgpm3=1000 g:mps2=9.81 V:m3
+mittlere-geschwindigkeit	0	v = Ds/Dt	v:mps Ds:m Dt:s	Ds=\mathrm{\Delta}s|zurückgelegter Weg;Dt=\mathrm{\Delta}t|Zeitspanne
+mittlere-beschleunigung	0	a = Dv/Dt	a:mps2 Dv:mps Dt:s	Dv=\mathrm{\Delta}v|Geschwindigkeitsänderung;Dt=\mathrm{\Delta}t|Zeitspanne
+gleichformige-bewegung	0	s = v*t + s_0	s:m v:mps t:s s_0:m=0
+gleichmassig-beschleunigte-bewegung	0	s = 1/2*a*t^2 + v_0*t + s_0	s:m a:mps2 t:s v_0:mps=0 s_0:m=0
+gleichmassig-beschleunigte-bewegung	1	v = a*t + v_0	v:mps a:mps2 t:s v_0:mps=0
+gleichformige-kreisbewegung	0	omega = 2*pi/T	omega:radps T:s
+gleichformige-kreisbewegung	0	omega = 2*pi*f	omega:radps f:Hz
+gleichformige-kreisbewegung	0	omega = Dvarphi/Dt	omega:radps Dvarphi:deg@Deltavarphi Dt:s@Deltat
+gleichformige-kreisbewegung	1	v = omega*r	v:mps omega:radps r:m
+gleichformige-kreisbewegung	3	a_r = v^2/r	a_r:mps2 v:mps r:m
+gleichformige-kreisbewegung	3	a_r = omega^2*r	a_r:mps2 omega:radps r:m
+senkrechter-wurf	0	y = -1/2*g*t^2 + v_0*t + y_0	y:m g:mps2=9.81 t:s v_0:mps y_0:m=0
+senkrechter-wurf	1	v_y = -g*t + v_0	v_y:mps g:mps2=9.81 t:s v_0:mps
+waagerechter-wurf	0	x = v_0*t	x:m v_0:mps t:s
+waagerechter-wurf	1	y = -1/2*g*t^2 + y_0	y:m g:mps2=9.81 t:s y_0:m
+waagerechter-wurf	3	v_y = -g*t	v_y:mps g:mps2=9.81 t:s	v_y=v_{y}|vertikale Geschwindigkeit
+schrager-wurf	0	x = v_0*t*cos(alpha)	x:m v_0:mps t:s alpha:deg
+schrager-wurf	1	y = -1/2*g*t^2 + v_0*t*sin(alpha) + y_0	y:m g:mps2=9.81 t:s v_0:mps alpha:deg y_0:m=0
+schrager-wurf	2	v_x = v_0*cos(alpha)	v_x:mps v_0:mps alpha:deg	v_x=v_{x}|horizontale Geschwindigkeit
+schrager-wurf	3	v_y = -g*t + v_0*sin(alpha)	v_y:mps g:mps2=9.81 t:s v_0:mps alpha:deg	v_y=v_{y}|vertikale Geschwindigkeit
+dichte	0	rho = m/V	rho:kgpm3 m:kg V:m3
+druck	0	p = F_perp/A	p:Pa F_perp:N A:m2
+schweredruck-in-flussigkeiten	0	p = rho*g*h	p:Pa rho:kgpm3=1000 g:mps2=9.81 h:m
+schiefe-ebene	0	F_H = F_G*sin(alpha)	F_H:N F_G:N alpha:deg
+schiefe-ebene	1	F_N = F_G*cos(alpha)	F_N:N F_G:N alpha:deg
+schiefe-ebene	2	F_H/F_G = h/l	F_H:N F_G:N h:m l:m
+hebelgesetz	1	F_1*l_1 = F_2*l_2	F_1:N l_1:m F_2:N l_2:m	F_1=F_{1}|Kraft auf Hebelarm 1;l_1=l_{1}|Länge des Hebelarms 1;F_2=F_{2}|Kraft auf Hebelarm 2;l_2=l_{2}|Länge des Hebelarms 2
+rollen-lineare-flaschenzuge	0	F_Z = F_L/n	F_Z:N F_L:N n:1	F_Z=F_{Z}|Zugkraft;F_L=F_{L}|Lastkraft
+rollen-lineare-flaschenzuge	1	s_Z = n*s_L	s_Z:m n:1 s_L:m	s_Z=s_{Z}|Zugweg;s_L=s_{L}|Lastweg
+kinetische-energie-der-translation-beweg	0	E = 1/2*m*v^2	E:J m:kg v:mps
+kinetische-energie-der-rotation-rotation	0	E = 1/2*J*omega^2	E:J J:kgm2 omega:radps
+potenzielle-energie-im-homogenen-gravita	0	E = m*g*h	E:J m:kg g:mps2=9.81 h:m
+energie-einer-idealen-hooke-schen-feder-	0	E = 1/2*D*s^2	E:J D:Npm s:m
+zusammenhang-zwischen-arbeit-kraft-und-z	0	W = F*Ds	W:J F:N Ds:m	Ds=\mathrm{\Delta}s|zurückgelegter Weg
+zusammenhang-zwischen-arbeit-kraft-und-z	1	W = F*Ds*cos(alpha)	W:J F:N Ds:m alpha:deg	Ds=\mathrm{\Delta}s|zurückgelegter Weg
+mittlere-leistung-energiestromstarke	0	P = DE/Dt	P:W DE:J Dt:s	DE=\mathrm{\Delta}E|übertragene Energie;Dt=\mathrm{\Delta}t|Zeitspanne
+momentane-leistung-energiestromstarke	1	P = F*v	P:W F:N v:mps
+wirkungsgrad	0	eta = P_nutz/P_zu	eta:1 P_nutz:W P_zu:W
+wirkungsgrad	0	eta = E_nutz/E_zu	eta:1 E_nutz:J E_zu:J
+newton-sches-gravitationsgesetz	0	F_G = G*m_1*m_2/r^2	F_G:N G:Nm2pkg2=6.6743e-11 m_1:kg m_2:kg r:m	m_1=m_{1}|erste Masse;m_2=m_{2}|zweite Masse
+potenzielle-energie-im-gravitationsfeld	0	E = -G*m_1*m_2/r	E:J G:Nm2pkg2=6.6743e-11 m_1:kg m_2:kg r:m	m_1=m_{1}|erste Masse;m_2=m_{2}|zweite Masse
+gravitationsfeldstarke	0	g = F_G/m	g:mps2 F_G:N m:kg
+impuls-eines-korpers	0	p = m*v	p:Ns m:kg v:mps
+impuls-eines-korpers	1	Dp = F*Dt	Dp:Ns F:N Dt:s	Dp=\mathrm{\Delta}p|Impulsänderung;Dt=\mathrm{\Delta}t|Zeitspanne
+drehimpuls-eines-korpers	0	L = J*omega	L:Js J:kgm2 omega:radps
+drehmoment	0	M = r*F	M:Nm r:m F:N
+vollkommen-unelastischer-stoss	0	u = (m_1*v_1 + m_2*v_2)/(m_1 + m_2)	u:mps m_1:kg v_1:mps m_2:kg v_2:mps	m_1=m_{1}|Masse des ersten Körpers;m_2=m_{2}|Masse des zweiten Körpers;v_1=v_{1}|Geschwindigkeit des ersten vor dem Stoß;v_2=v_{2}|Geschwindigkeit des zweiten vor dem Stoß
+vollkommen-elastischer-stoss	0	u_1 = ((m_1 - m_2)*v_1 + 2*m_2*v_2)/(m_1 + m_2)	u_1:mps m_1:kg v_1:mps m_2:kg v_2:mps	u_1=u_{1}|Geschwindigkeit des ersten nach dem Stoß;m_1=m_{1}|Masse des ersten Körpers;m_2=m_{2}|Masse des zweiten Körpers;v_1=v_{1}|Geschwindigkeit des ersten vor dem Stoß;v_2=v_{2}|Geschwindigkeit des zweiten vor dem Stoß
+vollkommen-elastischer-stoss	1	u_2 = ((m_2 - m_1)*v_2 + 2*m_1*v_1)/(m_1 + m_2)	u_2:mps m_1:kg v_1:mps m_2:kg v_2:mps	u_2=u_{2}|Geschwindigkeit des zweiten nach dem Stoß;m_1=m_{1}|Masse des ersten Körpers;m_2=m_{2}|Masse des zweiten Körpers;v_1=v_{1}|Geschwindigkeit des ersten vor dem Stoß;v_2=v_{2}|Geschwindigkeit des zweiten vor dem Stoß
+beschreibende-grossen-der-schwingung	0	T = 1/f	T:s f:Hz
+beschreibende-grossen-der-schwingung	1	f = n/t	f:Hz n:1 t:s
+beschreibende-grossen-der-schwingung	2	omega = 2*pi*f	omega:radps f:Hz
+bewegungsgleichungen-der-ungedampften-ha	1	s = s_max*sin(omega*t + varphi_0)	s:m s_max:m omega:radps t:s varphi_0:deg=0
+bewegungsgleichungen-der-ungedampften-ha	2	v = s_max*omega*cos(omega*t + varphi_0)	v:mps s_max:m omega:radps t:s varphi_0:deg=0
+gedampfte-harmonische-schwingung-geschwi	0	s = s_max*exp(-delta*t)*cos(omega_D*t)	s:m s_max:m delta:ps t:s omega_D:radps
+federpendel	0	T = 2*pi*sqrt(m/D)	T:s m:kg D:Npm
+fadenpendel-in-kleinwinkelnaherung	0	T = 2*pi*sqrt(l/g)	T:s l:m g:mps2=9.81
+ausbreitungsgeschwindigkeit	0	c = lambda*f	c:mps lambda:m f:Hz
+wellenfunktion-der-harmonischen-welle	0	y = y_max*sin(2*pi*(t/T - x/lambda))	y:m y_max:m t:s T:s x:m lambda:m
+stehende-wellen-bei-zwei-festen-zwei-los	0	lambda_k = 2*l/(k + 1)	lambda_k:m l:m k:1=0	k=k|Ordnung (0 Grundschwingung)
+stehende-wellen-bei-einem-festen-und-ein	0	lambda_k = 2*l/(k + 1/2)	lambda_k:m l:m k:1=0	k=k|Ordnung (0 Grundschwingung)
+akustischer-dopplereffekt-bei-bewegtem-s	0	f_E = f_0*(c + v_E)/(c - v_S)	f_E:Hz f_0:Hz c:mps=343 v_E:mps v_S:mps
+akustischer-dopplereffekt-bei-bewegtem-s	1	f_E = f_0*(c - v_E)/(c + v_S)	f_E:Hz f_0:Hz c:mps=343 v_E:mps v_S:mps
+intensitat-einer-schallwelle-in-einem-ve	0	I = P/A	I:Wpm2 P:W A:m2
+intensitat-einer-schallwelle-in-einem-ve	0	I = p^2/(2*rho*c)	I:Wpm2 p:Pa rho:kgpm3=1.2 c:mps=343
+schallintensitatspegel	0	L_I = 10*lg(I/I_0)	L_I:'dB' I:Wpm2 I_0:Wpm2=1e-12
+schalldruckpegel	0	L_p = 20*lg(p_eff/p_0)	L_p:'dB' p_eff:Pa p_0:Pa=2e-5
+mittlere-elektrische-stromstarke	0	I = DQ/Dt	I:A DQ:C Dt:s	DQ=\mathrm{\Delta}Q|transportierte Ladung;Dt=\mathrm{\Delta}t|Zeitspanne
+elektrischer-widerstand	0	R = U/I	R:Ohm U:V I:A
+widerstand-eines-elektrischen-leiters	0	R = rho*l/A	R:Ohm rho:Ohmm l:m A:m2
+reihenschaltung	2	R_ges = R_1 + R_2	R_ges:Ohm R_1:Ohm R_2:Ohm	R_1=R_{1}|erster Widerstand;R_2=R_{2}|zweiter Widerstand
+parallelschaltung	2	1/R_ges = 1/R_1 + 1/R_2	R_ges:Ohm R_1:Ohm R_2:Ohm	R_1=R_{1}|erster Widerstand;R_2=R_{2}|zweiter Widerstand
+elektrische-leistung	0	P = U*I	P:W U:V I:A
+elektrisch-ubertragene-energie	0	DE = P*Dt	DE:J P:W Dt:s	DE=\mathrm{\Delta}E|übertragene Energie;Dt=\mathrm{\Delta}t|Zeitspanne
+energiedifferenz-eines-geladenen-teilche	0	DE = q*U	DE:J q:C U:V	DE=\mathrm{\Delta}E|Energiedifferenz
+kraft-zwischen-punktladungen-coulomb-sch	0	F_C = 1/(4*pi*varepsilon_0*varepsilon_r)*Q_1*Q_2/r^2	F_C:N varepsilon_0:AspVm=8.8541878128e-12 varepsilon_r:1=1 Q_1:C Q_2:C r:m	Q_1=Q_{1}|erste Ladung;Q_2=Q_{2}|zweite Ladung
+elektrische-feldstarke	0	E = F_el/q	E:Vpm F_el:N q:C
+elektrische-feldstarke	1	E = U/d	E:Vpm U:V d:m
+elektrische-feldstarke	2	E = 1/(4*pi*varepsilon_0*varepsilon_r)*Q/r^2	E:Vpm varepsilon_0:AspVm=8.8541878128e-12 varepsilon_r:1=1 Q:C r:m
+elektrische-flussdichte	0	D = varepsilon_0*varepsilon_r*E	D:Cpm2 varepsilon_0:AspVm=8.8541878128e-12 varepsilon_r:1=1 E:Vpm
+flachenladungsdichte	0	sigma = Q/A	sigma:Cpm2 Q:C A:m2
+potenzial-im-elektrischen-feld	2	varphi = -1/(4*pi*varepsilon_0*varepsilon_r)*Q/r	varphi:V varepsilon_0:AspVm=8.8541878128e-12 varepsilon_r:1=1 Q:C r:m
+spannung-im-wechselstromkreis	1	U_eff = U_max/sqrt(2)	U_eff:V U_max:V
+stromstarke-im-wechselstromkreis	1	I_eff = I_max/sqrt(2)	I_eff:A I_max:A
+kapazitiver-und-induktiver-widerstand-im	0	x_C = 1/(omega*C)	x_C:Ohm omega:radps C:Fd
+kapazitiver-und-induktiver-widerstand-im	1	x_L = omega*L	x_L:Ohm omega:radps L:H
+reihenschaltung-aus-kapazitivem-induktiv	0	Z = sqrt(R^2 + (X_L - X_C)^2)	Z:Ohm R:Ohm X_L:Ohm X_C:Ohm
+leistung-im-wechselstromkreis	0	P_S = U_eff*I_eff	P_S:W U_eff:V I_eff:A
+leistung-im-wechselstromkreis	1	P_W = U_eff*I_eff*cos(Deltavarphi)	P_W:W U_eff:V I_eff:A Deltavarphi:deg
+leistung-im-wechselstromkreis	2	P_B = U_eff*I_eff*sin(Deltavarphi)	P_B:W U_eff:V I_eff:A Deltavarphi:deg
+kapazitat-eines-kondensators	0	C = Q/U	C:Fd Q:C U:V
+kapazitat-eines-kondensators	1	C = varepsilon_0*varepsilon_r*A/d	C:Fd varepsilon_0:AspVm=8.8541878128e-12 varepsilon_r:1=1 A:m2 d:m
+energie-des-geladenen-kondensators-elekt	0	E = 1/2*C*U^2	E:J C:Fd U:V
+aufladen-eines-kondensators	0	U_C = U_0*(1 - exp(-t/(R*C)))	U_C:V U_0:V t:s R:Ohm C:Fd	U_C=U_{C}|Spannung am Kondensator;U_0=U_{0}|Quellenspannung;t=t|Zeit;R=R|Widerstand;C=C|Kapazität
+entladen-eines-kondensators	0	U_C = U_0*exp(-t/(R*C))	U_C:V U_0:V t:s R:Ohm C:Fd
+magnetische-flussdichte	0	B = F/(I*s)	B:T F:N I:A s:m
+magnetische-flussdichte	1	B = mu_0*mu_r*I/(2*pi*r)	B:T mu_0:VspAm=1.25663706212e-6 mu_r:1=1 I:A r:m
+magnetische-flussdichte	2	B = mu_0*mu_r*N*I/l	B:T mu_0:VspAm=1.25663706212e-6 mu_r:1=1 N:1 I:A l:m
+magnetische-feldstarke	0	H = N*I/l	H:Apm N:1 I:A l:m
+magnetische-feldstarke	1	H = I/(2*pi*r)	H:Apm I:A r:m
+lorentz-kraft-auf-bewegte-ladungstrager	1	F_L = q*v*B*sin(alpha)	F_L:N q:C=1.602176634e-19 v:mps B:T alpha:deg=90
+lorentz-kraft-auf-bewegte-ladungstrager	2	F_L = q*v*B	F_L:N q:C=1.602176634e-19 v:mps B:T
+hall-spannung	0	U_H = R_H*I*B/d	U_H:V R_H:m3pC I:A B:T d:m
+hall-spannung	1	U_H = b*v*B	U_H:V b:m v:mps B:T
+hall-spannung	2	R_H = 1/(n*q)	R_H:m3pC n:pm3 q:C=1.602176634e-19
+magnetischer-fluss	0	phi = B*A*cos(varphi)	phi:Wb B:T A:m2 varphi:deg=0
+induktion-durch-anderung-der-magnetische	0	U_ind = -N*A_perp*DB/Dt	U_ind:V N:1 A_perp:m2 DB:T Dt:s	U_ind=U_{ind}|induzierte Spannung;N=N|Windungszahl;A_perp=A_{\perp}|wirksamer Flächeninhalt;DB=\mathrm{\Delta}B|Änderung der Flussdichte;Dt=\mathrm{\Delta}t|Zeitspanne
+induktion-durch-anderung-des-wirksamen-f	0	U_ind = -N*B*DA/Dt	U_ind:V N:1 B:T DA:m2 Dt:s	U_ind=U_{ind}|induzierte Spannung;N=N|Windungszahl;B=B|magnetische Flussdichte;DA=\mathrm{\Delta}A_{\perp}|Änderung des wirksamen Flächeninhalts;Dt=\mathrm{\Delta}t|Zeitspanne
+induktionsspannung-am-bewegten-leiter-im	0	U_ind = -B*l*v	U_ind:V B:T l:m v:mps
+verhaltnis-der-spannungen-eines-unbelast	0	U_1/U_2 = N_1/N_2	U_2:V U_1:V N_1:1 N_2:1
+verhaltnis-der-strome-eines-stark-belast	0	I_1/I_2 = N_2/N_1	I_2:A I_1:A N_1:1 N_2:1
+induktivitat-einer-langgestreckten-spule	0	L = mu_0*mu_r*N^2*A/l	L:H mu_0:VspAm=1.25663706212e-6 mu_r:1=1 N:1 A:m2 l:m
+selbstinduktionsspannung-einer-spule	0	U_ind = -L*DI/Dt	U_ind:V L:H DI:A Dt:s	DI=\mathrm{\Delta}I|Änderung der Stromstärke;Dt=\mathrm{\Delta}t|Zeitspanne
+energie-der-stromdurchflossenen-spule-ma	0	E = 1/2*L*I^2	E:J L:H I:A
+schaltvorgange-an-einer-spule	0	I = I_0*(1 - exp(-R/L*t))	I:A I_0:A R:Ohm L:H t:s
+schaltvorgange-an-einer-spule	1	I = I_0*exp(-R/L*t)	I:A I_0:A R:Ohm L:H t:s
+periodendauer-einer-ungedampften-elektro	0	T = 2*pi*sqrt(L*C)	T:s L:H C:Fd
+grundfrequenz-eines-dipols	0	f = c/(2*l)	f:Hz c:mps=2.99792458e8 l:m
+ausbreitungsgeschwindigkeit-elektromagne	0	c = 1/sqrt(varepsilon_0*mu_0)	c:mps varepsilon_0:AspVm=8.8541878128e-12 mu_0:VspAm=1.25663706212e-6
+intensitat-ungedampfter-elektromagnetisc	0	I = P/A	I:Wpm2 P:W A:m2
+intensitat-ungedampfter-elektromagnetisc	1	I = 1/2*c*varepsilon_0*E_max^2	I:Wpm2 c:mps=2.99792458e8 varepsilon_0:AspVm=8.8541878128e-12 E_max:Vpm
+brechungsgesetz	1	sin(alpha)/sin(beta) = n_2/n_1	beta:deg alpha:deg n_1:1=1 n_2:1=1.5	n_1=n_{1}|Brechzahl des ersten Mediums;n_2=n_{2}|Brechzahl des zweiten Mediums
+brechungsgesetz	1	sin(alpha)/sin(beta) = c_1/c_2	beta:deg alpha:deg c_1:mps c_2:mps	c_1=c_{1}|Lichtgeschwindigkeit im ersten Medium;c_2=c_{2}|Lichtgeschwindigkeit im zweiten Medium
+brechzahl	0	n = c_Vakuum/c_Medium	n:1 c_Vakuum:mps=2.99792458e8 c_Medium:mps
+grenzwinkel-der-totalreflexion	0	sin(alpha_G) = n_2/n_1	alpha_G:deg n_1:1=1.5 n_2:1=1	n_1=n_{1}|Brechzahl des dichteren Mediums;n_2=n_{2}|Brechzahl des dünneren Mediums
+abbildungsgleichung-fur-dunne-linsen-und	0	1/f = 1/g + 1/b	f:m g:m b:m
+abbildungsmassstab-fur-dunne-linsen-und-	0	A = B/G	A:1 B:m G:m
+abbildungsmassstab-fur-dunne-linsen-und-	0	A = b/g	A:1 b:m g:m
+doppelspalt	0	k*lambda/g = sin(alpha_k)	alpha_k:deg k:1=1 lambda:m g:m	k=k|Ordnung
+doppelspalt	2	(2*k - 1)*1/2*lambda/g = sin(alpha_k)	alpha_k:deg k:1=1 lambda:m g:m	k=k|Ordnung
+gitter	0	k*lambda/g = sin(alpha_k)	alpha_k:deg k:1=1 lambda:m g:m	k=k|Ordnung
+einzelspalt	0	k*lambda/d = sin(alpha_k)	alpha_k:deg k:1=1 lambda:m d:m	k=k|Ordnung
+einzelspalt	2	(2*k + 1)*1/2*lambda/d = sin(alpha_k)	alpha_k:deg k:1=1 lambda:m d:m	k=k|Ordnung
+bragg-beziehung	0	2*d*sin(varphi_k) = k*lambda	varphi_k:deg d:m k:1=1 lambda:m	k=k|Ordnung
+rayleigh-sches-kriterium-der-auflosung	0	alpha_k = 1.22*lambda/d	alpha_k:deg lambda:m d:m
+durchlassigkeit-beim-linearen-polarisati	0	I/I_0 = cos(varphi)^2	I:Wpm2 I_0:Wpm2 varphi:deg
+brewster-gesetz-zur-polarisation-des-lic	1	tan(varepsilon_P) = n_2/n_1	varepsilon_P:deg n_1:1=1 n_2:1=1.5	n_1=n_{1}|Brechzahl des ersten Mediums;n_2=n_{2}|Brechzahl des zweiten Mediums
+energie-eines-photons	0	E = h*f	E:J h:Js=6.62607015e-34 f:Hz
+energiebilanz-beim-fotoeffekt	0	E_kin = h*f - W_A	E_kin:J@E_kin,max h:Js=6.62607015e-34 f:Hz W_A:J
+impuls-eines-photons	0	p = E/c	p:Ns E:J c:mps=2.99792458e8
+wellenlange-eines-quantenobjekts-de-brog	0	lambda = h/p	lambda:m h:Js=6.62607015e-34 p:Ns
+compton-effekt	0	Deltalambda = lambda_C*(1 - cos(varphi))	Deltalambda:m lambda_C:m=2.42631e-12 varphi:deg
+frequenzbedingung-fur-ubergange-zwischen	0	h*f = DeltaE	f:Hz h:Js=6.62607015e-34 DeltaE:J
+spektrallinien-des-wasserstoffatoms	0	f = c*R_H*(1/n^2 - 1/m^2)	f:Hz c:mps=2.99792458e8 R_H:pm=1.096776e7 n:1=2 m:1=3	n=n|untere Quantenzahl;m=m|obere Quantenzahl
+energieniveaus-des-wasserstoffatoms-ohne	1	E_n = -13.6*1.602176634e-19/n^2	E_n:J n:1=1	n=n|Hauptquantenzahl
+energieniveaus-eines-ein-elektronen-atom	1	E_n = -13.6*1.602176634e-19*Z^2/n^2	E_n:J Z:1 n:1=1	n=n|Hauptquantenzahl
+moseley-gesetz-fur-die-linie-eines-rontg	0	E = 13.6*1.602176634e-19*3/4*(Z - 1)^2	E:J@E_K_alpha Z:1
+energie-im-eindimensionalen-potenzialtop	0	E_n = h^2/(8*m*L^2)*n^2	E_n:J h:Js=6.62607015e-34 m:kg=9.1093837015e-31 L:m n:1=1	n=n|Quantenzahl
+materiewellenlange-bei-stationaren-zusta	0	lambda_n = 2*L/n	lambda_n:m L:m n:1=1	n=n|Quantenzahl
+grundgleichung-der-warmelehre	0	Q = c*m*DT	Q:J c:JpkgK=4.183 m:kg DT:dK	DT=\mathrm{\Delta}T|Temperaturänderung
+entropieanderung	0	DS = Q_rev/T	DS:JpK Q_rev:J T:K	DS=\mathrm{\Delta}S|Entropieänderung
+1-hauptsatz	0	DU = Q + W	DU:J Q:J W:J	DU=\mathrm{\Delta}U|Änderung der inneren Energie
+verdampfungswarme	0	Q_V = q_V*m	Q_V:J q_V:Jpkg=2256 m:kg
+schmelzwarme	0	Q_S = q_S*m	Q_S:J q_S:Jpkg=334 m:kg
+warmeleitung	0	Q = lambda*A*DT/d*Dt	Q:J lambda:WpmK A:m2 DT:dK d:m Dt:s	DT=\mathrm{\Delta}T|Temperaturunterschied;Dt=\mathrm{\Delta}t|Zeitspanne
+thermische-langenanderung	0	Dl = alpha*l_0*DT	Dl:m alpha:pK l_0:m DT:dK	Dl=\mathrm{\Delta}l|Längenänderung;DT=\mathrm{\Delta}T|Temperaturänderung
+thermische-volumenanderung	0	DV = gamma*V_0*DT	DV:m3 gamma:pK V_0:m3 DT:dK	DV=\mathrm{\Delta}V|Volumenänderung;DT=\mathrm{\Delta}T|Temperaturänderung
+lorentz-faktor	0	gamma = 1/sqrt(1 - (v/c)^2)	gamma:1 v:mps c:mps=2.99792458e8
+zeitdilatation	0	Deltat = gamma*Deltat_0	Deltat:s gamma:1 Deltat_0:s
+langenkontraktion	0	l = l_0/gamma	l:m l_0:m gamma:1
+impuls-2	0	p = gamma*m*v	p:Ns gamma:1 m:kg v:mps
+energie	0	E = gamma*m*c^2	E:J gamma:1 m:kg c:mps=2.99792458e8
+energie-impuls-beziehung	0	E^2 = c^2*p^2 + E_0^2	E:J c:mps=2.99792458e8 p:Ns E_0:J
+nukleonen	0	A = Z + N	A:1 Z:1 N:1
+zerfallsgesetz	0	N = N_0*exp(-lambda*t)	N:1 N_0:1 lambda:ps t:s
+zerfallsgesetz	1	N = N_0*(1/2)^(t/T_half)	N:1 N_0:1 t:s T_half:s@T_1/2
+absorptionsgesetz	0	z = z_0*exp(-mu*d)	z:'1/s' z_0:'1/s' mu:pm d:m	d=d|Dicke des Absorbers
+absorptionsgesetz	1	z = z_0*(1/2)^(d/D_half)	z:'1/s' z_0:'1/s' d:m D_half:m@D_1/2	d=d|Dicke des Absorbers
+aktivitat-einer-radioaktiven-substanz	0	A = lambda*N	A:Bq lambda:ps N:1
+energiedosis	0	D = E/m	D:Gy E:J m:kg
+aquivalentdosis	0	H = D*q	H:Sv D:Gy q:1
+bindungsenergie-des-kerns	0	E_B = Deltam*c^2	E_B:J Deltam:kg c:mps=2.99792458e8
+freiwerdende-energie-bei-kernreaktionen-	0	Q = (m_vor - m_nach)*c^2	Q:J m_vor:kg m_nach:kg c:mps=2.99792458e8
+freiwerdende-energie-bei-kernreaktionen-	1	r_K = 1.4e-15*A^(1/3)	r_K:m A:1
+3-kepler-sches-gesetz	0	T_1^2/T_2^2 = a_1^3/a_2^3	T_1:s T_2:s a_1:dist a_2:dist	T_1=T_{1}|Umlaufzeit des ersten Körpers;T_2=T_{2}|Umlaufzeit des zweiten Körpers;a_1=a_{1}|große Halbachse des ersten;a_2=a_{2}|große Halbachse des zweiten
+bahngeschwindigkeit-eines-korpers-auf-ei	0	v = sqrt(G*M*(2/r - 1/a))	v:mps G:Nm2pkg2=6.6743e-11 M:kg r:dist a:dist
+zweikorperproblem	0	T^2/a^3 = 4*pi^2/(G*(m_1 + m_2))	T:s a:dist G:Nm2pkg2=6.6743e-11 m_1:kg m_2:kg	a=a|große Halbachse (a₁ + a₂);m_1=m_{1}|Masse des ersten Körpers;m_2=m_{2}|Masse des zweiten Körpers
+schwerpunktsatz	0	m_1*a_1 = m_2*a_2	m_1:kg a_1:dist m_2:kg a_2:dist	m_1=m_{1}|Masse des ersten Körpers;m_2=m_{2}|Masse des zweiten Körpers;a_1=a_{1}|Abstand des ersten vom Schwerpunkt;a_2=a_{2}|Abstand des zweiten vom Schwerpunkt
+kreisbahngeschwindigkeit	0	v = sqrt(G*M/r)	v:mps G:Nm2pkg2=6.6743e-11 M:kg r:dist
+fluchtgeschwindigkeit	0	v = sqrt(2*G*M/r)	v:mps G:Nm2pkg2=6.6743e-11 M:kg r:dist
+schwarzschild-radius-eines-schwarzen-loc	0	R_S = 2*G*M/c^2	R_S:dist G:Nm2pkg2=6.6743e-11 M:kg c:mps=2.99792458e8
+bestrahlungsstarke	0	E = phi/(4*pi*r^2)	E:Wpm2 phi:W r:dist
+stefan-boltzmann-gesetz-fur-schwarze-str	0	phi = sigma*A*T^4	phi:W sigma:Wpm2K4=5.670374419e-8 A:m2 T:K
+wien-sches-verschiebungsgesetz	0	lambda_max*T = b	lambda_max:m T:K b:mK=2.897771955e-3
+trigonometrische-parallaxe-p-in-bogensek	0	r = 1/p	r:'pc' p:'″'
+beziehung-zwischen-den-scheinbaren-helli	0	m_1 - m_2 = -2.5*lg(E_1/E_2)	m_1:1 m_2:1 E_1:Wpm2 E_2:Wpm2	m_1=m_{1}|scheinbare Helligkeit des ersten Sterns;m_2=m_{2}|scheinbare Helligkeit des zweiten Sterns;E_1=E_{1}|Bestrahlungsstärke durch den ersten;E_2=E_{2}|Bestrahlungsstärke durch den zweiten
+beziehung-zwischen-den-absoluten-helligk	0	M_1 - M_2 = -2.5*lg(L_1/L_2)	M_1:1 M_2:1 L_1:W L_2:W	M_1=M_{1}|absolute Helligkeit des ersten Sterns;M_2=M_{2}|absolute Helligkeit des zweiten Sterns;L_1=L_{1}|Leuchtkraft des ersten;L_2=L_{2}|Leuchtkraft des zweiten
+entfernungsmodul-eines-sternes	0	m - M = 5*lg(r/10)	r:'pc' m:1 M:1
+empirische-perioden-helligkeits-beziehun	0	M = -1.84 - 2.24*lg(p)	M:1 p:'d'
+hubble-beziehung	0	v = H_0*r	v:'km/s' H_0:'km/(s·Mpc)'=68 r:'Mpc'

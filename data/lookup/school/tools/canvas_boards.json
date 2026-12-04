@@ -1,0 +1,21 @@
+[
+ {"file": "School.dc.html", "w": 390, "h": 844, "props": {}, "title": "Start · Mathe: one search, tabs, areas, each topic with its formula (tap Quadratische Gleichungen, Pythagoras or LGS)"},
+ {"file": "SchoolPhysik.dc.html", "w": 390, "h": 844, "props": {"tab": "Physik"}, "title": "Start · Physik tab (tap Geschwindigkeit or Elektromagnetischer Schwingkreis)"},
+ {"file": "SchoolSearch.dc.html", "w": 390, "h": 844, "props": {"query": "Energie"}, "title": "Search covers all subjects, hits grouped by subject and area"},
+ {"file": "SchoolQuadrat.dc.html", "w": 390, "h": 844, "props": {"screen": "topic", "topic": "quadrat"}, "title": "Topic · rule box, quoted text with […] and credit, Selbst rechnen at the bottom"},
+ {"file": "SchoolPythagoras.dc.html", "w": 390, "h": 844, "props": {"screen": "topic", "topic": "pythagoras", "orig": true}, "title": "Topic · figure, German quote, OpenStax translation with the English original opened"},
+ {"file": "SchoolGeschw.dc.html", "w": 390, "h": 844, "props": {"screen": "topic", "topic": "geschw"}, "title": "Topic · physics, quote cut (“gekürzt”)"},
+ {"file": "SchoolLgs.dc.html", "w": 390, "h": 844, "props": {"screen": "topic", "topic": "lgs"}, "title": "Topic · OpenStax translation in place of the German quote"},
+ {"file": "SchoolLc.dc.html", "w": 390, "h": 844, "props": {"screen": "topic", "topic": "lc"}, "title": "Topic · formula only: the legend with units"},
+ {"file": "SchoolCalc.dc.html", "w": 390, "h": 844, "props": {"screen": "calc"}, "title": "Selbst rechnen · live result, Rechenweg as in the source’s example (type a, b, c)"},
+ {"file": "SchoolCalcIrr.dc.html", "w": 390, "h": 844, "props": {"screen": "calc", "a": "2", "b": "3", "c": "-1"}, "title": "Selbst rechnen · roots that stay as square roots, with ≈ values"},
+ {"file": "SchoolCalcNone.dc.html", "w": 390, "h": 844, "props": {"screen": "calc", "a": "1", "b": "2", "c": "5"}, "title": "Selbst rechnen · D < 0: no real solution, the Rechenweg stops"},
+ {"file": "SchoolCalcDark.dc.html", "w": 390, "h": 844, "props": {"screen": "calc", "dark": true}, "title": "Selbst rechnen · dark"},
+ {"file": "SchoolCalc360.dc.html", "w": 360, "h": 800, "props": {"screen": "calc", "a": "3", "b": "-2", "c": "-1", "fs": 1.15, "width": 360, "height": 800}, "title": "Selbst rechnen · 360 dp, font scale 1.15, fractions"},
+ {"file": "SchoolTopic360.dc.html", "w": 360, "h": 800, "props": {"screen": "topic", "topic": "pythagoras", "fs": 1.15, "width": 360, "height": 800}, "title": "Topic · 360 dp, font scale 1.15"},
+ {"file": "SchoolListDark.dc.html", "w": 390, "h": 844, "props": {"dark": true}, "title": "Start · dark"},
+ {"file": "SchoolEnList.dc.html", "w": 390, "h": 844, "props": {"english": true}, "title": "English · Maths tab"},
+ {"file": "SchoolEnQuadrat.dc.html", "w": 390, "h": 844, "props": {"english": true, "screen": "topic", "topic": "quadrat"}, "title": "English · topic: OpenStax original with its credit"},
+ {"file": "SchoolEnLc.dc.html", "w": 390, "h": 844, "props": {"english": true, "screen": "topic", "topic": "lc"}, "title": "English · formula only: English legend"},
+ {"file": "SchoolEnCalc.dc.html", "w": 390, "h": 844, "props": {"english": true, "screen": "calc"}, "title": "English · Work it out (labels to be confirmed)"}
+]

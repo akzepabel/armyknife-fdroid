@@ -1,0 +1,3 @@
+Inland waterways in English: the signs, vessel lights and sound signals now show the German regulation's pictures with our English translation. Text no longer turns (c) into © or -> into an arrow. Open-source licences: Army Knife's own licence (GPL 3.0 or later) is listed.
+
+Small changes behind the scenes; nothing you'll notice in the app.

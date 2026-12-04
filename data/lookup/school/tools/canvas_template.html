@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Formelsammlung, school helper</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+input::placeholder{color:#8A8B8F}
+.sc{scrollbar-width:none}.sc::-webkit-scrollbar{display:none}
+math{font-family:'Latin Modern Math','STIX Two Math','Cambria Math',math}
+.row{flex-shrink:0;width:100%;box-sizing:border-box;min-height:64px;border:none;border-radius:20px;padding:10px 16px;font-family:inherit;text-align:left;display:flex;flex-direction:column;justify-content:center;gap:4px;cursor:pointer}
+.rt{font-weight:800;line-height:1.3}
+.rf{display:block;max-width:100%;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(to right,#000 86%,transparent);mask-image:linear-gradient(to right,#000 86%,transparent)}
+.rf math{font-size:1.05em}
+.area{margin:12px 4px 0;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.subj{margin:8px 4px 0;font-weight:800}
+.box{border-radius:28px;padding:8px 16px;overflow-x:auto;font-size:1.3em}
+.fig{border-radius:20px;padding:12px;display:flex;justify-content:center}
+.fig svg{width:100%;max-width:300px;height:auto}
+.blocks{display:flex;flex-direction:column;gap:24px}
+.q{display:flex;flex-direction:column;gap:8px}
+.lab{font-size:.75em;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.txt{line-height:1.5;font-weight:500}
+.txt p{margin:0 0 8px}.txt p:last-child{margin-bottom:0}
+.txt ul,.txt ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.txt .dm{overflow-x:auto;padding:2px 0}
+.txt .elide{opacity:.6}
+.txt math[display=block]{margin:6px 0}
+.credit{margin:0;font-size:.8em;line-height:1.45;font-weight:600}
+.credit a{color:inherit}
+.fold{align-self:flex-start;min-height:48px;box-sizing:border-box;padding:0 12px 0 16px;border:none;border-radius:24px;background:transparent;font-family:inherit;font-size:.875em;font-weight:800;display:flex;align-items:center;gap:6px;cursor:pointer}
+.orig{margin:0;padding:12px 16px 12px 32px;border-radius:16px;font-size:.9em;line-height:1.45;display:flex;flex-direction:column;gap:4px}
+.legend{display:flex;flex-direction:column;gap:8px}
+.lg{display:flex;gap:12px;line-height:1.4;font-weight:600}
+.sym{min-width:48px;flex-shrink:0;font-family:'Latin Modern Math','STIX Two Math',Georgia,serif;font-style:italic;font-size:1.1em}
+.step{display:flex;flex-direction:column;gap:2px}
+.calcm{overflow-x:auto;font-size:1.15em}
+.calcm math[display=block]{margin:4px 0}
+.res math{font-size:1.25em}
+</style>
+</helmet>
+<div style="width: {{W}}; height: {{H}}; box-sizing: border-box; padding: 52px 16px 0; background: {{t.bg}}; color: {{t.text}}; font-family: 'Manrope', system-ui, sans-serif; display: flex; flex-direction: column; gap: 12px; overflow: hidden; position: relative">
+
+  <!-- ============ THE LIST: one search for all subjects, tabs, areas, topics ============ -->
+  <sc-if value="{{isList}}" hint-placeholder-val="{{ true }}">
+    <div style="display: flex; align-items: center; gap: 12px; flex-shrink: 0">
+      <a href="Main.dc.html" aria-label="{{L.back}}" style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 24px; background: {{t.surface2}}; color: {{t.text}}; display: flex; align-items: center; justify-content: center">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </a>
+      <label style="flex: 1; min-width: 0; height: 48px; box-sizing: border-box; padding: 0 16px; border-radius: 24px; background: {{t.surface}}; display: flex; align-items: center; gap: 12px; color: {{t.muted}}">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 11a7 7 0 1 0 14 0a7 7 0 1 0-14 0 M20 20l-4-4"></path></svg>
+        <input type="search" value="{{query}}" onInput="{{onQuery}}" placeholder="{{L.hint}}" aria-label="{{L.find}}" style="flex: 1; min-width: 0; border: none; outline: none; background: transparent; color: {{t.text}}; font-family: inherit; font-size: {{z.s16}}; font-weight: 700">
+      </label>
+    </div>
+    <div role="tablist" style="flex-shrink: 0; height: 48px; box-sizing: border-box; padding: 4px; border-radius: 24px; background: {{t.surface2}}; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+      <sc-for list="{{tabs}}" as="b" hint-placeholder-count="3">
+        <button type="button" role="tab" aria-selected="{{b.on}}" onClick="{{b.pick}}" style="min-width: 0; padding: 0 2px; border: none; border-radius: 20px; background: {{b.bg}}; color: {{b.fg}}; font-family: inherit; font-size: {{z.s14}}; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer">{{b.label}}</button>
+      </sc-for>
+      <a href="FsElements.dc.html" role="tab" aria-selected="false" style="min-width: 0; padding: 0 2px; border-radius: 20px; color: {{t.muted}}; font-size: {{z.s14}}; font-weight: 800; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; justify-content: center">{{L.elements}}</a>
+    </div>
+    <div class="sc" style="flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding-bottom: 16px">
+@@LIST@@
+      <sc-if value="{{noHits}}" hint-placeholder-val="{{ false }}">
+        <span style="margin: 8px 4px; font-size: {{z.s15}}; font-weight: 700; color: {{t.muted}}">{{L.nothing}}</span>
+      </sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ============ A TOPIC: rule box, figure, quoted blocks with credits (or the legend), Selbst rechnen ============ -->
+  <sc-if value="{{isTopic}}" hint-placeholder-val="{{ false }}">
+    <div style="display: flex; align-items: center; flex-shrink: 0">
+      <button type="button" onClick="{{toList}}" aria-label="{{L.back}}" style="width: 48px; height: 48px; flex-shrink: 0; border: none; border-radius: 24px; background: {{t.surface2}}; color: {{t.text}}; display: flex; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+    </div>
+    <div class="sc" style="flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; padding-bottom: 16px; font-size: {{z.s16}}">
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="font-size: {{z.s12}}; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: {{p.ink}}">{{top.kicker}}</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: {{z.s24}}; line-height: 1.25; font-weight: 600; overflow-wrap: anywhere; hyphens: auto">{{top.title}}</span>
+      </div>
+@@TOPICS@@
+    </div>
+    <sc-if value="{{canCalc}}" hint-placeholder-val="{{ false }}">
+      <div style="flex-shrink: 0; padding-bottom: 16px">
+        <button type="button" onClick="{{openCalc}}" style="width: 100%; height: 56px; border: none; border-radius: 28px; background: {{p.accent}}; color: #FFFFFF; font-family: inherit; font-size: {{z.s16}}; font-weight: 800; cursor: pointer">{{L.calc}}</button>
+      </div>
+    </sc-if>
+  </sc-if>
+
+  <!-- ============ SELBST RECHNEN: abc-Formel, live, with the Rechenweg ============ -->
+  <sc-if value="{{isCalc}}" hint-placeholder-val="{{ false }}">
+    <div style="display: flex; align-items: center; gap: 12px; flex-shrink: 0">
+      <button type="button" onClick="{{toTopic}}" aria-label="{{L.back}}" style="width: 48px; height: 48px; flex-shrink: 0; border: none; border-radius: 24px; background: {{t.surface2}}; color: {{t.text}}; display: flex; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+      <span style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: {{z.s21}}; line-height: 1.25; font-weight: 600">{{L.calc}}</span>
+        <span style="font-size: {{z.s13}}; font-weight: 700; color: {{t.muted}}; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{top.title}}</span>
+      </span>
+    </div>
+    <div class="sc" style="flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px; font-size: {{z.s16}}">
+      <div class="calcm" style="border-radius: 20px; background: {{t.surface}}; padding: 4px 16px">@@EQ@@</div>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <sc-for list="{{fields}}" as="f" hint-placeholder-count="3">
+          <label style="height: 56px; box-sizing: border-box; padding: 0 12px; border-radius: 20px; background: {{t.surface}}; box-shadow: inset 0 0 0 2px {{f.ring}}; display: flex; align-items: center; gap: 6px">
+            <span style="flex-shrink: 0; font-family: 'Latin Modern Math', 'STIX Two Math', Georgia, serif; font-style: italic; font-size: {{z.s21}}">{{f.name}}</span>
+            <span style="flex-shrink: 0; font-size: {{z.s18}}; color: {{t.muted}}">=</span>
+            <input type="text" inputmode="decimal" value="{{f.text}}" onInput="{{f.onInput}}" aria-label="{{f.name}}" style="flex: 1; min-width: 0; width: 0; border: none; outline: none; background: transparent; color: {{t.text}}; font-family: 'Space Grotesk', sans-serif; font-size: {{z.s21}}; font-weight: 600; font-variant-numeric: tabular-nums">
+          </label>
+        </sc-for>
+      </div>
+      <sc-if value="{{k.azero}}" hint-placeholder-val="{{ false }}">
+        <span style="margin: 0 4px; font-size: {{z.s15}}; font-weight: 700; color: {{t.muted}}">{{L.azero}}</span>
+      </sc-if>
+      <sc-if value="{{k.ok}}" hint-placeholder-val="{{ true }}">
+        <div class="res" style="border-radius: 28px; background: {{p.tint}}; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+          <span style="font-size: {{z.s12}}; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: {{p.ink}}">{{k.count}}</span>
+          <sc-if value="{{k.two}}" hint-placeholder-val="{{ true }}">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; column-gap: 32px; row-gap: 8px">@@R1@@@@R2@@</div>
+          </sc-if>
+          <sc-if value="{{k.single}}" hint-placeholder-val="{{ false }}"><div>@@RES1@@</div></sc-if>
+        </div>
+        <span style="margin: 8px 4px 0; font-size: {{z.s12}}; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: {{t.muted}}">{{L.way}}</span>
+        <div style="border-radius: 20px; background: {{t.surface}}; padding: 12px 16px; display: flex; flex-direction: column; gap: 12px">
+          <div class="step">
+            <span style="font-size: {{z.s13}}; font-weight: 800; color: {{t.muted}}">{{L.disc}}</span>
+            <div class="calcm">@@DISC@@</div>
+          </div>
+          <sc-if value="{{k.solv}}" hint-placeholder-val="{{ true }}">
+            <div class="step">
+              <span style="font-size: {{z.s13}}; font-weight: 800; color: {{t.muted}}">{{L.form}}</span>
+              <div class="calcm">@@FORM@@@@S2@@@@S3@@<sc-if value="{{k.square}}" hint-placeholder-val="{{ true }}">@@S4@@</sc-if></div>
+            </div>
+            <div class="step">
+              <span style="font-size: {{z.s13}}; font-weight: 800; color: {{t.muted}}">{{L.sol}}</span>
+              <div class="calcm">
+                <sc-if value="{{k.two}}" hint-placeholder-val="{{ true }}">@@R1@@@@R2@@</sc-if>
+                <sc-if value="{{k.single}}" hint-placeholder-val="{{ false }}">@@ONE@@</sc-if>
+              </div>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"screen":{"editor":"enum","options":["list","topic","calc"],"default":"list"},"tab":{"editor":"enum","options":["Mathe","Physik","Chemie"],"default":"Mathe"},"topic":{"editor":"enum","options":["quadrat","pythagoras","geschw","lgs","lc"],"default":"quadrat"},"query":{"editor":"text","default":""},"a":{"editor":"text","default":"1"},"b":{"editor":"text","default":"-1"},"c":{"editor":"text","default":"-2"},"orig":{"editor":"boolean","default":false},"english":{"editor":"boolean","default":false},"dark":{"editor":"boolean","default":false},"fs":{"editor":"float","default":1,"min":1,"max":1.3,"step":0.05},"width":{"editor":"int","default":390},"height":{"editor":"int","default":844},"$preview":{"width":390,"height":844}}'>
+var DATA = @@DATA@@;
+var PAL = { accent: '#6B3592', tint: '#ECDEF4', ink: '#3B1D50', darkTint: '#251A30', darkInk: '#CFAEE2' };
+function theme(dark) {
+  return dark
+    ? { bg: '#111214', surface: '#1B1C1F', surface2: '#26282C', text: '#F1EFEA', muted: '#A2A3A7', outline: '#303237' }
+    : { bg: '#F3F1EC', surface: '#FFFFFF', surface2: '#E7E3DB', text: '#17181A', muted: '#5C5D61', outline: '#D6D1C7' };
+}
+var STR = {
+  de: { back: 'Zurück', find: 'Suchen', hint: 'Pythagoras, Ohm, pH', elements: 'Elemente', nothing: 'Nichts gefunden',
+        calc: 'Selbst rechnen', way: 'Rechenweg', disc: 'Diskriminante', form: 'Formel aufstellen', sol: 'Lösungen',
+        two: '2 Lösungen', one: '1 Lösung', none: 'Keine reelle Lösung', azero: 'a darf nicht 0 sein',
+        subj: { Mathe: 'Mathe', Physik: 'Physik', Chemie: 'Chemie' } },
+  en: { back: 'Back', find: 'Search', hint: 'Pythagoras, Ohm, pH', elements: 'Elements', nothing: 'Nothing found',
+        calc: 'Work it out', way: 'Working', disc: 'Discriminant', form: 'Substitute', sol: 'Solutions',
+        two: '2 solutions', one: '1 solution', none: 'No real solutions', azero: 'a must not be 0',
+        subj: { Mathe: 'Maths', Physik: 'Physics', Chemie: 'Chemistry' } }
+};
+function num(s) {
+  if (s == null) return NaN;
+  s = String(s).trim().replace(/−/g, '-').replace(',', '.');
+  if (s === '' || s === '-' || s === '.') return NaN;
+  return Number(s);
+}
+function fmt(x, en) {
+  if (Math.abs(x) < 1e-12) x = 0;
+  var s = String(Math.round(x * 1e6) / 1e6);
+  if (s.indexOf('e') >= 0) s = x.toPrecision(6);
+  s = s.replace('-', '−');
+  return en ? s : s.replace('.', ',');
+}
+function par(x, en) { return x < 0 ? '(' + fmt(x, en) + ')' : fmt(x, en); }
+function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+function value(n, d, exact, en) {
+  if (exact) {
+    var g = gcd(n, d) || 1; n /= g; d /= g; if (d < 0) { n = -n; d = -d; }
+    if (d === 1) return { isNum: true, isFrac: false, txt: fmt(n, en) };
+    return { isNum: false, isFrac: true, sgn: n < 0 ? '−' : '', num: fmt(Math.abs(n), en), den: fmt(d, en) };
+  }
+  return { isNum: true, isFrac: false, txt: fmt(n / d, en) };
+}
+function abc(as, bs, cs, en, S) {
+  var a = num(as), b = num(bs), c = num(cs);
+  var none = { isNum: true, isFrac: false, txt: '' };
+  var k = { ok: false, empty: false, azero: false, two: false, single: false, solv: false, square: false, irr: false, x0: none, x1: none, x2: none };
+  if (isNaN(a) || isNaN(b) || isNaN(c)) { k.empty = true; return k; }
+  if (a === 0) { k.azero = true; return k; }
+  var ints = Number.isInteger(a) && Number.isInteger(b) && Number.isInteger(c);
+  var D = Math.round((b * b - 4 * a * c) * 1e9) / 1e9;
+  var r = D >= 0 ? Math.sqrt(D) : NaN;
+  var square = D >= 0 && Math.abs(r * 1e6 - Math.round(r * 1e6)) < 1e-6;
+  k.ok = true; k.aP = par(a, en); k.bP = par(b, en); k.cP = par(c, en); k.D = fmt(D, en);
+  k.rel = D > 0 ? '>' : (D < 0 ? '<' : '='); k.nb = fmt(-b, en); k.b2 = fmt(b * b, en);
+  k.op = -4 * a * c >= 0 ? '+' : '−'; k.m4 = fmt(Math.abs(4 * a * c), en); k.den = fmt(2 * a, en);
+  k.two = D > 0; k.single = D === 0; k.solv = D >= 0; k.square = square; k.irr = D > 0 && !square;
+  k.count = D > 0 ? S.two : (D === 0 ? S.one : S.none);
+  if (square) {
+    var exact = ints && Number.isInteger(Math.round(r * 1e9) / 1e9);
+    var ri = exact ? Math.round(r) : r;
+    k.r = fmt(r, en); k.rr = '=';
+    k.x1 = value(-b - ri, 2 * a, exact, en); k.x2 = value(-b + ri, 2 * a, exact, en); k.x0 = value(-b, 2 * a, ints, en);
+  } else if (D > 0) {
+    k.rr = '≈';
+    k.x1 = { isNum: true, isFrac: false, txt: fmt(Math.round((-b - r) / (2 * a) * 1000) / 1000, en) };
+    k.x2 = { isNum: true, isFrac: false, txt: fmt(Math.round((-b + r) / (2 * a) * 1000) / 1000, en) };
+  }
+  return k;
+}
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = {}; }
+  get(k) { return this.state[k] !== undefined ? this.state[k] : this.props[k]; }
+  renderVals() {
+    var self = this;
+    var en = !!this.props.english, dark = !!this.props.dark, fs = Number(this.props.fs || 1);
+    var S = en ? STR.en : STR.de, t = theme(dark);
+    var p = { accent: PAL.accent, tint: dark ? PAL.darkTint : PAL.tint, ink: dark ? PAL.darkInk : PAL.ink };
+    var screen = this.get('screen') || 'list', tab = this.get('tab') || 'Mathe', topic = this.get('topic') || 'quadrat';
+    var query = this.get('query') || '', q = query.trim().toLowerCase(), orig = !!this.get('orig');
+    var z = {}; [12, 13, 14, 15, 16, 18, 21, 24].forEach(function (n) { z['s' + n] = (Math.round(n * fs * 10) / 10) + 'px'; });
+
+    var v = {}, va = {}, an = {}, sub = {}, rt = {}, op = {}, any = false;
+    Object.keys(DATA.rows).forEach(function (id) {
+      var r = DATA.rows[id];
+      v[id] = q ? r.k.indexOf(q) >= 0 : r.s === tab;
+      rt[id] = en ? r.en : r.de;
+      if (DATA.samples.indexOf(id) >= 0) op[id] = function () { self.setState({ screen: 'topic', topic: id, orig: false }); };
+    });
+    Object.keys(DATA.areas).forEach(function (slug) {
+      var ar = DATA.areas[slug];
+      va[slug] = ar.ids.some(function (id) { return v[id]; });
+      an[slug] = en ? ar.en : ar.de;
+      if (va[slug]) { sub[ar.s] = true; any = true; }
+    });
+    var tabs = ['Mathe', 'Physik', 'Chemie'].map(function (s) {
+      var on = s === tab;
+      return { label: S.subj[s], on: on, bg: on ? t.surface : 'transparent', fg: on ? t.text : t.muted,
+               pick: function () { self.setState({ tab: s }); } };
+    });
+    var tp = {}; DATA.samples.forEach(function (id) { tp[id] = id === topic; });
+    var row = DATA.rows[topic];
+    var top = { title: en ? row.en : row.de, kicker: en ? row.kicker_en : row.kicker_de };
+
+    var vals = { a: this.get('a'), b: this.get('b'), c: this.get('c') };
+    var k = abc(vals.a, vals.b, vals.c, en, S);
+    var fields = ['a', 'b', 'c'].map(function (n) {
+      var bad = (n === 'a' && k.azero) || (vals[n] !== '' && vals[n] != null && isNaN(num(vals[n])));
+      return { name: n, text: vals[n] == null ? '' : String(vals[n]).replace('-', '−'), ring: bad ? p.accent : 'transparent',
+               onInput: function (e) { var o = {}; o[n] = e.target.value; self.setState(o); } };
+    });
+
+    return {
+      W: (this.props.width || 390) + 'px', H: (this.props.height || 844) + 'px', t: t, p: p, z: z, L: S,
+      de: !en, en: en, isList: screen === 'list', isTopic: screen === 'topic', isCalc: screen === 'calc',
+      query: query, onQuery: function (e) { self.setState({ query: e.target.value }); }, searching: !!q,
+      tabs: tabs, v: v, va: va, an: an, sub: sub, rt: rt, op: op, sn: S.subj, noHits: !!q && !any,
+      tp: tp, top: top, canCalc: DATA.calc.indexOf(topic) >= 0, orig: orig,
+      chev: orig ? 'M6 15l6-6 6 6' : 'M6 9l6 6 6-6',
+      toggleOrig: function () { self.setState({ orig: !orig }); },
+      toList: function () { self.setState({ screen: 'list' }); },
+      toTopic: function () { self.setState({ screen: 'topic' }); },
+      openCalc: function () { self.setState({ screen: 'calc' }); },
+      fields: fields, k: k
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+# Foreign school holidays; inclusive first and last free day.
+# FR 2025/26 Stand: 2026-10-01 source: https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-calendrier-scolaire/exports/json
+# FR 2026/27 Stand: 2026-10-01 source: https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-calendrier-scolaire/exports/json
+# NL 2025/26 Stand: 2025-05-07 source: https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays
+# NL 2026/27 Stand: 2025-05-07 source: https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays
+# NL 2027/28 Stand: 2025-05-07 source: https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays
+# NL 2028/29 Stand: 2025-05-07 source: https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays
+# NL 2029/30 Stand: 2025-05-07 source: https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays
+# AT 2025/26 Stand: 2025/26 source: https://www.bmb.gv.at/Themen/schule/schulpraxis/termine/ferientermine_25_26.html
+# AT 2026/27 Stand: 2026/27 source: https://www.bmb.gv.at/Themen/schule/schulpraxis/termine/ferientermine_26_27.html
+# PT 2025/26 Stand: 21.08.2025 source: https://files.diariodarepublica.pt/2s/2024/07/143000000/0016600171.pdf
+# PT 2026/27 Stand: 21.08.2026 source: https://files.diariodarepublica.pt/2s/2024/07/143000000/0016600171.pdf
+# PT amendment 2025: https://files.diariodarepublica.pt/2s/2025/08/160000000/0015600156.pdf
+# PT amendment 2026: https://files.diariodarepublica.pt/2s/2026/08/162000000/0003800039.pdf
+region	school_year	kind	first	last	name
+NL-Z	2025	autumn	2025-10-11	2025-10-19	Herfstvakantie
+FR-ZA	2025	autumn	2025-10-18	2025-11-02	Vacances de la Toussaint
+FR-ZB	2025	autumn	2025-10-18	2025-11-02	Vacances de la Toussaint
+FR-ZC	2025	autumn	2025-10-18	2025-11-02	Vacances de la Toussaint
+NL-M	2025	autumn	2025-10-18	2025-10-26	Herfstvakantie
+NL-N	2025	autumn	2025-10-18	2025-10-26	Herfstvakantie
+AT-1	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-2	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-3	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-4	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-5	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-6	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-7	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-8	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+AT-9	2025	autumn	2025-10-27	2025-10-31	Herbstferien
+PT	2025	christmas	2025-12-17	2026-01-02	1.ª interrupção
+FR-ZA	2025	christmas	2025-12-20	2026-01-04	Vacances de Noël
+FR-ZB	2025	christmas	2025-12-20	2026-01-04	Vacances de Noël
+FR-ZC	2025	christmas	2025-12-20	2026-01-04	Vacances de Noël
+NL-M	2025	christmas	2025-12-20	2026-01-04	Kerstvakantie
+NL-N	2025	christmas	2025-12-20	2026-01-04	Kerstvakantie
+NL-Z	2025	christmas	2025-12-20	2026-01-04	Kerstvakantie
+AT-1	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-2	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-3	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-4	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-5	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-6	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-7	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-8	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-9	2025	christmas	2025-12-24	2026-01-06	Weihnachtsferien
+AT-3	2025	winter	2026-02-02	2026-02-07	Semesterferien
+AT-9	2025	winter	2026-02-02	2026-02-07	Semesterferien
+FR-ZA	2025	winter	2026-02-07	2026-02-22	Vacances d'Hiver
+AT-1	2025	winter	2026-02-09	2026-02-14	Semesterferien
+AT-2	2025	winter	2026-02-09	2026-02-14	Semesterferien
+AT-5	2025	winter	2026-02-09	2026-02-14	Semesterferien
+AT-7	2025	winter	2026-02-09	2026-02-14	Semesterferien
+AT-8	2025	winter	2026-02-09	2026-02-14	Semesterferien
+FR-ZB	2025	winter	2026-02-14	2026-03-01	Vacances d'Hiver
+NL-M	2025	winter	2026-02-14	2026-02-22	Voorjaarsvakantie
+NL-Z	2025	winter	2026-02-14	2026-02-22	Voorjaarsvakantie
+AT-4	2025	winter	2026-02-16	2026-02-21	Semesterferien
+AT-6	2025	winter	2026-02-16	2026-02-21	Semesterferien
+PT	2025	winter	2026-02-16	2026-02-18	2.ª interrupção
+FR-ZC	2025	winter	2026-02-21	2026-03-08	Vacances d'Hiver
+NL-N	2025	winter	2026-02-21	2026-03-01	Voorjaarsvakantie
+AT-1	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-2	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-3	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-4	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-5	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-6	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-7	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-8	2025	easter	2026-03-28	2026-04-06	Osterferien
+AT-9	2025	easter	2026-03-28	2026-04-06	Osterferien
+PT	2025	easter	2026-03-30	2026-04-10	3.ª interrupção
+FR-ZA	2025	easter	2026-04-04	2026-04-19	Vacances de Printemps
+FR-ZB	2025	easter	2026-04-11	2026-04-26	Vacances de Printemps
+FR-ZC	2025	easter	2026-04-18	2026-05-03	Vacances de Printemps
+NL-M	2025	easter	2026-04-25	2026-05-03	Meivakantie
+NL-N	2025	easter	2026-04-25	2026-05-03	Meivakantie
+NL-Z	2025	easter	2026-04-25	2026-05-03	Meivakantie
+FR-ZA	2025	whitsun	2026-05-14	2026-05-17	Pont de l'Ascension
+FR-ZB	2025	whitsun	2026-05-14	2026-05-17	Pont de l'Ascension
+FR-ZC	2025	whitsun	2026-05-14	2026-05-17	Pont de l'Ascension
+AT-1	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-2	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-3	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-4	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-5	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-6	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-7	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-8	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+AT-9	2025	whitsun	2026-05-23	2026-05-25	Pfingstferien
+PT	2025	summer	2026-07-01	2026-09-10	Férias
+AT-1	2025	summer	2026-07-04	2026-09-06	Sommerferien
+AT-3	2025	summer	2026-07-04	2026-09-06	Sommerferien
+AT-9	2025	summer	2026-07-04	2026-09-06	Sommerferien
+FR-ZA	2025	summer	2026-07-04	2026-08-31	Vacances d'Été
+FR-ZB	2025	summer	2026-07-04	2026-08-31	Vacances d'Été
+FR-ZC	2025	summer	2026-07-04	2026-08-31	Vacances d'Été
+NL-N	2025	summer	2026-07-04	2026-08-16	Zomervakantie
+AT-2	2025	summer	2026-07-11	2026-09-13	Sommerferien
+AT-4	2025	summer	2026-07-11	2026-09-13	Sommerferien
+AT-5	2025	summer	2026-07-11	2026-09-13	Sommerferien
+AT-6	2025	summer	2026-07-11	2026-09-13	Sommerferien
+AT-7	2025	summer	2026-07-11	2026-09-13	Sommerferien
+AT-8	2025	summer	2026-07-11	2026-09-13	Sommerferien
+NL-Z	2025	summer	2026-07-11	2026-08-23	Zomervakantie
+NL-M	2025	summer	2026-07-18	2026-08-30	Zomervakantie
+NL-N	2026	autumn	2026-10-10	2026-10-18	Herfstvakantie
+FR-ZA	2026	autumn	2026-10-17	2026-11-01	Vacances de la Toussaint
+FR-ZB	2026	autumn	2026-10-17	2026-11-01	Vacances de la Toussaint
+FR-ZC	2026	autumn	2026-10-17	2026-11-01	Vacances de la Toussaint
+NL-M	2026	autumn	2026-10-17	2026-10-25	Herfstvakantie
+NL-Z	2026	autumn	2026-10-17	2026-10-25	Herfstvakantie
+AT-1	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-2	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-3	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-4	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-5	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-6	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-7	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-8	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+AT-9	2026	autumn	2026-10-27	2026-10-31	Herbstferien
+PT	2026	christmas	2026-12-16	2026-12-31	1.ª interrupção
+FR-ZA	2026	christmas	2026-12-19	2027-01-03	Vacances de Noël
+FR-ZB	2026	christmas	2026-12-19	2027-01-03	Vacances de Noël
+FR-ZC	2026	christmas	2026-12-19	2027-01-03	Vacances de Noël
+NL-M	2026	christmas	2026-12-19	2027-01-03	Kerstvakantie
+NL-N	2026	christmas	2026-12-19	2027-01-03	Kerstvakantie
+NL-Z	2026	christmas	2026-12-19	2027-01-03	Kerstvakantie
+AT-1	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-2	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-3	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-4	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-5	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-6	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-7	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-8	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-9	2026	christmas	2026-12-24	2027-01-06	Weihnachtsferien
+AT-3	2026	winter	2027-02-01	2027-02-06	Semesterferien
+AT-9	2026	winter	2027-02-01	2027-02-06	Semesterferien
+FR-ZC	2026	winter	2027-02-06	2027-02-21	Vacances d'Hiver
+AT-1	2026	winter	2027-02-08	2027-02-13	Semesterferien
+AT-2	2026	winter	2027-02-08	2027-02-13	Semesterferien
+PT	2026	winter	2027-02-08	2027-02-10	2.ª interrupção
+FR-ZA	2026	winter	2027-02-13	2027-02-28	Vacances d'Hiver
+NL-Z	2026	winter	2027-02-13	2027-02-21	Voorjaarsvakantie
+AT-4	2026	winter	2027-02-15	2027-02-20	Semesterferien
+AT-5	2026	winter	2027-02-15	2027-02-20	Semesterferien
+AT-6	2026	winter	2027-02-15	2027-02-20	Semesterferien
+AT-7	2026	winter	2027-02-15	2027-02-20	Semesterferien
+AT-8	2026	winter	2027-02-15	2027-02-20	Semesterferien
+FR-ZB	2026	winter	2027-02-20	2027-03-07	Vacances d'Hiver
+NL-M	2026	winter	2027-02-20	2027-02-28	Voorjaarsvakantie
+NL-N	2026	winter	2027-02-20	2027-02-28	Voorjaarsvakantie
+AT-1	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-2	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-3	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-4	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-5	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-6	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-7	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-8	2026	easter	2027-03-20	2027-03-29	Osterferien
+AT-9	2026	easter	2027-03-20	2027-03-29	Osterferien
+PT	2026	easter	2027-03-22	2027-04-02	3.ª interrupção
+FR-ZC	2026	easter	2027-04-03	2027-04-18	Vacances de Printemps
+FR-ZA	2026	easter	2027-04-10	2027-04-25	Vacances de Printemps
+FR-ZB	2026	easter	2027-04-17	2027-05-02	Vacances de Printemps
+NL-M	2026	easter	2027-04-24	2027-05-02	Meivakantie
+NL-N	2026	easter	2027-04-24	2027-05-02	Meivakantie
+NL-Z	2026	easter	2027-04-24	2027-05-02	Meivakantie
+FR-ZA	2026	whitsun	2027-05-07	2027-05-07	Pont de l'Ascension
+FR-ZB	2026	whitsun	2027-05-07	2027-05-07	Pont de l'Ascension
+FR-ZC	2026	whitsun	2027-05-07	2027-05-07	Pont de l'Ascension
+AT-1	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-2	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-3	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-4	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-5	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-6	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-7	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-8	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+AT-9	2026	whitsun	2027-05-15	2027-05-17	Pfingstferien
+PT	2026	summer	2027-07-01	2027-09-12	Férias
+AT-1	2026	summer	2027-07-03	2027-09-05	Sommerferien
+AT-3	2026	summer	2027-07-03	2027-09-05	Sommerferien
+AT-9	2026	summer	2027-07-03	2027-09-05	Sommerferien
+FR-ZA	2026	summer	2027-07-03	2027-09-01	Vacances d'Été
+FR-ZB	2026	summer	2027-07-03	2027-09-01	Vacances d'Été
+FR-ZC	2026	summer	2027-07-03	2027-09-01	Vacances d'Été
+AT-2	2026	summer	2027-07-10	2027-09-12	Sommerferien
+AT-4	2026	summer	2027-07-10	2027-09-12	Sommerferien
+AT-5	2026	summer	2027-07-10	2027-09-12	Sommerferien
+AT-6	2026	summer	2027-07-10	2027-09-12	Sommerferien
+AT-7	2026	summer	2027-07-10	2027-09-12	Sommerferien
+AT-8	2026	summer	2027-07-10	2027-09-12	Sommerferien
+NL-N	2026	summer	2027-07-10	2027-08-22	Zomervakantie
+NL-M	2026	summer	2027-07-17	2027-08-29	Zomervakantie
+NL-Z	2026	summer	2027-07-24	2027-09-05	Zomervakantie
+NL-M	2027	autumn	2027-10-16	2027-10-24	Herfstvakantie
+NL-N	2027	autumn	2027-10-16	2027-10-24	Herfstvakantie
+NL-Z	2027	autumn	2027-10-23	2027-10-31	Herfstvakantie
+NL-M	2027	christmas	2027-12-25	2028-01-09	Kerstvakantie
+NL-N	2027	christmas	2027-12-25	2028-01-09	Kerstvakantie
+NL-Z	2027	christmas	2027-12-25	2028-01-09	Kerstvakantie
+NL-N	2027	winter	2028-02-19	2028-02-27	Voorjaarsvakantie
+NL-M	2027	winter	2028-02-26	2028-03-05	Voorjaarsvakantie
+NL-Z	2027	winter	2028-02-26	2028-03-05	Voorjaarsvakantie
+NL-M	2027	easter	2028-04-29	2028-05-07	Meivakantie
+NL-N	2027	easter	2028-04-29	2028-05-07	Meivakantie
+NL-Z	2027	easter	2028-04-29	2028-05-07	Meivakantie
+NL-M	2027	summer	2028-07-08	2028-08-20	Zomervakantie
+NL-N	2027	summer	2028-07-15	2028-08-27	Zomervakantie
+NL-Z	2027	summer	2028-07-22	2028-09-03	Zomervakantie
+NL-N	2028	autumn	2028-10-14	2028-10-22	Herfstvakantie
+NL-M	2028	autumn	2028-10-21	2028-10-29	Herfstvakantie
+NL-Z	2028	autumn	2028-10-21	2028-10-29	Herfstvakantie
+NL-M	2028	christmas	2028-12-23	2029-01-07	Kerstvakantie
+NL-N	2028	christmas	2028-12-23	2029-01-07	Kerstvakantie
+NL-Z	2028	christmas	2028-12-23	2029-01-07	Kerstvakantie
+NL-Z	2028	winter	2029-02-10	2029-02-18	Voorjaarsvakantie
+NL-M	2028	winter	2029-02-17	2029-02-25	Voorjaarsvakantie
+NL-N	2028	winter	2029-02-17	2029-02-25	Voorjaarsvakantie
+NL-M	2028	easter	2029-04-28	2029-05-06	Meivakantie
+NL-N	2028	easter	2029-04-28	2029-05-06	Meivakantie
+NL-Z	2028	easter	2029-04-28	2029-05-06	Meivakantie
+NL-M	2028	summer	2029-07-07	2029-08-19	Zomervakantie
+NL-Z	2028	summer	2029-07-14	2029-08-26	Zomervakantie
+NL-N	2028	summer	2029-07-21	2029-09-02	Zomervakantie
+NL-Z	2029	autumn	2029-10-13	2029-10-21	Herfstvakantie
+NL-M	2029	autumn	2029-10-20	2029-10-28	Herfstvakantie
+NL-N	2029	autumn	2029-10-20	2029-10-28	Herfstvakantie
+NL-M	2029	christmas	2029-12-22	2030-01-06	Kerstvakantie
+NL-N	2029	christmas	2029-12-22	2030-01-06	Kerstvakantie
+NL-Z	2029	christmas	2029-12-22	2030-01-06	Kerstvakantie
+NL-N	2029	winter	2030-02-16	2030-02-24	Voorjaarsvakantie
+NL-M	2029	winter	2030-02-23	2030-03-03	Voorjaarsvakantie
+NL-Z	2029	winter	2030-02-23	2030-03-03	Voorjaarsvakantie
+NL-M	2029	easter	2030-04-27	2030-05-05	Meivakantie
+NL-N	2029	easter	2030-04-27	2030-05-05	Meivakantie
+NL-Z	2029	easter	2030-04-27	2030-05-05	Meivakantie
+NL-Z	2029	summer	2030-07-06	2030-08-18	Zomervakantie
+NL-M	2029	summer	2030-07-13	2030-08-25	Zomervakantie
+NL-N	2029	summer	2030-07-20	2030-09-01	Zomervakantie

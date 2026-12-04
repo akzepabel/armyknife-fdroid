@@ -1,0 +1,158 @@
+vorzeichen	Sign rules
+rechengesetze	Laws of arithmetic
+vorrang	Order of operations
+teilbarkeit	Divisibility rules
+primfaktor	Prime factorization
+ggtkgv	GCF and LCM
+kuerzen	Expanding and simplifying fractions
+bruch	Adding and subtracting fractions
+bruchmal	Multiplying and dividing fractions
+gemischt	Mixed numbers
+dezimal	Fractions and decimals
+potenz	Powers and exponent rules
+wurzel	Roots
+prozent	Percentages
+zinsen	Interest and compound interest
+log	Logarithms
+binom	Binomial formulas
+ausmult	Expanding and factoring
+lingl	Linear equations
+umstellen	Rearranging formulas
+ungl	Inequalities
+lgs	Systems of linear equations
+quadrat	Quadratic equations
+biquad	Biquadratic equations
+bruchgl	Rational equations
+expgl	Exponential equations
+linfkt	Linear functions
+nullst	Zeros and intersections
+quadfkt	Quadratic functions and vertex form
+potfkt	Power functions
+expfkt	Exponential functions
+trigfkt	Sine function with parameters
+umkehr	Inverse functions
+elnfkt	e-function and natural logarithm
+winkel	Angles at lines
+innenwinkel	Interior angle sum
+rechteck	Rectangle and square
+vierecke	Parallelogram, triangle, trapezoid
+kreis	Circle
+pythagoras	Pythagorean theorem
+thales	Thales' theorem
+strahlen	Intercept theorems
+trig	Sine, cosine, tangent
+sinsatz	Law of sines and law of cosines
+bogen	Radian measure
+quader	Cuboid and cube
+prisma	Prism and cylinder
+pyramide	Pyramid and cone
+kugel	Sphere
+haeufig	Absolute and relative frequency
+mittel	Mean, median, range
+laplace	Laplace probability
+pfad	Tree diagrams and path rules
+vierfeld	Two-way tables and conditional probability
+unabh	Statistical independence
+kombi	Binomial coefficient
+binvert	Binomial distribution
+erwart	Expected value, variance, standard deviation
+sigma	Sigma rules
+test	Significance test: type I and type II errors
+diffq	Difference quotient and derivative
+ableitregeln	Differentiation rules
+produktregel	Product, quotient and chain rule
+tangente	Tangent line
+kurven	Curve sketching
+newton	Newton's method
+extrem	Optimization problems
+stamm	Antiderivative and integral
+rotation	Solids of revolution
+vektor	Vectors and magnitude
+skalar	Dot product
+kreuz	Cross product
+gerade	Lines and planes
+abstand	Distance from a point to a plane
+kugelgl	Equation of a sphere
+geschw	Speed
+beschl	Acceleration
+gleichbeschl	Uniformly accelerated motion
+fall	Free fall
+wurf	Horizontal projectile
+dichte	Density
+gewicht	Weight
+hooke	Hooke's law
+newton2	Force and mass (Newton's second law)
+kraefte	Adding and resolving forces
+impuls	Momentum and its conservation
+kreisbew	Circular motion and centripetal force
+gravitation	Law of gravitation
+kepler	Kepler's laws
+druck	Pressure
+schweredruck	Hydrostatic pressure and buoyancy
+arbeit	Work
+energie	Potential and kinetic energy
+leistung	Power
+wirkung	Efficiency
+waerme	Heat capacity
+gas	Gas laws and absolute temperature
+strom	Current and charge
+ohm	Resistance and Ohm's law
+schaltung	Series and parallel circuits
+eleistung	Electric power and energy
+trafo	Transformer
+efeld	Electric field
+coulomb	Coulomb's law
+kondensator	Capacitor
+bfeld	Magnetic flux density and Lorentz force
+teilchenb	Charged particles in fields
+induktion	Induction
+spule	Coil and self-inductance
+rcglied	Charging and discharging a capacitor
+wechsel	AC reactance
+brechung	Refraction
+linse	Lens equation
+schwingung	Harmonic oscillation
+lc	LC circuit
+welle	Waves
+interferenz	Interference at double slit and grating
+bragg	Bragg reflection
+doppler	Doppler effect
+schall	Sound level
+kern	Atomic nucleus
+zerfall	Decay law and half-life
+dosis	Absorbed and equivalent dose
+masse	Mass defect and binding energy
+photon	Photons and photoelectric effect
+debroglie	Matter waves
+unschaerfe	Uncertainty principle
+topf	Particle in a box
+wasserstoff	Energy levels of the hydrogen atom
+parallaxe	Parallax and distance
+helligkeit	Apparent and absolute magnitude
+strahlung	Radiation laws
+umlauf	Sidereal and synodic period
+cepheiden	Cepheids and the period–luminosity relation
+hubble	Hubble's law
+bahn	Orbital period, orbital and escape velocity
+masse2	Masses of binary stars
+stoffmenge	Amount of substance and molar mass
+molvol	Molar volume
+formel	Empirical and molecular formula
+gleichung	Balancing chemical equations
+stoffumsatz	Stoichiometry
+oxzahl	Oxidation numbers and redox equations
+konz	Concentration
+ph	pH and pOH
+titration	Neutralization and titration
+pks	Acid strength (Ka, pKa)
+puffer	Buffers and Henderson–Hasselbalch
+mwg	Law of mass action
+lp	Solubility product
+rgt	Reaction rate
+enthalpie	Reaction enthalpy and Hess's law
+gibbs	Gibbs free energy and entropy
+spannung	Standard potential and electrochemical series
+nernst	Nernst equation
+faraday	Electrolysis and Faraday's law
+beer	Beer–Lambert law
+rf	Rf value

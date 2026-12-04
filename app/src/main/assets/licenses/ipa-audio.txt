@@ -1,0 +1,223 @@
+Sound recordings of the IPA letters, from Wikimedia Commons. Changes made for this app: each is set to a common volume and re-encoded as Opus; these changed versions are under the same licence as their originals.
+
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+p: "Voiceless bilabial plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_plosive.ogg
+
+b: "Voiced bilabial plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg
+
+t: "Voiceless alveolar plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_plosive.ogg
+
+d: "Voiced alveolar plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_alveolar_plosive.ogg
+
+ʈ: "Voiceless retroflex stop.oga" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_retroflex_stop.oga
+
+ɖ: "Voiced retroflex stop.oga" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_retroflex_stop.oga
+
+c: "Voiceless palatal plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_palatal_plosive.ogg
+
+ɟ: "Voiced palatal plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_palatal_plosive.ogg
+
+k: "Voiceless velar plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_velar_plosive.ogg
+
+ɡ: "Voiced velar plosive 02.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_velar_plosive_02.ogg
+
+q: "Voiceless uvular plosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_uvular_plosive.ogg
+
+ɢ: "Voiced uvular stop.oga" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_uvular_stop.oga
+
+ʔ: "Glottal stop.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Glottal_stop.ogg
+
+m: "Bilabial nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg
+
+ɱ: "Labiodental nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Labiodental_nasal.ogg
+
+n: "Alveolar nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alveolar_nasal.ogg
+
+ɳ: "Retroflex nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Retroflex_nasal.ogg
+
+ɲ: "Palatal nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Palatal_nasal.ogg
+
+ŋ: "Velar nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg
+
+ɴ: "Uvular nasal.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Uvular_nasal.ogg
+
+ʙ: "Bilabial trill.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bilabial_trill.ogg
+
+r: "Alveolar trill.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alveolar_trill.ogg
+
+ʀ: "Uvular trill.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Uvular_trill.ogg
+
+ɾ: "Alveolar tap.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alveolar_tap.ogg
+
+ɽ: "Retroflex flap.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Retroflex_flap.ogg
+
+ɸ: "Voiceless bilabial fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_fricative.ogg
+
+β: "Voiced bilabial fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_bilabial_fricative.ogg
+
+f: "Voiceless labio-dental fricative.ogg" by Nixinova, CC0, https://commons.wikimedia.org/wiki/File:Voiceless_labio-dental_fricative.ogg
+
+v: "Voiced labio-dental fricative.ogg" by Nixinova, CC0, https://commons.wikimedia.org/wiki/File:Voiced_labio-dental_fricative.ogg
+
+θ: "Voiceless dental fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_dental_fricative.ogg
+
+ð: "Voiced dental fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_dental_fricative.ogg
+
+s: "Voiceless alveolar sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant.ogg
+
+z: "Voiced alveolar sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_alveolar_sibilant.ogg
+
+ʃ: "Voiceless palato-alveolar sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_sibilant.ogg
+
+ʒ: "Voiced palato-alveolar sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_sibilant.ogg
+
+ʂ: "Voiceless retroflex sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_retroflex_sibilant.ogg
+
+ʐ: "Voiced retroflex sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_retroflex_sibilant.ogg
+
+ç: "Voiceless palatal fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_palatal_fricative.ogg
+
+ʝ: "Voiced palatal fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_palatal_fricative.ogg
+
+x: "Voiceless velar fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_velar_fricative.ogg
+
+ɣ: "Voiced velar fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_velar_fricative.ogg
+
+χ: "Voiceless uvular fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_uvular_fricative.ogg
+
+ʁ: "Voiced uvular fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_uvular_fricative.ogg
+
+ħ: "Voiceless pharyngeal fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_pharyngeal_fricative.ogg
+
+ʕ: "Voiced pharyngeal fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_pharyngeal_fricative.ogg
+
+h: "Voiceless glottal fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_glottal_fricative.ogg
+
+ɦ: "Voiced glottal fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_glottal_fricative.ogg
+
+ɬ: "Voiceless alveolar lateral fricative.ogg" by tFighterPilot, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_lateral_fricative.ogg
+
+ɮ: "Voiced alveolar lateral fricative.ogg" by Adamsa123, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_alveolar_lateral_fricative.ogg
+
+ʋ: "Labiodental approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Labiodental_approximant.ogg
+
+ɹ: "Alveolar approximant.ogg" by Erutuon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alveolar_approximant.ogg
+
+ɻ: "Retroflex Approximant2.oga" by Pranav Jayachand, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Retroflex_Approximant2.oga
+
+j: "Palatal approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Palatal_approximant.ogg
+
+ɰ: "Voiced velar approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_velar_approximant.ogg
+
+l: "Alveolar lateral approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg
+
+ɭ: "Retroflex lateral approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Retroflex_lateral_approximant.ogg
+
+ʎ: "Palatal lateral approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Palatal_lateral_approximant.ogg
+
+ʟ: "Velar lateral approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Velar_lateral_approximant.ogg
+
+ʘ: "Clic bilabial sourd.ogg" by Vincent Ramos at French Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Clic_bilabial_sourd.ogg
+
+ǀ: "Dental click.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dental_click.ogg
+
+ǃ: "Postalveolar click.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Postalveolar_click.ogg
+
+ǂ: "Palatoalveolar click.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Palatoalveolar_click.ogg
+
+ǁ: "Alveolar lateral click.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alveolar_lateral_click.ogg
+
+ɓ: "Voiced bilabial implosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_bilabial_implosive.ogg
+
+ɗ: "Voiced alveolar implosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_alveolar_implosive.ogg
+
+ʄ: "Voiced palatal implosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_palatal_implosive.ogg
+
+ɠ: "Voiced velar implosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_velar_implosive.ogg
+
+ʛ: "Voiced uvular implosive.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_uvular_implosive.ogg
+
+ʍ: "Voiceless labio-velar fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_labio-velar_fricative.ogg
+
+w: "Voiced labio-velar approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_labio-velar_approximant.ogg
+
+ɥ: "LL-Q150 (fra)-WikiLucas00-IPA ɥ.wav" by WikiLucas00, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-IPA_%C9%A5.wav
+
+ʜ: "Voiceless epiglottal trill.ogg" by Adamsa123, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Voiceless_epiglottal_trill.ogg
+
+ʢ: "Voiced epiglottal trill 2.ogg" by Adamsa123, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Voiced_epiglottal_trill_2.ogg
+
+ʡ: "Epiglottal stop.ogg" by Adamsa123, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Epiglottal_stop.ogg
+
+ɕ: "Voiceless alveolo-palatal sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_alveolo-palatal_sibilant.ogg
+
+ʑ: "Voiced alveolo-palatal sibilant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiced_alveolo-palatal_sibilant.ogg
+
+ɺ: "Voiced alveolar lateral flap.wav" by Eshaan011, CC0, https://commons.wikimedia.org/wiki/File:Voiced_alveolar_lateral_flap.wav
+
+ɧ: "Voiceless dorso-palatal velar fricative.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Voiceless_dorso-palatal_velar_fricative.ogg
+
+i: "Close front unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg
+
+y: "Close front rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close_front_rounded_vowel.ogg
+
+ɨ: "Close central unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close_central_unrounded_vowel.ogg
+
+ʉ: "Close central rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close_central_rounded_vowel.ogg
+
+ɯ: "Close back unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close_back_unrounded_vowel.ogg
+
+u: "Close back rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg
+
+ɪ: "Near-close near-front unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg
+
+ʏ: "Near-close near-front rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Near-close_near-front_rounded_vowel.ogg
+
+ʊ: "Near-close near-back rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg
+
+e: "Close-mid front unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close-mid_front_unrounded_vowel.ogg
+
+ø: "Close-mid front rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close-mid_front_rounded_vowel.ogg
+
+ɘ: "Close-mid central unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close-mid_central_unrounded_vowel.ogg
+
+ɵ: "Close-mid central rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close-mid_central_rounded_vowel.ogg
+
+ɤ: "Close-mid back unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close-mid_back_unrounded_vowel.ogg
+
+o: "Close-mid back rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Close-mid_back_rounded_vowel.ogg
+
+ə: "Mid-central vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg
+
+ɛ: "Open-mid front unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Open-mid_front_unrounded_vowel.ogg
+
+œ: "Open-mid front rounded vowel (2).ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Open-mid_front_rounded_vowel_(2).ogg
+
+ɜ: "Open-mid central unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Open-mid_central_unrounded_vowel.ogg
+
+ɞ: "Open-mid central rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Open-mid_central_rounded_vowel.ogg
+
+ʌ: "PR-open-mid back unrounded vowel2.ogg" by RoachPeter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PR-open-mid_back_unrounded_vowel2.ogg
+
+ɔ: "PR-open-mid back rounded vowel.ogg" by RoachPeter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PR-open-mid_back_rounded_vowel.ogg
+
+æ: "Near-open front unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg
+
+ɐ: "Near-open central unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Near-open_central_unrounded_vowel.ogg
+
+a: "PR-open front unrounded vowel.ogg" by RoachPeter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PR-open_front_unrounded_vowel.ogg
+
+ɶ: "Open front rounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Open_front_rounded_vowel.ogg
+
+ɑ: "Open back unrounded vowel.ogg" by Denelson83, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg
+
+ɒ: "PR-open back rounded vowel.ogg" by RoachPeter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PR-open_back_rounded_vowel.ogg
+
+ɫ: "Velarized alveolar lateral approximant.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Velarized_alveolar_lateral_approximant.ogg
+
+ⱱ: "Labiodental flap.ogg" by Peter Isotalo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Labiodental_flap.ogg

@@ -1,0 +1,156 @@
+<title>Schulhelfer Themenliste</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: the app's own palette; one list per subject, grouped by area, each topic a fold-out row (title, status, formula), quotes inside. */
+:root {
+  --bg: #f3f1ec; --card: #ffffff; --card2: #efece6; --ink: #17181a; --muted: #5c5d61; --line: #dedad2;
+  --accent: #2b6e8f; --accent-soft: #d3e7f0; --quote: #6b5b2e; --quote-soft: #f6e8c6;
+  --ok: #384a08; --ok-soft: #e6edd0; --none: #5c5d61; --none-soft: #e7e4de; --ask: #7a2408; --ask-soft: #fdddd2;
+  --f-head: "Space Grotesk", system-ui, sans-serif; --f-body: "Manrope", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121315; --card: #1e1f22; --card2: #26272b; --ink: #ecebe7; --muted: #a4a5aa; --line: #33343a;
+  --accent: #8cc4de; --accent-soft: #1d3540; --quote: #e3cf97; --quote-soft: #3a3220;
+  --ok: #c3d98a; --ok-soft: #2a331a; --none: #a4a5aa; --none-soft: #2b2c30; --ask: #ffb59c; --ask-soft: #3d2219; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121315; --card: #1e1f22; --card2: #26272b; --ink: #ecebe7; --muted: #a4a5aa; --line: #33343a;
+  --accent: #8cc4de; --accent-soft: #1d3540; --quote: #e3cf97; --quote-soft: #3a3220;
+  --ok: #c3d98a; --ok-soft: #2a331a; --none: #a4a5aa; --none-soft: #2b2c30; --ask: #ffb59c; --ask-soft: #3d2219; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--f-body) }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; display: grid; gap: 28px }
+h1 { font: 700 clamp(26px, 4vw, 34px)/1.15 var(--f-head); margin: 0; letter-spacing: -.02em; text-wrap: balance }
+h2 { font: 700 20px/1.2 var(--f-head); margin: 0; letter-spacing: -.01em }
+header { display: grid; gap: 10px }
+header p { margin: 0; color: var(--muted); max-width: 68ch }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: grid; gap: 6px }
+.stat b { font: 700 13px var(--f-body); letter-spacing: .05em; text-transform: uppercase; color: var(--muted) }
+.stat .n { font: 700 26px/1 var(--f-head); font-variant-numeric: tabular-nums }
+.stat .n small { font: 500 14px var(--f-body); color: var(--muted) }
+.bar { height: 6px; border-radius: 3px; background: var(--none-soft); overflow: hidden } .bar i { display: block; height: 100%; background: var(--ok) }
+.asks { background: var(--ask-soft); border-radius: 14px; padding: 14px 16px; display: grid; gap: 10px }
+.asks h2 { color: var(--ask) }
+.asks ol { margin: 0; padding-left: 20px; display: grid; gap: 8px }
+.controls { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; border-bottom: 1px solid var(--line) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--card) }
+.seg button { font: 600 14px var(--f-body); border: 0; background: none; color: var(--ink); padding: 7px 12px; cursor: pointer }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent) }
+.seg button + button { border-left: 1px solid var(--line) }
+button:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.area { display: grid; gap: 6px }
+.area h3 { margin: 8px 0 2px; font: 700 12px var(--f-body); letter-spacing: .07em; text-transform: uppercase; color: var(--muted) }
+details.t { background: var(--card); border: 1px solid var(--line); border-radius: 12px; min-width: 0 }
+details.t > summary { list-style: none; cursor: pointer; padding: 10px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center }
+details.t > summary::-webkit-details-marker { display: none }
+.tt { font: 700 15px var(--f-head) }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end }
+.chip { font: 600 11px/1 var(--f-body); letter-spacing: .03em; padding: 5px 8px; border-radius: 999px; white-space: nowrap }
+.c-text { background: var(--ok-soft); color: var(--ok) } .c-none { background: var(--none-soft); color: var(--none) }
+.c-calc { background: var(--accent-soft); color: var(--accent) } .c-cand { background: var(--ask-soft); color: var(--ask) }
+.fx { grid-column: 1 / -1; overflow-x: auto; color: var(--ink); padding-top: 2px }
+.fig { display: grid; justify-items: center; padding-top: 10px; color: var(--ink) } .fig svg { width: 100%; max-width: 360px; height: auto }
+.leg { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); line-height: 1.45 }
+.c-tr { background: var(--accent-soft); color: var(--accent) }
+details.orig { font-size: 12.5px; color: var(--muted) } details.orig summary { cursor: pointer } details.orig ul { margin: 4px 0 0; padding-left: 18px }
+.body { padding: 2px 14px 14px; display: grid; gap: 10px; border-top: 1px solid var(--line) }
+.q { display: grid; gap: 6px; padding-top: 10px; min-width: 0 }
+.q h4 { margin: 0; font: 700 11px var(--f-body); letter-spacing: .07em; text-transform: uppercase; color: var(--quote) }
+.txt { border-left: 3px solid var(--quote-soft); padding-left: 10px; display: grid; gap: 6px; overflow-x: auto; min-width: 0 }
+.txt p { margin: 0 } .txt ul { margin: 0; padding-left: 18px } .txt li.d2 { margin-left: 16px } .txt .elide { color: var(--muted) }
+.txt .sub { font-weight: 700 } .txt .dm { overflow-x: auto }
+.txt img { background: #fff; border-radius: 6px; vertical-align: middle; margin-right: 6px }
+.credit { font-size: 12px; color: var(--muted); line-height: 1.4 } .credit a { color: var(--muted) }
+.note { font-size: 13px; color: var(--muted); background: var(--card2); border-radius: 8px; padding: 8px 10px }
+.note b { color: var(--ink) }
+math { font-size: 1.05em }
+.empty { color: var(--muted); font-style: italic; padding: 12px 0 }
+@media (max-width: 520px) { .stats { grid-template-columns: minmax(0, 1fr) } details.t > summary { grid-template-columns: minmax(0, 1fr) } .chips { justify-content: flex-start } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Schulhelfer Themenliste</h1>
+    <p>Every topic. Rows that are formula only get a legend (what every letter means, with its unit); Geometrie rows show a sketch when opened. <b>Zitat</b> rows quote a German school source word for word. <b>übersetzt</b> rows are my German translation of the OpenStax textbooks (CC BY 4.0); open the row to compare with the English original. Open a row to read exactly what the app would show, and why anything was left out.</p>
+  </header>
+  <section class="stats" id="stats" aria-label="Coverage"></section>
+  <section class="asks" aria-labelledby="asks-h">
+    <h2 id="asks-h">For you to decide</h2>
+    <ol>
+      <li><b>Replacing clunky German quotes</b> with clearer OpenStax text (e.g. Formeln umstellen, Teilbarkeitsregeln, Logarithmus): not done yet. I'd do it once you've looked at a few translated rows and like them.</li>
+    </ol>
+  </section>
+  <nav class="controls" aria-label="Filter">
+    <div class="seg" id="subj" role="group" aria-label="Subject"></div>
+    <div class="seg" id="filt" role="group" aria-label="Status"></div>
+    <div class="seg" id="lang" role="group" aria-label="Sprache"></div>
+  </nav>
+  <main id="list"></main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+const D = /*DATA*/;
+const IMG = /*IMG*/;
+const tex = (s, block) => { try { return katex.renderToString(s, { output: 'mathml', throwOnError: false, displayMode: !!block }); } catch (e) { return s; } };
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+let subj = 'Mathe', filt = 'all', lang = 'de';
+try { subj = localStorage.getItem('subj') || subj; } catch (e) {}
+
+function stats() {
+  document.getElementById('stats').innerHTML = ['Mathe', 'Physik', 'Chemie'].map(s => {
+    const all = D.filter(d => d.s === s), w = all.filter(d => d.q.length).length;
+    return `<div class="stat"><b>${s}</b><div class="n">${w} <small>of ${all.length} with text</small></div><div class="bar"><i style="width:${Math.round(100 * w / all.length)}%"></i></div></div>`;
+  }).join('');
+}
+function controls() {
+  const mk = (id, items, cur, set) => {
+    const el = document.getElementById(id);
+    el.innerHTML = items.map(([v, l]) => `<button type="button" aria-pressed="${v === cur}" data-v="${v}">${l}</button>`).join('');
+    el.onclick = e => { const b = e.target.closest('button'); if (b) { set(b.dataset.v); controls(); render(); } };
+  };
+  mk('subj', [['Mathe', 'Mathe'], ['Physik', 'Physik'], ['Chemie', 'Chemie']], subj, v => { subj = v; try { localStorage.setItem('subj', v); } catch (e) {} });
+  mk('lang', [['de', 'DE'], ['en', 'EN']], lang, v => lang = v);
+  mk('filt', [['all', 'Alle'], ['text', 'Zitat'], ['tr', 'Übersetzt'], ['none', 'Nur Formel'], ['calc', 'Selbst rechnen']], filt, v => filt = v);
+}
+function quoteHtml(d) {
+  if (!d.q.length) return `<div class="note"><b>Nur Formel.</b> ${d.note ? 'Why: ' + esc(d.note) : ''}</div>`;
+  const qs = d.q.map(q => `<div class="q"><h4>${esc(q.label)}</h4><div class="txt">${q.html}</div>
+    <div class="credit">${q.tr ? 'Übersetzt aus' : 'Quelle'}: ${q.site}, „<a href="${q.url}" target="_blank" rel="noopener">${esc(q.page)}</a>“${q.section ? `, Abschnitt „${esc(q.section)}“` : ''}, ${q.tr ? 'Commit' : 'Version'} ${q.rev}, ${q.lic}${q.cut ? ', gekürzt' : ''}</div>
+    ${q.tr ? `<details class="orig"><summary>Englisches Original</summary><ul>${q.en.map(e => `<li>${esc(e)}</li>`).join('')}</ul></details>` : ''}
+    ${d.id === 'bruch' ? `<div class="credit">Bild: „<a href="${IMG.url}" target="_blank" rel="noopener">${IMG.file}</a>“ von ${IMG.author}, Wikimedia Commons, <a href="${IMG.lic_url}" target="_blank" rel="noopener">${IMG.lic}</a></div>` : ''}</div>`).join('');
+  return qs + (d.note ? `<div class="note"><b>Left out:</b> ${esc(d.note)}</div>` : '');
+}
+function status(d, EN) {
+  if (EN) return d.en.length ? '<span class="chip c-tr">English</span>' : '<span class="chip c-none">formula only</span>';
+  return (d.q.some(q => !q.tr) ? '<span class="chip c-text">Text</span>' : '') + (d.q.some(q => q.tr) ? '<span class="chip c-tr">übersetzt</span>' : '') + (d.q.length ? '' : '<span class="chip c-none">nur Formel</span>');
+}
+function render() {
+  const rows = D.filter(d => d.s === subj && (filt === 'all' || (filt === 'text' && d.q.some(q => !q.tr)) || (filt === 'tr' && d.q.some(q => q.tr)) || (filt === 'none' && !d.q.length) || (filt === 'calc' && (d.calc || d.cand))));
+  const areas = [...new Set(rows.map(d => d.a))];
+  const EN = lang === 'en';
+  document.getElementById('list').innerHTML = rows.length ? areas.map(a => `<section class="area"><h3>${esc(EN ? rows.find(d => d.a === a).ena : a)}</h3>${rows.filter(d => d.a === a).map(d => `
+    <details class="t" data-id="${d.id}"><summary><span class="tt">${esc(EN ? d.ent : d.t)}</span><span class="chips">
+      ${status(d, EN)}
+      ${d.calc ? '<span class="chip c-calc">Selbst rechnen</span>' : ''}${d.cand ? `<span class="chip c-cand" title="${esc(d.cand)}">Selbst rechnen?</span>` : ''}</span>
+      ${d.f ? `<span class="fx">${tex(d.f, false)}</span>` : ''}${!EN && d.leg ? `<span class="leg">${esc(d.leg)}</span>` : ''}${EN && d.legen ? `<span class="leg">${esc(d.legen)}</span>` : ''}</summary><div class="body"></div></details>`).join('')}</section>`).join('')
+    : '<p class="empty">No topics match this filter.</p>';
+  document.querySelectorAll('details.t').forEach(el => el.addEventListener('toggle', () => {
+    const body = el.querySelector('.body');
+    if (!el.open || body.dataset.done) return;
+    const d = D.find(x => x.id === el.dataset.id);
+    if (lang === 'en') {
+      body.innerHTML = (d.fig ? `<div class="fig">${d.fig}</div>` : '') + (d.en.length ? d.en.map(b => `<div class="q"><div class="txt">${b.html}</div><div class="credit">Source: OpenStax, „<a href="${b.url}" target="_blank" rel="noopener">${esc(b.page)}</a>“${b.section ? `, section „${esc(b.section)}“` : ''}, commit ${b.rev}, CC BY 4.0</div></div>`).join('') : '<div class="note"><b>Formula only.</b> No English passage yet.</div>');
+      body.querySelectorAll('.tex').forEach(t => { t.innerHTML = tex(t.textContent, t.dataset.mode === 'block'); });
+      body.dataset.done = '1'; return;
+    }
+    body.innerHTML = (d.calcnote ? `<div class="note"><b>Selbst rechnen:</b> ${esc(d.calcnote)}</div>` : '') + (d.fig ? `<div class="fig">${d.fig}</div>` : '') + (d.cand ? `<div class="note"><b>Selbst rechnen?</b> ${esc(d.cand)}</div>` : '') + quoteHtml(d);
+    body.querySelectorAll('.tex').forEach(t => { t.innerHTML = tex(t.textContent, t.dataset.mode === 'block'); });
+    if (d.id === 'bruch') { const p = body.querySelector('.txt p:nth-of-type(4)'); if (p) p.insertAdjacentHTML('afterbegin', `<img src="${IMG.src}" width="40" alt="5/4 + 2/3 mit Pfeilen zum Erweitern">`); }
+    body.dataset.done = '1';
+  }));
+}
+stats(); controls(); render();
+</script>

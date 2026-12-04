@@ -1,0 +1,664 @@
+mid	501		TF	Adélie Land
+mid	401		AF	Afghanistan
+mid	303		US	Alaska
+mid	201		AL	Albania
+mid	605		DZ	Algeria
+mid	559		AS	American Samoa
+mid	202		AD	Andorra
+mid	603		AO	Angola
+mid	301		AI	Anguilla
+mid	304		AG	Antigua and Barbuda
+mid	305		AG	Antigua and Barbuda
+mid	701		AR	Argentina
+mid	216		AM	Armenia
+mid	307		AW	Aruba
+mid	608		SH	Ascension Island
+mid	503		AU	Australia
+mid	203		AT	Austria
+mid	423		AZ	Azerbaijan
+mid	204		PT	Azores
+mid	308		BS	Bahamas
+mid	309		BS	Bahamas
+mid	311		BS	Bahamas
+mid	408		BH	Bahrain
+mid	405		BD	Bangladesh
+mid	314		BB	Barbados
+mid	206		BY	Belarus
+mid	205		BE	Belgium
+mid	312		BZ	Belize
+mid	610		BJ	Benin
+mid	310		BM	Bermuda
+mid	410		BT	Bhutan
+mid	720		BO	Bolivia
+mid	306		BQ	Bonaire
+mid	478		BA	Bosnia and Herzegovina
+mid	611		BW	Botswana
+mid	710		BR	Brazil
+mid	378		VG	British Virgin Islands
+mid	508		BN	Brunei
+mid	207		BG	Bulgaria
+mid	633		BF	Burkina Faso
+mid	609		BI	Burundi
+mid	514		KH	Cambodia
+mid	515		KH	Cambodia
+mid	613		CM	Cameroon
+mid	316		CA	Canada
+mid	617		CV	Cape Verde
+mid	319		KY	Cayman Islands
+mid	612		CF	Central African Republic
+mid	670		TD	Chad
+mid	725		CL	Chile
+mid	412		CN	China
+mid	413		CN	China
+mid	414		CN	China
+mid	516		CX	Christmas Island
+mid	523		CC	Cocos (Keeling) Islands
+mid	730		CO	Colombia
+mid	616		KM	Comoros
+mid	620		KM	Comoros
+mid	615		CG	Republic of the Congo
+mid	518		CK	Cook Islands
+mid	321		CR	Costa Rica
+mid	238		HR	Croatia
+mid	618		TF	Crozet Archipelago
+mid	323		CU	Cuba
+mid	306		CW	Curaçao
+mid	209		CY	Cyprus
+mid	210		CY	Cyprus
+mid	212		CY	Cyprus
+mid	270		CZ	Czech Republic
+mid	676		CD	Democratic Republic of the Congo
+mid	219		DK	Denmark
+mid	220		DK	Denmark
+mid	621		DJ	Djibouti
+mid	325		DM	Dominica
+mid	327		DO	Dominican Republic
+mid	735		EC	Ecuador
+mid	622		EG	Egypt
+mid	359		SV	El Salvador
+mid	631		GQ	Equatorial Guinea
+mid	625		ER	Eritrea
+mid	276		EE	Estonia
+mid	669		SZ	Eswatini
+mid	624		ET	Ethiopia
+mid	740		FK	Falkland Islands
+mid	231		FO	Faroe Islands
+mid	520		FJ	Fiji
+mid	230		FI	Finland
+mid	226		FR	France
+mid	227		FR	France
+mid	228		FR	France
+mid	745		GF	French Guiana
+mid	546		PF	French Polynesia
+mid	626		GA	Gabon
+mid	629		GM	Gambia
+mid	213		GE	Georgia
+mid	211		DE	Germany
+mid	218		DE	Germany
+mid	627		GH	Ghana
+mid	236		GI	Gibraltar
+mid	237		GR	Greece
+mid	239		GR	Greece
+mid	240		GR	Greece
+mid	241		GR	Greece
+mid	331		GL	Greenland
+mid	330		GD	Grenada
+mid	329		GP	Guadeloupe
+mid	332		GT	Guatemala
+mid	632		GN	Guinea
+mid	630		GW	Guinea-Bissau
+mid	750		GY	Guyana
+mid	336		HT	Haiti
+mid	334		HN	Honduras
+mid	477		HK	Hong Kong
+mid	243		HU	Hungary
+mid	251		IS	Iceland
+mid	419		IN	India
+mid	525		ID	Indonesia
+mid	422		IR	Iran
+mid	425		IQ	Iraq
+mid	250		IE	Ireland
+mid	428		IL	Israel
+mid	247		IT	Italy
+mid	619		CI	Ivory Coast
+mid	339		JM	Jamaica
+mid	431		JP	Japan
+mid	432		JP	Japan
+mid	438		JO	Jordan
+mid	436		KZ	Kazakhstan
+mid	634		KE	Kenya
+mid	635		TF	Kerguelen Islands
+mid	529		KI	Kiribati
+mid	447		KW	Kuwait
+mid	451		KG	Kyrgyzstan
+mid	531		LA	Laos
+mid	275		LV	Latvia
+mid	450		LB	Lebanon
+mid	644		LS	Lesotho
+mid	636		LR	Liberia
+mid	637		LR	Liberia
+mid	642		LY	Libya
+mid	252		LI	Liechtenstein
+mid	277		LT	Lithuania
+mid	253		LU	Luxembourg
+mid	453		MO	Macau
+mid	647		MG	Madagascar
+mid	255		PT	Madeira
+mid	655		MW	Malawi
+mid	533		MY	Malaysia
+mid	455		MV	Maldives
+mid	649		ML	Mali
+mid	215		MT	Malta
+mid	229		MT	Malta
+mid	248		MT	Malta
+mid	249		MT	Malta
+mid	256		MT	Malta
+mid	538		MH	Marshall Islands
+mid	347		MQ	Martinique
+mid	654		MR	Mauritania
+mid	645		MU	Mauritius
+mid	345		MX	Mexico
+mid	510		FM	Federated States of Micronesia
+mid	214		MD	Moldova
+mid	254		MC	Monaco
+mid	457		MN	Mongolia
+mid	262		ME	Montenegro
+mid	348		MS	Montserrat
+mid	242		MA	Morocco
+mid	650		MZ	Mozambique
+mid	506		MM	Myanmar
+mid	659		NA	Namibia
+mid	544		NR	Nauru
+mid	459		NP	Nepal
+mid	244		NL	Netherlands
+mid	245		NL	Netherlands
+mid	246		NL	Netherlands
+mid	540		NC	New Caledonia
+mid	512		NZ	New Zealand
+mid	350		NI	Nicaragua
+mid	656		NE	Niger
+mid	657		NG	Nigeria
+mid	542		NU	Niue
+mid	274		MK	North Macedonia
+mid	536		MP	Northern Mariana Islands
+mid	445		KP	North Korea
+mid	257		NO	Norway
+mid	258		NO	Norway
+mid	259		NO	Norway
+mid	461		OM	Oman
+mid	463		PK	Pakistan
+mid	511		PW	Palau
+mid	443		PS	Palestine
+mid	351		PA	Panama
+mid	352		PA	Panama
+mid	353		PA	Panama
+mid	354		PA	Panama
+mid	355		PA	Panama
+mid	356		PA	Panama
+mid	357		PA	Panama
+mid	370		PA	Panama
+mid	371		PA	Panama
+mid	372		PA	Panama
+mid	373		PA	Panama
+mid	374		PA	Panama
+mid	553		PG	Papua New Guinea
+mid	755		PY	Paraguay
+mid	760		PE	Peru
+mid	548		PH	Philippines
+mid	555		PN	Pitcairn Islands
+mid	261		PL	Poland
+mid	263		PT	Portugal
+mid	358		PR	Puerto Rico
+mid	466		QA	Qatar
+mid	660		RE	Réunion
+mid	264		RO	Romania
+mid	273		RU	Russian Federation
+mid	661		RW	Rwanda
+mid	665		SH	Saint Helena
+mid	341		KN	Saint Kitts and Nevis
+mid	343		LC	Saint Lucia
+mid	607		TF	Saint Paul and Amsterdam Islands
+mid	361		PM	Saint Pierre and Miquelon
+mid	375		VC	Saint Vincent and the Grenadines
+mid	376		VC	Saint Vincent and the Grenadines
+mid	377		VC	Saint Vincent and the Grenadines
+mid	561		WS	Samoa
+mid	268		SM	San Marino
+mid	668		ST	São Tomé and Príncipe
+mid	403		SA	Saudi Arabia
+mid	663		SN	Senegal
+mid	279		RS	Serbia
+mid	664		SC	Seychelles
+mid	667		SL	Sierra Leone
+mid	563		SG	Singapore
+mid	564		SG	Singapore
+mid	565		SG	Singapore
+mid	566		SG	Singapore
+mid	306		SX	Sint Maarten
+mid	267		SK	Slovakia
+mid	278		SI	Slovenia
+mid	557		SB	Solomon Islands
+mid	666		SO	Somalia
+mid	601		ZA	South Africa
+mid	440		KR	South Korea
+mid	441		KR	South Korea
+mid	638		SS	South Sudan
+mid	224		ES	Spain
+mid	225		ES	Spain
+mid	417		LK	Sri Lanka
+mid	662		SD	Sudan
+mid	765		SR	Suriname
+mid	265		SE	Sweden
+mid	266		SE	Sweden
+mid	269		CH	Switzerland
+mid	468		SY	Syria
+mid	416		TW	Taiwan
+mid	472		TJ	Tajikistan
+mid	674		TZ	Tanzania
+mid	677		TZ	Tanzania
+mid	567		TH	Thailand
+mid	550		TL	Timor-Leste
+mid	671		TG	Togo
+mid	570		TO	Tonga
+mid	362		TT	Trinidad and Tobago
+mid	672		TN	Tunisia
+mid	271		TR	Turkey
+mid	434		TM	Turkmenistan
+mid	364		TC	Turks and Caicos Islands
+mid	572		TV	Tuvalu
+mid	675		UG	Uganda
+mid	272		UA	Ukraine
+mid	470		AE	United Arab Emirates
+mid	471		AE	United Arab Emirates
+mid	232		GB	United Kingdom
+mid	233		GB	United Kingdom
+mid	234		GB	United Kingdom
+mid	235		GB	United Kingdom
+mid	379		VI	United States Virgin Islands
+mid	338		US	United States
+mid	366		US	United States
+mid	367		US	United States
+mid	368		US	United States
+mid	369		US	United States
+mid	770		UY	Uruguay
+mid	437		UZ	Uzbekistan
+mid	576		VU	Vanuatu
+mid	577		VU	Vanuatu
+mid	208		VA	Vatican City
+mid	775		VE	Venezuela
+mid	574		VN	Vietnam
+mid	578		WF	Wallis and Futuna
+mid	473		YE	Yemen
+mid	475		YE	Yemen
+mid	678		ZM	Zambia
+mid	679		ZW	Zimbabwe
+call	AA	AL	US	United States
+call	AM	AO	ES	Spain
+call	AP	AS	PK	Pakistan
+call	AT	AW	IN	India
+call	AX	AX	AU	Australia
+call	AY	AZ	AR	Argentina
+call	A2	A2	BW	Botswana
+call	A3	A3	TO	Tonga
+call	A4	A4	OM	Oman
+call	A5	A5	BT	Bhutan
+call	A6	A6	AE	United Arab Emirates
+call	A7	A7	QA	Qatar
+call	A8	A8	LR	Liberia
+call	A9	A9	BH	Bahrain
+call	B	B	CN	China
+call	BM	BQ	TW	Taiwan
+call	BU	BX	TW	Taiwan
+call	CA	CE	CL	Chile
+call	CF	CK	CA	Canada
+call	CL	CM	CU	Cuba
+call	CN	CN	MA	Morocco
+call	CO	CO	CU	Cuba
+call	CP	CP	BO	Bolivia
+call	CQ	CU	PT	Portugal
+call	CV	CX	UY	Uruguay
+call	CY	CZ	CA	Canada
+call	C2	C2	NR	Nauru
+call	C3	C3	AD	Andorra
+call	C4	C4	CY	Cyprus
+call	C5	C5	GM	The Gambia
+call	C6	C6	BS	The Bahamas
+call	C7	C7		World Meteorological Organization
+call	C8	C9	MZ	Mozambique
+call	DA	DR	DE	Germany
+call	DS	DT	KR	South Korea
+call	DU	DZ	PH	Philippines
+call	D2	D3	AO	Angola
+call	D4	D4	CV	Cape Verde
+call	D5	D5	LR	Liberia
+call	D6	D6	KM	Comoros
+call	D7	D9	KR	South Korea
+call	EA	EH	ES	Spain
+call	EI	EJ	IE	Ireland
+call	EK	EK	AM	Armenia
+call	EL	EL	LR	Liberia
+call	EM	EO	UA	Ukraine
+call	EP	EQ	IR	Iran
+call	ER	ER	MD	Moldova
+call	ES	ES	EE	Estonia
+call	ET	ET	ET	Ethiopia
+call	EU	EW	BY	Belarus
+call	EX	EX	KG	Kyrgyzstan
+call	EY	EY	TJ	Tajikistan
+call	EZ	EZ	TM	Turkmenistan
+call	E2	E2	TH	Thailand
+call	E3	E3	ER	Eritrea
+call	E4	E4	PS	Palestinian Authority
+call	E5	E5	CK	Cook Islands
+call	E6	E6	NU	Niue
+call	E7	E7	BA	Bosnia and Herzegovina
+call	F	F	FR	France
+call	G	G	GB	United Kingdom
+call	HA	HA	HU	Hungary
+call	HB	HB	CH	Switzerland
+call	HB0	HB0	LI	Liechtenstein
+call	HB3Y	HB3Y	LI	Liechtenstein
+call	HBL	HBL	LI	Liechtenstein
+call	HC	HD	EC	Ecuador
+call	HE	HE	CH	Switzerland
+call	HF	HF	PL	Poland
+call	HG	HG	HU	Hungary
+call	HH	HH	HT	Haiti
+call	HI	HI	DO	Dominican Republic
+call	HJ	HK	CO	Colombia
+call	HL	HL	KR	South Korea
+call	HM	HM	KP	North Korea
+call	HN	HN	IQ	Iraq
+call	HO	HP	PA	Panama
+call	HQ	HR	HN	Honduras
+call	HS	HS	TH	Thailand
+call	HT	HT	NI	Nicaragua
+call	HU	HU	SV	El Salvador
+call	HV	HV	VA	Vatican City
+call	HW	HY	FR	France
+call	HZ	HZ	SA	Saudi Arabia
+call	H2	H2	CY	Cyprus
+call	H3	H3	PA	Panama
+call	H4	H4	SB	Solomon Islands
+call	H6	H7	NI	Nicaragua
+call	H8	H9	PA	Panama
+call	I	I	IT	Italy
+call	JA	JS	JP	Japan
+call	JT	JV	MN	Mongolia
+call	JW	JX	NO	Norway
+call	JY	JY	JO	Jordan
+call	JZ	JZ	ID	Indonesia
+call	J2	J2	DJ	Djibouti
+call	J3	J3	GD	Grenada
+call	J4	J4	GR	Greece
+call	J5	J5	GW	Guinea-Bissau
+call	J6	J6	LC	Saint Lucia
+call	J7	J7	DM	Dominica
+call	J8	J8	VC	Saint Vincent and the Grenadines
+call	K	K	US	United States
+call	LA	LN	NO	Norway
+call	LO	LW	AR	Argentina
+call	LX	LX	LU	Luxembourg
+call	LY	LY	LT	Lithuania
+call	LZ	LZ	BG	Bulgaria
+call	L2	L9	AR	Argentina
+call	M	M	GB	United Kingdom
+call	N	N	US	United States
+call	OA	OC	PE	Peru
+call	OD	OD	LB	Lebanon
+call	OE	OE	AT	Austria
+call	OF	OJ	FI	Finland
+call	OK	OL	CZ	Czech Republic
+call	OM	OM	SK	Slovakia
+call	ON	OT	BE	Belgium
+call	OU	OZ	DK	Denmark
+call	PA	PI	NL	Netherlands
+call	PJ	PJ	NL	Netherlands
+call	PK	PO	ID	Indonesia
+call	PP	PY	BR	Brazil
+call	PZ	PZ	SR	Suriname
+call	P2	P2	PG	Papua New Guinea
+call	P3	P3	CY	Cyprus
+call	P4	P4	AW	Aruba
+call	P5	P9	KP	North Korea
+call	R	R	RU	Russia
+call	SA	SM	SE	Sweden
+call	SN	SR	PL	Poland
+call	SSA	SSM	EG	Egypt
+call	SSN	SSZ	SD	Sudan
+call	SU	SU	EG	Egypt
+call	SV	SZ	GR	Greece
+call	S2	S3	BD	Bangladesh
+call	S5	S5	SI	Slovenia
+call	S6	S6	SG	Singapore
+call	S7	S7	SC	Seychelles
+call	S8	S8	ZA	South Africa
+call	S9	S9	ST	São Tomé and Príncipe
+call	TA	TC	TR	Turkey
+call	TD	TD	GT	Guatemala
+call	TE	TE	CR	Costa Rica
+call	TF	TF	IS	Iceland
+call	TG	TG	GT	Guatemala
+call	TH	TH	FR	France
+call	TI	TI	CR	Costa Rica
+call	TJ	TJ	CM	Cameroon
+call	TK	TK	FR	France
+call	TL	TL	CF	Central African Republic
+call	TM	TM	FR	France
+call	TN	TN	CG	Republic of the Congo
+call	TO	TQ	FR	France
+call	TR	TR	GA	Gabon
+call	TS	TS	TN	Tunisia
+call	TT	TT	TD	Chad
+call	TU	TU	CI	Ivory Coast
+call	TV	TX	FR	France
+call	TY	TY	BJ	Benin
+call	TZ	TZ	ML	Mali
+call	T2	T2	TV	Tuvalu
+call	T3	T3	KI	Kiribati
+call	T4	T4	CU	Cuba
+call	T5	T5	SO	Somalia
+call	T6	T6	AF	Afghanistan
+call	T7	T7	SM	San Marino
+call	T8	T8	PW	Palau
+call	UA	UI	RU	Russia
+call	UJ	UM	UZ	Uzbekistan
+call	UN	UQ	KZ	Kazakhstan
+call	UR	UZ	UA	Ukraine
+call	VA	VG	CA	Canada
+call	VH	VN	AU	Australia
+call	VO	VO	CA	Canada
+call	VP	VQ	GB	United Kingdom
+call	VR	VR	HK	Hong Kong
+call	VS	VS	GB	United Kingdom
+call	VT	VW	IN	India
+call	VX	VY	CA	Canada
+call	VZ	VZ	AU	Australia
+call	V2	V2	AG	Antigua and Barbuda
+call	V3	V3	BZ	Belize
+call	V4	V4	KN	Saint Kitts and Nevis
+call	V5	V5	NA	Namibia
+call	V6	V6	FM	Federated States of Micronesia
+call	V7	V7	MH	Marshall Islands
+call	V8	V8	BN	Brunei
+call	W	W	US	United States
+call	XA	XI	MX	Mexico
+call	XJ	XO	CA	Canada
+call	XP	XP	DK	Denmark
+call	XQ	XR	CL	Chile
+call	XS	XS	CN	China
+call	XT	XT	BF	Burkina Faso
+call	XU	XU	KH	Cambodia
+call	XV	XV	VN	Vietnam
+call	XW	XW	LA	Laos
+call	XX	XX	MO	Macao
+call	XY	XZ	MM	Burma
+call	YA	YA	AF	Afghanistan
+call	YB	YH	ID	Indonesia
+call	YI	YI	IQ	Iraq
+call	YJ	YJ	VU	Vanuatu
+call	YK	YK	SY	Syria
+call	YL	YL	LV	Latvia
+call	YM	YM	TR	Turkey
+call	YN	YN	NI	Nicaragua
+call	YO	YR	RO	Romania
+call	YS	YS	SV	El Salvador
+call	YT	YU	RS	Serbia
+call	YV	YY	VE	Venezuela
+call	Y2	Y9	DE	Germany
+call	ZA	ZA	AL	Albania
+call	ZB	ZJ	GB	United Kingdom
+call	ZK	ZM	NZ	New Zealand
+call	ZN	ZO	GB	United Kingdom
+call	ZP	ZP	PY	Paraguay
+call	ZQ	ZQ	GB	United Kingdom
+call	ZR	ZU	ZA	South Africa
+call	ZV	ZZ	BR	Brazil
+call	Z2	Z2	ZW	Zimbabwe
+call	Z3	Z3	MK	North Macedonia
+call	Z8	Z8	SS	South Sudan
+call	2	2	GB	United Kingdom
+call	3A	3A	MC	Monaco
+call	3B	3B	MU	Mauritius
+call	3C	3C	GQ	Equatorial Guinea
+call	3DA	3DM	SZ	Eswatini
+call	3DN	3DZ	FJ	Fiji
+call	3E	3F	PA	Panama
+call	3G	3G	CL	Chile
+call	3H	3U	CN	China
+call	3V	3V	TN	Tunisia
+call	3W	3W	VN	Vietnam
+call	3X	3X	GN	Guinea
+call	3Y	3Y	NO	Norway
+call	3Z	3Z	PL	Poland
+call	4A	4C	MX	Mexico
+call	4D	4I	PH	Philippines
+call	4J	4K	AZ	Azerbaijan
+call	4L	4L	GE	Georgia
+call	4M	4M	VE	Venezuela
+call	4O	4O	ME	Montenegro
+call	4P	4S	LK	Sri Lanka
+call	4T	4T	PE	Peru
+call	4U	4U		United Nations
+call	4V	4V	HT	Haiti
+call	4W	4W	TL	Timor-Leste
+call	4X	4X	IL	Israel
+call	4Y	4Y		International Civil Aviation Organization
+call	4Z	4Z	IL	Israel
+call	5A	5A	LY	Libya
+call	5B	5B	CY	Cyprus
+call	5C	5G	MA	Morocco
+call	5H	5I	TZ	Tanzania
+call	5J	5K	CO	Colombia
+call	5L	5M	LR	Liberia
+call	5N	5O	NG	Nigeria
+call	5P	5Q	DK	Denmark
+call	5R	5S	MG	Madagascar
+call	5T	5T	MR	Mauritania
+call	5U	5U	NE	Niger
+call	5V	5V	TG	Togo
+call	5W	5W	WS	Western Samoa
+call	5X	5X	UG	Uganda
+call	5Y	5Z	KE	Kenya
+call	6A	6B	EG	Egypt
+call	6C	6C	SY	Syria
+call	6D	6J	MX	Mexico
+call	6K	6N	KR	South Korea
+call	6O	6O	SO	Somalia
+call	6P	6S	PK	Pakistan
+call	6T	6U	SD	Sudan
+call	6V	6W	SN	Senegal
+call	6X	6X	MG	Madagascar
+call	6Y	6Y	JM	Jamaica
+call	6Z	6Z	LR	Liberia
+call	7A	7I	ID	Indonesia
+call	7J	7N	JP	Japan
+call	7O	7O	YE	Yemen
+call	7P	7P	LS	Lesotho
+call	7Q	7Q	MW	Malawi
+call	7R	7R	DZ	Algeria
+call	7S	7S	SE	Sweden
+call	7T	7Y	DZ	Algeria
+call	7Z	7Z	SA	Saudi Arabia
+call	8A	8I	ID	Indonesia
+call	8J	8N	JP	Japan
+call	8O	8O	BW	Botswana
+call	8P	8P	BB	Barbados
+call	8Q	8Q	MV	Maldives
+call	8R	8R	GY	Guyana
+call	8S	8S	SE	Sweden
+call	8T	8Y	IN	India
+call	8Z	8Z	SA	Saudi Arabia
+call	9A	9A	HR	Croatia
+call	9B	9D	IR	Iran
+call	9E	9F	ET	Ethiopia
+call	9G	9G	GH	Ghana
+call	9H	9H	MT	Malta
+call	9I	9J	ZM	Zambia
+call	9K	9K	KW	Kuwait
+call	9L	9L	SL	Sierra Leone
+call	9M	9M	MY	Malaysia
+call	9N	9N	NP	Nepal
+call	9O	9T	CD	Democratic Republic of the Congo
+call	9U	9U	BI	Burundi
+call	9V	9V	SG	Singapore
+call	9W	9W	MY	Malaysia
+call	9X	9X	RW	Rwanda
+call	9Y	9Z	TT	Trinidad and Tobago
+call	STA	STZ	SD	Sudan
+eni	001	019	FR	France
+eni	020	039	NL	Netherlands
+eni	040	059	DE	Germany
+eni	060	069	BE	Belgium
+eni	070	079	CH	Switzerland
+eni	100	119	NO	Norway
+eni	120	139	DK	Denmark
+eni	140	159	GB	United Kingdom
+eni	160	169	IS	Iceland
+eni	170	179	IE	Ireland
+eni	180	189	PT	Portugal
+eni	200	219	LU	Luxembourg
+eni	220	239	FI	Finland
+eni	240	259	PL	Poland
+eni	260	269	EE	Estonia
+eni	270	279	LT	Lithuania
+eni	280	289	LV	Latvia
+eni	300	309	AT	Austria
+eni	310	319	LI	Liechtenstein
+eni	320	329	CZ	Czech Republic
+eni	330	339	SK	Slovakia
+eni	350	359	HR	Croatia
+eni	360	369	RS	Serbia
+eni	370	379	BA	Bosnia and Herzegovina
+eni	380	399	HU	Hungary
+eni	400	419	RU	Russia
+eni	420	439	UA	Ukraine
+eni	440	449	BY	Belarus
+eni	450	459	MD	Moldova
+eni	460	469	RO	Romania
+eni	470	479	BG	Bulgaria
+eni	480	489	GE	Georgia
+eni	500	519	TR	Turkey
+eni	520	539	GR	Greece
+eni	540	549	CY	Cyprus
+eni	550	559	AL	Albania
+eni	560	569	MK	North Macedonia
+eni	570	579	SI	Slovenia
+eni	580	589	ME	Montenegro
+eni	600	619	IT	Italy
+eni	620	639	ES	Spain
+eni	640	649	AD	Andorra
+eni	650	659	MT	Malta
+eni	660	669	MC	Monaco
+eni	670	679	SM	San Marino
+eni	700	719	SE	Sweden
+eni	720	739	CA	Canada
+eni	740	759	US	United States
+eni	760	769	IL	Israel
+eni	800	809	AZ	Azerbaijan
+eni	810	819	KZ	Kazakhstan
+eni	820	829	KG	Kyrgyzstan
+eni	830	839	TJ	Tajikistan
+eni	840	849	TM	Turkmenistan
+eni	850	859	UZ	Uzbekistan
+eni	860	869	IR	Iran

@@ -1,0 +1,94 @@
+A.1	A.1	A	Verbot der Durchfahrt und Sperrung der Schifffahrt – allgemeines Verbotszeichen –. Werden zwei Lichter oder zwei Flaggen übereinander gezeigt, bedeutet dies ein langdauerndes Verbot.	§ 3.25 Nummer 1 Satz 1 Buchstabe b Doppelbuchstabe bb Dreifachbuchstabe aaa, § 6.08 Nummer 2 Satz 1 Buchstabe a, § 6.16 Nummer 4, § 6.22 Nummer 1, § 6.22a Nummer 2, § 6.25 Nummer 1, § 6.27 Nummer 1 und § 6.28a Nummer 4	a_1=Tafel;a_1_1=rote Lichter;a_1_2=;a_1_3=;a_1_4=rote Flaggen;a_1_5=
+A.1a	A.1a	A	Gesperrte Wasserflächen; jedoch für ein Kleinfahrzeug ohne Antriebsmaschine befahrbar.	§ 6.22 Nummer 2	a_1a=
+A.2	A.2	A	Überholverbot, allgemein	§ 6.11 Nummer 1	a_2=
+A.3	A.3	A	Überholverbot für Verbände untereinander und zwischen einem Verband und gekuppelten Fahrzeugen. Satz 1 gilt nicht, wenn einer der Verbände ein Schubverband ist, dessen Länge 110,00 m und dessen Breite 12,00 m nicht überschreiten.	§ 6.11 Nummer 2	a_3=
+A.4	A.4	A	Verbot des Begegnens und Überholens	§ 6.08 Nummer 1 Satz 1	a_4=
+A.4.1	A.4.1	A	Verbot des Begegnens und Überholens für Verbände untereinander	§ 6.08 Nummer 1 Satz 1	a_4_1=
+A.5	A.5	A	Stillliegeverbot auf der Seite der Wasserstraße, auf der das Tafelzeichen steht	§ 7.02 Nummer 1 Buchstabe c	a_5=
+A.5.1	A.5.1	A	Stillliegeverbot auf der Wasserfläche, deren Breite, gemessen vom Aufstellungsort, auf dem Tafelzeichen in Metern angegeben ist	§ 7.02 Nummer 1 Buchstabe k	a_5_1=
+A.6	A.6	A	Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen oder Ketten auf der Seite der Wasserstraße, auf der das Tafelzeichen steht	§ 6.18 Nummer 2 Satz 2 und § 7.03 Nummer 1 Buchstabe b	a_6=
+A.7	A.7	A	Festmacheverbot am Ufer auf der Seite der Wasserstraße, auf der das Tafelzeichen steht	§ 7.04 Nummer 1 Buchstabe b	a_7=
+A.8	A.8	A	Wendeverbot	§ 6.13 Nummer 4 Satz 1	a_8=
+A.9	A.9	A	Vermeidung von Wellenschlag oder Sogwirkungen	§ 6.20 Nummer 1 Satz 2 Buchstabe e	a_9=;a_9_1=
+A.10	A.10	A	Verbot, außerhalb der angezeigten Begrenzung zu fahren	§ 6.24 Nummer 2 Buchstabe a	a_10=
+A.11	A.11	A	Verbot der Einfahrt, die Vorbereitungen zur Fortsetzung der Fahrt sind jedoch zu treffen	§ 6.28a Nummer 2 Satz 2 Buchstabe c	a_11=
+A.12	A.12	A	Fahrverbot für ein Fahrzeug mit Maschinenantrieb		a_12=
+A.13	A.13	A	Fahrverbot für ein Sportboot		a_13=
+A.14	A.14	A	Verbot des Wasserskilaufens		a_14=
+A.15	A.15	A	Fahrverbot für ein Segelfahrzeug		a_15=
+A.16	A.16	A	Fahrverbot für ein Fahrzeug, das weder mit Maschinenantrieb noch unter Segel fährt		a_16=
+A.17	A.17	A	Verbot des Segelsurfens		a_17=
+A.18	A.18	A	Fahrverbot für ein Wassermotorrad (Waterscooter, Jetski usw.)		a_18=
+A.20	A.20	A	Bade- und Schwimmverbot	§ 8.10 Nummer 1 Buchstabe d	a_20=
+B.1	B.1	B	Gebot, die durch den Pfeil angezeigte Richtung einzuschlagen	§ 6.12 Nummer 1	b_1=
+B.2a	B.2	B	Gebot, auf die Fahrwasserseite hinüberzufahren, die auf der Backbordseite des Fahrzeugs liegt	§ 6.12 Nummer 1	b_2a=
+B.2b	B.2	B	Gebot, auf die Fahrwasserseite hinüberzufahren, die auf der Steuerbordseite des Fahrzeugs liegt	§ 6.12 Nummer 1	b_2b=
+B.3a	B.3	B	Gebot, die Fahrwasserseite zu halten, die auf der Backbordseite des Fahrzeugs liegt	§ 6.12 Nummer 1	b_3a=
+B.3b	B.3	B	Gebot, die Fahrwasserseite zu halten, die auf der Steuerbordseite des Fahrzeugs liegt	§ 6.12 Nummer 1	b_3b=
+B.4a	B.4	B	Gebot, das Fahrwasser nach Backbord zu überqueren	§ 6.12 Nummer 1	b_4a=
+B.4b	B.4	B	Gebot, das Fahrwasser nach Steuerbord zu überqueren	§ 6.12 Nummer 1	b_4b=
+B.5	B.5	B	Gebot, unter bestimmten Bedingungen anzuhalten	§ 6.26 Nummer 2 Satz 2, § 6.28 Nummer 2 Satz 2 und § 6.29 Nummer 2 Satz 1	b_5=
+B.6	B.6	B	Gebot, die angegebene Geschwindigkeit gegenüber dem Ufer (in km/h) nicht zu überschreiten		b_6=
+B.7	B.7	B	Gebot, Schallzeichen zu geben		b_7=
+B.8	B.8	B	Gebot, besondere Vorsicht walten zu lassen	§ 6.08 Nummer 2 Satz 2	b_8=
+B.9a	B.9	B	Gebot, nur dann in die Hauptwasserstraße einzufahren oder sie zu überqueren, wenn dadurch ein Fahrzeug auf der Hauptwasserstraße nicht gezwungen wird, seinen Kurs oder seine Geschwindigkeit zu ändern	§ 6.16 Nummer 3	b_9a=
+B.9b	B.9	B	Gebot, nur dann in die Hauptwasserstraße einzufahren oder sie zu überqueren, wenn dadurch ein Fahrzeug auf der Hauptwasserstraße nicht gezwungen wird, seinen Kurs oder seine Geschwindigkeit zu ändern	§ 6.16 Nummer 3	b_9b=
+B.10	B.10	B	Gebot, bei diesem von Land gegebenen „Bleib-Weg-Signal“ die unter § 8.09 Nummer 3 bis 5, jeweils in Verbindung mit Nummer 6, genannten Maßnahmen zu ergreifen; das Schallzeichen besteht aus einer mindestens 15 Minuten langen ununterbrochenen Wiederholung abwechselnd eines kurzen und eines langen Tons, das Lichtzeichen entspricht dem nach § 4.01 Nummer 2.		b_10=
+B.11a	B.11	B	Gebot, Sprechfunk zu benutzen	§ 4.05 Nummer 6	b_11a=;b_11a_1=
+B.11b	B.11	B	Gebot, Sprechfunk auf dem angegebenen Kanal zu benutzen Beispiel: Kanal 11	§ 4.05 Nummer 6	b_11b=;b_11b_1=
+B.12	B.12	B	Gebot zur Nutzung von Landstromanschlüssen	§ 7.06 Nummer 4	b_12=
+C.1	C.1	C	Die Fahrwassertiefe ist begrenzt.		c_1=
+C.2	C.2	C	Die lichte Höhe über dem Wasserspiegel ist begrenzt.		c_2=
+C.3	C.3	C	Die Breite der Durchfahrtsöffnung oder des Fahrwassers ist begrenzt.		c_3=
+C.4	C.4	C	Es bestehen Schifffahrtsbeschränkungen; sie sind auf einem zusätzlichen Schild unter dem Schifffahrtszeichen angegeben.		c_4=
+C.5	C.5	C	Das Fahrwasser ist am rechten (linken) Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss.		c_5=;c_5_1=
+D.1a	D.1	D	Empfohlene Durchfahrtsöffnung für Verkehr in beiden Richtungen;	§ 6.25 Nummer 2 Satz 1 Buchstabe a und § 6.27 Nummer 2 Satz 2	d_1a=;d_1a_1=
+D.1b	D.1	D	Empfohlene Durchfahrtsöffnung für Verkehr nur in Richtung, in der die Zeichen sichtbar sind (in der anderen Richtung untersagt).	§ 6.25 Nummer 2 Satz 1 Buchstabe b und § 6.27 Nummer 2 Satz 2	d_1b=;d_1b_1=;d_1b_2=;d_1b_3=
+D.2	D.2	D	Empfehlung, sich in dem durch die Tafeln begrenzten Raum zu halten	§ 6.24 Nummer 2 Buchstabe b	d_2=
+D.3	D.3	D	Empfehlung, in die Richtung des Pfeils zu fahren; in der Richtung vom festen Signallicht zum Gleichtaktsignallicht zu fahren.		d_3=;d_3_1=
+E.1	E.1	E	Erlaubnis zur Durchfahrt (allgemeines Zeichen)	§ 3.25 Nummer 1 Buchstabe a Doppelbuchstabe bb Dreifachbuchstabe aaa, § 6.08 Nummer 2 Satz 1 Buchstabe b, § 6.27 Nummer 2 Satz 1 und § 6.28a Nummer 4	e_1=
+E.2	E.2	E	Kreuzung einer Hochspannungsleitung		e_2=
+E.3	E.3	E	Hinweis auf ein Wehr		e_3=
+E.4a	E.4a	E	Nicht frei fahrende Fähre		e_4a=
+E.4b	E.4b	E	Frei fahrende Fähre		e_4b=
+E.5	E.5	E	Erlaubnis zum Stillliegen auf der Seite der Wasserstraße, auf der das Zeichen steht	§ 7.05 Nummer 1	e_5=
+E.5.1	E.5.1	E	Erlaubnis zum Stillliegen auf der Wasserfläche, deren Breite, gemessen vom Aufstellungsort, auf dem Tafelzeichen in Metern angegeben ist	§ 7.05 Nummer 2	e_5_1=
+E.5.2	E.5.2	E	Erlaubnis zum Stillliegen auf der Wasserfläche zwischen den zwei Entfernungen, die, gemessen vom Aufstellungsort, auf dem Tafelzeichen in Metern angegeben sind	§ 7.05 Nummer 3	e_5_2=
+E.5.3	E.5.3	E	Höchstzahl der Fahrzeuge, die auf der Seite der Wasserstraße, auf der das Tafelzeichen steht, nebeneinander stillliegen dürfen	§ 7.05 Nummer 4	e_5_3=
+E.5.4	E.5.4	E	Liegestelle für ein Fahrzeug der Schubschifffahrt, das nicht die Bezeichnung nach § 3.14 führen muss	§ 7.06 Nummer 1	e_5_4=
+E.5.5	E.5.5	E	Liegestelle für ein Fahrzeug der Schubschifffahrt, das die Bezeichnung nach § 3.14 Nummer 1 führen muss	§ 7.06 Nummer 1	e_5_5=
+E.5.6	E.5.6	E	Liegestelle für ein Fahrzeug der Schubschifffahrt, das die Bezeichnung nach § 3.14 Nummer 2 führen muss	§ 7.06 Nummer 1	e_5_6=
+E.5.7	E.5.7	E	Liegestelle für ein Fahrzeug der Schubschifffahrt, das die Bezeichnung nach § 3.14 Nummer 3 führen muss	§ 7.06 Nummer 1	e_5_7=
+E.5.8	E.5.8	E	Liegestelle für ein anderes Fahrzeug als ein Fahrzeug der Schubschifffahrt, das nicht die Bezeichnung nach § 3.14 führen muss	§ 7.06 Nummer 1	e_5_8=
+E.5.10	E.5.10	E	Liegestelle für ein anderes Fahrzeug als ein Fahrzeug der Schubschifffahrt, das die Bezeichnung nach § 3.14 Nummer 2 führen muss	§ 7.06 Nummer 1	e_5_10=
+E.5.11	E.5.11	E	Liegestelle für ein anderes Fahrzeug als ein Fahrzeug der Schubschifffahrt, das die Bezeichnung nach § 3.14 Nummer 3 führen muss	§ 7.06 Nummer 1	e_5_11=
+E.5.12	E.5.12	E	Liegestelle für ein Fahrzeug, das keine Bezeichnung nach § 3.14 führen muss	§ 7.06 Nummer 1	e_5_12=
+E.5.13	E.5.13	E	Liegestelle für ein Fahrzeug, das die Bezeichnung nach § 3.14 Nummer 1 führen muss	§ 7.06 Nummer 1	e_5_13=
+E.5.14	E.5.14	E	Liegestelle für ein Fahrzeug, das die Bezeichnung nach § 3.14 Nummer 2 führen muss	§ 7.06 Nummer 1	e_5_14=
+E.5.15	E.5.15	E	Liegestelle für ein Fahrzeug, das die Bezeichnung nach § 3.14 Nummer 3 führen muss	§ 7.06 Nummer 1	e_5_15=
+E.6	E.6	E	Erlaubnis zum Ankern auf der Seite der Wasserstraße, auf der das Tafelzeichen steht	§ 7.03 Nummer 2	e_6=
+E.7	E.7	E	Erlaubnis zum Festmachen am Ufer auf der Seite der Wasserstraße, auf der das Tafelzeichen steht	§ 7.04 Nummer 2	e_7=
+E.7.1	E.7.1	E	Erlaubnis zum Festmachen am Ufer für das sofortige Ein- oder Ausladen eines Kraftwagens	§ 7.04 Nummer 2	e_7_1=
+E.8	E.8	E	Hinweis auf eine Wendestelle	§ 6.13 Nummer 4 Satz 2 und § 7.02 Nummer 1 Buchstabe i	e_8=
+E.8-2	E.8	E	Hinweis auf eine Wendestelle für Fahrzeuge bis zu der auf der zusätzlichen Tafel angegebenen Länge	§ 6.13 Nummer 4 Satz 3	e_8_2=
+E.9-1	E.9	E	Die benutzte Hauptwasserstraße trifft auf eine von beiden Seiten einmündende Nebenwasserstraße	§ 6.16 Nummer 1 Satz 3 und 4	e_9_1=
+E.9-2	E.9	E	Die benutzte Hauptwasserstraße trifft auf eine von Steuerbord einmündende Nebenwasserstraße	§ 6.16 Nummer 1 Satz 3 und 5	e_9_2=
+E.9-3	E.9	E	Die benutzte Hauptwasserstraße trifft auf eine von Backbord einmündende Nebenwasserstraße	§ 6.16 Nummer 1 Satz 3 und 6	e_9_3=
+E.10-1	E.10	E	Die benutzte Nebenwasserstraße trifft auf eine von beiden Seiten einmündende Hauptwasserstraße	§ 6.16 Nummer 1 Satz 3 und 7	e_10_1=
+E.10-2	E.10	E	Die benutzte Nebenwasserstraße mündet in eine Hauptwasserstraße ein	§ 6.16 Nummer 1 Satz 3 und 8	e_10_2=
+E.11	E.11	E	Ende eines Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung.		e_11=
+E.12a	E.12a	E	Hinweis auf ein ausfahrendes Fahrzeug	§ 6.16 Nummer 5 Satz 1	e_12a=
+E.13	E.13	E	Trinkwasserzapfstelle		e_13=
+E.14	E.14	E	Fernsprechstelle		e_14=
+E.15	E.15	E	Fahrerlaubnis für ein Fahrzeug mit Maschinenantrieb		e_15=
+E.16	E.16	E	Fahrerlaubnis für ein Sportboot		e_16=
+E.17	E.17	E	Wasserskistrecke		e_17=
+E.18	E.18	E	Fahrerlaubnis für ein Segelfahrzeug		e_18=
+E.19	E.19	E	Fahrerlaubnis für ein Fahrzeug, das weder mit Maschinenantrieb noch unter Segel fährt		e_19=
+E.20	E.20	E	Erlaubnis für Segelsurfen		e_20=
+E.21	E.21	E	Nautischer Informationsfunk Beispiel: Kanal 18		e_21=;e_21_1=
+E.22	E.22	E	Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski usw.)		e_22=
+E.23	E.23	E	Hochwassermarken Die Marken sind in heller Farbe auf dunklem Untergrund oder in dunkler Farbe auf hellem Untergrund angebracht.		e_23=;e_23_1=
+E.24	E.24	E	Erlaubnis für Kitesurfen		e_24=
+E.25	E.25	E	Landstromanschluss vorhanden		e_25=
+E.26	E.26	E	Hinweis auf ein bestehendes Bade- und/oder Schwimmverbot		e_26=

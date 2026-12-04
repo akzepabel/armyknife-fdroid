@@ -1,0 +1,1313 @@
+ral	1000	Green beige	Grünbeige	#CDBA88
+ral	1001	Beige	Beige	#D0B084
+ral	1002	Sand yellow	Sandgelb	#D2AA6D
+ral	1003	Signal yellow	Signalgelb	#F9A800
+ral	1004	Golden yellow	Goldgelb	#E2B007
+ral	1005	Honey yellow	Honiggelb	#CB8E00
+ral	1006	Maize yellow	Maisgelb	#E29000
+ral	1007	Daffodil yellow	Narzissengelb	#E88C00
+ral	1011	Brown beige	Braunbeige	#AF8A54
+ral	1012	Lemon yellow	Zitronengelb	#D9C022
+ral	1013	Oyster white	Perlweiß	#E3D9C6
+ral	1014	Ivory	Elfenbein	#DDC49A
+ral	1015	Light ivory	Hellelfenbein	#E6D2B5
+ral	1016	Sulfur yellow	Schwefelgelb	#EAF044
+ral	1017	Saffron yellow	Safrangelb	#F4B752
+ral	1018	Zinc yellow	Zinkgelb	#F3E03B
+ral	1019	Grey beige	Graubeige	#A4957D
+ral	1020	Olive yellow	Olivgelb	#9A9464
+ral	1021	Colza yellow	Rapsgelb	#F6B600
+ral	1023	Traffic yellow	Verkehrsgelb	#F7B500
+ral	1024	Ochre yellow	Ockergelb	#B89C50
+ral	1026	Luminous yellow	Leuchtgelb	#FFFF00
+ral	1027	Curry	Currygelb	#A38C15
+ral	1028	Melon yellow	Melonengelb	#FF9B00
+ral	1032	Broom yellow	Ginstergelb	#E2A300
+ral	1033	Dahlia yellow	Dahliengelb	#FAAB21
+ral	1034	Pastel yellow	Pastellgelb	#EDAB56
+ral	1035	Pearl beige	Perlbeige	#A29985
+ral	1036	Pearl gold	Perlgold	#927549
+ral	1037	Sun yellow	Sonnengelb	#EEA205
+ral	2000	Yellow orange	Gelborange	#DA6E00
+ral	2001	Red orange	Rotorange	#BA481B
+ral	2002	Blood orange	Blutorange	#C63927
+ral	2003	Pastel orange	Pastellorange	#FA842B
+ral	2004	Pure orange	Reinorange	#E75B12
+ral	2005	Luminous orange	Leuchtorange	#FF4912
+ral	2007	Luminous bright orange	Leuchthellorange	#FFA421
+ral	2008	Bright red orange	Hellrotorange	#ED6B21
+ral	2009	Traffic orange	Verkehrsorange	#E15501
+ral	2010	Signal orange	Signalorange	#D4652F
+ral	2011	Deep orange	Tieforange	#E26E0E
+ral	2012	Salmon orange	Lachsorange	#DB6A50
+ral	2013	Pearl orange	Perlorange	#954527
+ral	2017	RAL orange	RAL Orange	#FA4402
+ral	3000	Flame red	Feuerrot	#A72920
+ral	3001	Signal red	Signalrot	#9B2423
+ral	3002	Carmine red	Karminrot	#9B2321
+ral	3003	Ruby red	Rubinrot	#861A22
+ral	3004	Purple red	Purpurrot	#6B1C23
+ral	3005	Wine red	Weinrot	#59191F
+ral	3007	Black red	Schwarzrot	#3E2022
+ral	3009	Oxide red	Oxidrot	#6D332C
+ral	3011	Brown red	Braunrot	#7E292C
+ral	3012	Beige red	Beigerot	#CB8D73
+ral	3013	Tomato red	Tomatenrot	#9C322E
+ral	3014	Antique pink	Altrosa	#D47479
+ral	3015	Light pink	Hellrosa	#D79FA6
+ral	3016	Coral red	Korallenrot	#AC4034
+ral	3017	Rose	Rosé	#D3545F
+ral	3018	Strawberry red	Erdbeerrot	#D14152
+ral	3020	Traffic red	Verkehrsrot	#BB1E10
+ral	3022	Salmon pink	Lachsrot	#CC6855
+ral	3024	Luminous red	Leuchtrot	#FF2D21
+ral	3026	Luminous bright red	Leuchthellrot	#FF0000
+ral	3027	Raspberry red	Himbeerrot	#B42041
+ral	3028	Pure red	Reinrot	#CC2C24
+ral	3031	Orient red	Orientrot	#A63437
+ral	3032	Pearl ruby red	Perlrubinrot	#711521
+ral	3033	Pearl pink	Perlrosa	#B24C43
+ral	4001	Red lilac	Rotlila	#8A5A83
+ral	4002	Red violet	Rotviolett	#933D50
+ral	4003	Heather violet	Erikaviolett	#C45F8C
+ral	4004	Claret violet	Bordeauxviolett	#691639
+ral	4005	Blue lilac	Blaulila	#83639D
+ral	4006	Traffic purple	Verkehrspurpur	#992572
+ral	4007	Purple violet	Purpurviolett	#4A203B
+ral	4008	Signal violet	Signalviolett	#884D84
+ral	4009	Pastel violet	Pastellviolett	#A38995
+ral	4010	Telemagenta	Telemagenta	#C63678
+ral	4011	Pearl violet	Perlviolett	#8773A1
+ral	4012	Pearl blackberry	Perlbrombeer	#6B6880
+ral	5000	Violet blue	Violettblau	#384E6F
+ral	5001	Green blue	Grünblau	#0F4C64
+ral	5002	Ultramarine blue	Ultramarinblau	#00387B
+ral	5003	Sapphire blue	Saphirblau	#2A3756
+ral	5004	Black blue	Schwarzblau	#191E28
+ral	5005	Signal blue	Signalblau	#005387
+ral	5007	Brilliant blue	Brillantblau	#41678D
+ral	5008	Grey blue	Graublau	#313C48
+ral	5009	Azure blue	Azurblau	#2E5978
+ral	5010	Gentian blue	Enzianblau	#004F7C
+ral	5011	Steel blue	Stahlblau	#1A2B3C
+ral	5012	Light blue	Lichtblau	#3481B8
+ral	5013	Cobalt blue	Kobaltblau	#193153
+ral	5014	Pigeon blue	Taubenblau	#6C7C98
+ral	5015	Sky blue	Himmelblau	#2874B2
+ral	5017	Traffic blue	Verkehrsblau	#005A8C
+ral	5018	Turquoise blue	Türkisblau	#21888F
+ral	5019	Capri blue	Capriblau	#005E83
+ral	5020	Ocean blue	Ozeanblau	#0B4151
+ral	5021	Water blue	Wasserblau	#07737A
+ral	5022	Night blue	Nachtblau	#222D5A
+ral	5023	Distant blue	Fernblau	#4D668E
+ral	5024	Pastel blue	Pastellblau	#6A93B0
+ral	5025	Pearl gentian	Perlenzian	#296478
+ral	5026	Pearl night blue	Perlnachtblau	#102C54
+ral	6000	Patina green	Patinagrün	#3C7460
+ral	6001	Emerald green	Smaragdgrün	#366735
+ral	6002	Leaf green	Laubgrün	#325928
+ral	6003	Olive green	Olivgrün	#50533C
+ral	6004	Blue green	Blaugrün	#024442
+ral	6005	Moss green	Moosgrün	#114232
+ral	6006	Grey olive	Grauoliv	#3C392E
+ral	6007	Bottle green	Flaschengrün	#2C3222
+ral	6008	Brown green	Braungrün	#37342A
+ral	6009	Fir green	Tannengrün	#27352A
+ral	6010	Grass green	Grasgrün	#4D6F39
+ral	6011	Reseda green	Resedagrün	#6C7C59
+ral	6012	Black green	Schwarzgrün	#303D3A
+ral	6013	Reed green	Schilfgrün	#7D765A
+ral	6014	Yellow olive	Gelboliv	#474135
+ral	6015	Black olive	Schwarzoliv	#3D3D36
+ral	6016	Turquoise green	Türkisgrün	#00694C
+ral	6017	May green	Maigrün	#587F40
+ral	6018	Yellow green	Gelbgrün	#61993B
+ral	6019	Pastel green	Weißgrün	#B9CEAC
+ral	6020	Chromium green	Chromoxidgrün	#37422F
+ral	6021	Pale green	Blassgrün	#8A9977
+ral	6022	Brown olive	Braunoliv	#3A3327
+ral	6024	Traffic green	Verkehrsgrün	#008351
+ral	6025	Fern green	Farngrün	#5E6E3B
+ral	6026	Opal green	Opalgrün	#005F4E
+ral	6027	Light green	Lichtgrün	#7EBAB5
+ral	6028	Pine green	Kieferngrün	#315442
+ral	6029	Mint green	Minzgrün	#006F3D
+ral	6032	Signal green	Signalgrün	#237F52
+ral	6033	Mint turquoise	Minttürkis	#46877F
+ral	6034	Pastel turquoise	Pastelltürkis	#7AACAC
+ral	6035	Pearl green	Perlgrün	#194D25
+ral	6036	Pearl opal green	Perlopalgrün	#04574B
+ral	6037	Pure green	Reingrün	#008B29
+ral	6038	Luminous green	Leuchtgrün	#00B51A
+ral	6039	Fibrous green	Fasergrün	#B3C53F
+ral	7000	Squirrel grey	Fehgrau	#7A888E
+ral	7001	Silver grey	Silbergrau	#8F999F
+ral	7002	Olive grey	Olivgrau	#817863
+ral	7003	Moss grey	Moosgrau	#7A7669
+ral	7004	Signal grey	Signalgrau	#9B9B9B
+ral	7005	Mouse grey	Mausgrau	#6B716F
+ral	7006	Beige grey	Beigegrau	#756F61
+ral	7008	Khaki grey	Khakigrau	#745E3D
+ral	7009	Green grey	Grüngrau	#5D6058
+ral	7010	Tarpaulin grey	Zeltgrau	#585C56
+ral	7011	Iron grey	Eisengrau	#555D61
+ral	7012	Basalt grey	Basaltgrau	#575D5E
+ral	7013	Brown grey or NATO olive	Braungrau	#575044
+ral	7015	Slate grey	Schiefergrau	#51565C
+ral	7016	Anthracite grey	Anthrazitgrau	#383E42
+ral	7021	Black grey	Schwarzgrau	#2F3234
+ral	7022	Umbra grey	Umbragrau	#4B4D46
+ral	7023	Concrete grey	Betongrau	#818479
+ral	7024	Graphite grey	Graphitgrau	#474A50
+ral	7026	Granite grey	Granitgrau	#374244
+ral	7030	Stone grey	Steingrau	#939388
+ral	7031	Blue grey	Blaugrau	#5B686D
+ral	7032	Pebble grey	Kieselgrau	#B5B0A1
+ral	7033	Cement grey	Zementgrau	#818979
+ral	7034	Yellow grey	Gelbgrau	#91886F
+ral	7035	Light grey	Lichtgrau	#CBD0CC
+ral	7036	Platinum grey	Platingrau	#9A9697
+ral	7037	Dusty grey	Staubgrau	#7A7B7A
+ral	7038	Agate grey	Achatgrau	#B4B8B0
+ral	7039	Quartz grey	Quarzgrau	#6B685E
+ral	7040	Window grey	Fenstergrau	#9DA3A6
+ral	7042	Traffic grey A	Verkehrsgrau A	#8F9695
+ral	7043	Traffic grey B	Verkehrsgrau B	#4E5451
+ral	7044	Silk grey	Seidengrau	#BDBDB2
+ral	7045	Telegrey 1	Telegrau 1	#8D9194
+ral	7046	Telegrey 2	Telegrau 2	#82898E
+ral	7047	Telegrey 4	Telegrau 4	#CFD0CF
+ral	7048	Pearl mouse grey	Perlmausgrau	#888175
+ral	8000	Green brown	Grünbraun	#89693E
+ral	8001	Ochre brown	Ockerbraun	#99622D
+ral	8002	Signal brown	Signalbraun	#794D3E
+ral	8003	Clay brown	Lehmbraun	#7E4B26
+ral	8004	Copper brown	Kupferbraun	#8F4E35
+ral	8007	Fawn brown	Rehbraun	#6F4A2F
+ral	8008	Olive brown	Olivbraun	#6E4A23
+ral	8011	Nut brown	Nussbraun	#5A3A29
+ral	8012	Red brown	Rotbraun	#66332B
+ral	8014	Sepia brown	Sepiabraun	#4A3526
+ral	8015	Chestnut brown	Kastanienbraun	#633A34
+ral	8016	Mahogany brown	Mahagonibraun	#492A1F
+ral	8017	Chocolate brown	Schokoladenbraun	#442F29
+ral	8019	Grey brown	Graubraun	#3F3A3A
+ral	8022	Black brown	Schwarzbraun	#211F20
+ral	8023	Orange brown	Orangebraun	#A65E2F
+ral	8024	Beige brown	Beigebraun	#765038
+ral	8025	Pale brown	Blassbraun	#755C49
+ral	8028	Terra brown	Terrabraun	#4E3B2B
+ral	8029	Pearl copper	Perlkupfer	#773C27
+ral	9001	Cream	Cremeweiß	#E9E0D2
+ral	9002	Grey white	Grauweiß	#D7D5CB
+ral	9003	Signal white	Signalweiß	#F4F8F4
+ral	9004	Signal black	Signalschwarz	#2E3032
+ral	9005	Jet black	Tiefschwarz	#0E0E10
+ral	9006	White aluminium	Weißaluminium	#A1A1A0
+ral	9007	Grey aluminium	Graualuminium	#878683
+ral	9010	Pure white	Reinweiß	#F7F9EF
+ral	9011	Graphite black	Graphitschwarz	#292C2F
+ral	9012	Clean room white	Reinraumweiß	#FFFDE6
+ral	9016	Traffic white	Verkehrsweiß	#F7FBF5
+ral	9017	Traffic black	Verkehrsschwarz	#2A2D2F
+ral	9018	Papyrus white	Papyrusweiß	#C7CAC3
+ral	9022	Pearl light grey	Perlhellgrau	#9C9C9C
+ral	9023	Pearl dark grey	Perldunkelgrau	#7E8182
+css	aliceblue	aliceblue	aliceblue	#F0F8FF
+css	antiquewhite	antiquewhite	antiquewhite	#FAEBD7
+css	aqua	aqua	aqua	#00FFFF
+css	aquamarine	aquamarine	aquamarine	#7FFFD4
+css	azure	azure	azure	#F0FFFF
+css	beige	beige	beige	#F5F5DC
+css	bisque	bisque	bisque	#FFE4C4
+css	black	black	black	#000000
+css	blanchedalmond	blanchedalmond	blanchedalmond	#FFEBCD
+css	blue	blue	blue	#0000FF
+css	blueviolet	blueviolet	blueviolet	#8A2BE2
+css	brown	brown	brown	#A52A2A
+css	burlywood	burlywood	burlywood	#DEB887
+css	cadetblue	cadetblue	cadetblue	#5F9EA0
+css	chartreuse	chartreuse	chartreuse	#7FFF00
+css	chocolate	chocolate	chocolate	#D2691E
+css	coral	coral	coral	#FF7F50
+css	cornflowerblue	cornflowerblue	cornflowerblue	#6495ED
+css	cornsilk	cornsilk	cornsilk	#FFF8DC
+css	crimson	crimson	crimson	#DC143C
+css	cyan	cyan	cyan	#00FFFF
+css	darkblue	darkblue	darkblue	#00008B
+css	darkcyan	darkcyan	darkcyan	#008B8B
+css	darkgoldenrod	darkgoldenrod	darkgoldenrod	#B8860B
+css	darkgray	darkgray	darkgray	#A9A9A9
+css	darkgreen	darkgreen	darkgreen	#006400
+css	darkgrey	darkgrey	darkgrey	#A9A9A9
+css	darkkhaki	darkkhaki	darkkhaki	#BDB76B
+css	darkmagenta	darkmagenta	darkmagenta	#8B008B
+css	darkolivegreen	darkolivegreen	darkolivegreen	#556B2F
+css	darkorange	darkorange	darkorange	#FF8C00
+css	darkorchid	darkorchid	darkorchid	#9932CC
+css	darkred	darkred	darkred	#8B0000
+css	darksalmon	darksalmon	darksalmon	#E9967A
+css	darkseagreen	darkseagreen	darkseagreen	#8FBC8F
+css	darkslateblue	darkslateblue	darkslateblue	#483D8B
+css	darkslategray	darkslategray	darkslategray	#2F4F4F
+css	darkslategrey	darkslategrey	darkslategrey	#2F4F4F
+css	darkturquoise	darkturquoise	darkturquoise	#00CED1
+css	darkviolet	darkviolet	darkviolet	#9400D3
+css	deeppink	deeppink	deeppink	#FF1493
+css	deepskyblue	deepskyblue	deepskyblue	#00BFFF
+css	dimgray	dimgray	dimgray	#696969
+css	dimgrey	dimgrey	dimgrey	#696969
+css	dodgerblue	dodgerblue	dodgerblue	#1E90FF
+css	firebrick	firebrick	firebrick	#B22222
+css	floralwhite	floralwhite	floralwhite	#FFFAF0
+css	forestgreen	forestgreen	forestgreen	#228B22
+css	fuchsia	fuchsia	fuchsia	#FF00FF
+css	gainsboro	gainsboro	gainsboro	#DCDCDC
+css	ghostwhite	ghostwhite	ghostwhite	#F8F8FF
+css	gold	gold	gold	#FFD700
+css	goldenrod	goldenrod	goldenrod	#DAA520
+css	gray	gray	gray	#808080
+css	green	green	green	#008000
+css	greenyellow	greenyellow	greenyellow	#ADFF2F
+css	grey	grey	grey	#808080
+css	honeydew	honeydew	honeydew	#F0FFF0
+css	hotpink	hotpink	hotpink	#FF69B4
+css	indianred	indianred	indianred	#CD5C5C
+css	indigo	indigo	indigo	#4B0082
+css	ivory	ivory	ivory	#FFFFF0
+css	khaki	khaki	khaki	#F0E68C
+css	lavender	lavender	lavender	#E6E6FA
+css	lavenderblush	lavenderblush	lavenderblush	#FFF0F5
+css	lawngreen	lawngreen	lawngreen	#7CFC00
+css	lemonchiffon	lemonchiffon	lemonchiffon	#FFFACD
+css	lightblue	lightblue	lightblue	#ADD8E6
+css	lightcoral	lightcoral	lightcoral	#F08080
+css	lightcyan	lightcyan	lightcyan	#E0FFFF
+css	lightgoldenrodyellow	lightgoldenrodyellow	lightgoldenrodyellow	#FAFAD2
+css	lightgray	lightgray	lightgray	#D3D3D3
+css	lightgreen	lightgreen	lightgreen	#90EE90
+css	lightgrey	lightgrey	lightgrey	#D3D3D3
+css	lightpink	lightpink	lightpink	#FFB6C1
+css	lightsalmon	lightsalmon	lightsalmon	#FFA07A
+css	lightseagreen	lightseagreen	lightseagreen	#20B2AA
+css	lightskyblue	lightskyblue	lightskyblue	#87CEFA
+css	lightslategray	lightslategray	lightslategray	#778899
+css	lightslategrey	lightslategrey	lightslategrey	#778899
+css	lightsteelblue	lightsteelblue	lightsteelblue	#B0C4DE
+css	lightyellow	lightyellow	lightyellow	#FFFFE0
+css	lime	lime	lime	#00FF00
+css	limegreen	limegreen	limegreen	#32CD32
+css	linen	linen	linen	#FAF0E6
+css	magenta	magenta	magenta	#FF00FF
+css	maroon	maroon	maroon	#800000
+css	mediumaquamarine	mediumaquamarine	mediumaquamarine	#66CDAA
+css	mediumblue	mediumblue	mediumblue	#0000CD
+css	mediumorchid	mediumorchid	mediumorchid	#BA55D3
+css	mediumpurple	mediumpurple	mediumpurple	#9370DB
+css	mediumseagreen	mediumseagreen	mediumseagreen	#3CB371
+css	mediumslateblue	mediumslateblue	mediumslateblue	#7B68EE
+css	mediumspringgreen	mediumspringgreen	mediumspringgreen	#00FA9A
+css	mediumturquoise	mediumturquoise	mediumturquoise	#48D1CC
+css	mediumvioletred	mediumvioletred	mediumvioletred	#C71585
+css	midnightblue	midnightblue	midnightblue	#191970
+css	mintcream	mintcream	mintcream	#F5FFFA
+css	mistyrose	mistyrose	mistyrose	#FFE4E1
+css	moccasin	moccasin	moccasin	#FFE4B5
+css	navajowhite	navajowhite	navajowhite	#FFDEAD
+css	navy	navy	navy	#000080
+css	oldlace	oldlace	oldlace	#FDF5E6
+css	olive	olive	olive	#808000
+css	olivedrab	olivedrab	olivedrab	#6B8E23
+css	orange	orange	orange	#FFA500
+css	orangered	orangered	orangered	#FF4500
+css	orchid	orchid	orchid	#DA70D6
+css	palegoldenrod	palegoldenrod	palegoldenrod	#EEE8AA
+css	palegreen	palegreen	palegreen	#98FB98
+css	paleturquoise	paleturquoise	paleturquoise	#AFEEEE
+css	palevioletred	palevioletred	palevioletred	#DB7093
+css	papayawhip	papayawhip	papayawhip	#FFEFD5
+css	peachpuff	peachpuff	peachpuff	#FFDAB9
+css	peru	peru	peru	#CD853F
+css	pink	pink	pink	#FFC0CB
+css	plum	plum	plum	#DDA0DD
+css	powderblue	powderblue	powderblue	#B0E0E6
+css	purple	purple	purple	#800080
+css	rebeccapurple	rebeccapurple	rebeccapurple	#663399
+css	red	red	red	#FF0000
+css	rosybrown	rosybrown	rosybrown	#BC8F8F
+css	royalblue	royalblue	royalblue	#4169E1
+css	saddlebrown	saddlebrown	saddlebrown	#8B4513
+css	salmon	salmon	salmon	#FA8072
+css	sandybrown	sandybrown	sandybrown	#F4A460
+css	seagreen	seagreen	seagreen	#2E8B57
+css	seashell	seashell	seashell	#FFF5EE
+css	sienna	sienna	sienna	#A0522D
+css	silver	silver	silver	#C0C0C0
+css	skyblue	skyblue	skyblue	#87CEEB
+css	slateblue	slateblue	slateblue	#6A5ACD
+css	slategray	slategray	slategray	#708090
+css	slategrey	slategrey	slategrey	#708090
+css	snow	snow	snow	#FFFAFA
+css	springgreen	springgreen	springgreen	#00FF7F
+css	steelblue	steelblue	steelblue	#4682B4
+css	tan	tan	tan	#D2B48C
+css	teal	teal	teal	#008080
+css	thistle	thistle	thistle	#D8BFD8
+css	tomato	tomato	tomato	#FF6347
+css	turquoise	turquoise	turquoise	#40E0D0
+css	violet	violet	violet	#EE82EE
+css	wheat	wheat	wheat	#F5DEB3
+css	white	white	white	#FFFFFF
+css	whitesmoke	whitesmoke	whitesmoke	#F5F5F5
+css	yellow	yellow	yellow	#FFFF00
+css	yellowgreen	yellowgreen	yellowgreen	#9ACD32
+xkcd	cloudy blue	cloudy blue	cloudy blue	#ACC2D9
+xkcd	dark pastel green	dark pastel green	dark pastel green	#56AE57
+xkcd	dust	dust	dust	#B2996E
+xkcd	electric lime	electric lime	electric lime	#A8FF04
+xkcd	fresh green	fresh green	fresh green	#69D84F
+xkcd	light eggplant	light eggplant	light eggplant	#894585
+xkcd	nasty green	nasty green	nasty green	#70B23F
+xkcd	really light blue	really light blue	really light blue	#D4FFFF
+xkcd	tea	tea	tea	#65AB7C
+xkcd	warm purple	warm purple	warm purple	#952E8F
+xkcd	yellowish tan	yellowish tan	yellowish tan	#FCFC81
+xkcd	cement	cement	cement	#A5A391
+xkcd	dark grass green	dark grass green	dark grass green	#388004
+xkcd	dusty teal	dusty teal	dusty teal	#4C9085
+xkcd	grey teal	grey teal	grey teal	#5E9B8A
+xkcd	macaroni and cheese	macaroni and cheese	macaroni and cheese	#EFB435
+xkcd	pinkish tan	pinkish tan	pinkish tan	#D99B82
+xkcd	spruce	spruce	spruce	#0A5F38
+xkcd	strong blue	strong blue	strong blue	#0C06F7
+xkcd	toxic green	toxic green	toxic green	#61DE2A
+xkcd	windows blue	windows blue	windows blue	#3778BF
+xkcd	blue blue	blue blue	blue blue	#2242C7
+xkcd	blue with a hint of purple	blue with a hint of purple	blue with a hint of purple	#533CC6
+xkcd	booger	booger	booger	#9BB53C
+xkcd	bright sea green	bright sea green	bright sea green	#05FFA6
+xkcd	dark green blue	dark green blue	dark green blue	#1F6357
+xkcd	deep turquoise	deep turquoise	deep turquoise	#017374
+xkcd	green teal	green teal	green teal	#0CB577
+xkcd	strong pink	strong pink	strong pink	#FF0789
+xkcd	bland	bland	bland	#AFA88B
+xkcd	deep aqua	deep aqua	deep aqua	#08787F
+xkcd	lavender pink	lavender pink	lavender pink	#DD85D7
+xkcd	light moss green	light moss green	light moss green	#A6C875
+xkcd	light seafoam green	light seafoam green	light seafoam green	#A7FFB5
+xkcd	olive yellow	olive yellow	olive yellow	#C2B709
+xkcd	pig pink	pig pink	pig pink	#E78EA5
+xkcd	deep lilac	deep lilac	deep lilac	#966EBD
+xkcd	desert	desert	desert	#CCAD60
+xkcd	dusty lavender	dusty lavender	dusty lavender	#AC86A8
+xkcd	purpley grey	purpley grey	purpley grey	#947E94
+xkcd	purply	purply	purply	#983FB2
+xkcd	candy pink	candy pink	candy pink	#FF63E9
+xkcd	light pastel green	light pastel green	light pastel green	#B2FBA5
+xkcd	boring green	boring green	boring green	#63B365
+xkcd	kiwi green	kiwi green	kiwi green	#8EE53F
+xkcd	light grey green	light grey green	light grey green	#B7E1A1
+xkcd	orange pink	orange pink	orange pink	#FF6F52
+xkcd	tea green	tea green	tea green	#BDF8A3
+xkcd	very light brown	very light brown	very light brown	#D3B683
+xkcd	egg shell	egg shell	egg shell	#FFFCC4
+xkcd	eggplant purple	eggplant purple	eggplant purple	#430541
+xkcd	powder pink	powder pink	powder pink	#FFB2D0
+xkcd	reddish grey	reddish grey	reddish grey	#997570
+xkcd	baby shit brown	baby shit brown	baby shit brown	#AD900D
+xkcd	liliac	liliac	liliac	#C48EFD
+xkcd	stormy blue	stormy blue	stormy blue	#507B9C
+xkcd	ugly brown	ugly brown	ugly brown	#7D7103
+xkcd	custard	custard	custard	#FFFD78
+xkcd	darkish pink	darkish pink	darkish pink	#DA467D
+xkcd	deep brown	deep brown	deep brown	#410200
+xkcd	greenish beige	greenish beige	greenish beige	#C9D179
+xkcd	manilla	manilla	manilla	#FFFA86
+xkcd	off blue	off blue	off blue	#5684AE
+xkcd	battleship grey	battleship grey	battleship grey	#6B7C85
+xkcd	browny green	browny green	browny green	#6F6C0A
+xkcd	bruise	bruise	bruise	#7E4071
+xkcd	kelley green	kelley green	kelley green	#009337
+xkcd	sickly yellow	sickly yellow	sickly yellow	#D0E429
+xkcd	sunny yellow	sunny yellow	sunny yellow	#FFF917
+xkcd	azul	azul	azul	#1D5DEC
+xkcd	darkgreen	darkgreen	darkgreen	#054907
+xkcd	green/yellow	green/yellow	green/yellow	#B5CE08
+xkcd	lichen	lichen	lichen	#8FB67B
+xkcd	light light green	light light green	light light green	#C8FFB0
+xkcd	pale gold	pale gold	pale gold	#FDDE6C
+xkcd	sun yellow	sun yellow	sun yellow	#FFDF22
+xkcd	tan green	tan green	tan green	#A9BE70
+xkcd	burple	burple	burple	#6832E3
+xkcd	butterscotch	butterscotch	butterscotch	#FDB147
+xkcd	toupe	toupe	toupe	#C7AC7D
+xkcd	dark cream	dark cream	dark cream	#FFF39A
+xkcd	indian red	indian red	indian red	#850E04
+xkcd	light lavendar	light lavendar	light lavendar	#EFC0FE
+xkcd	poison green	poison green	poison green	#40FD14
+xkcd	baby puke green	baby puke green	baby puke green	#B6C406
+xkcd	bright yellow green	bright yellow green	bright yellow green	#9DFF00
+xkcd	charcoal grey	charcoal grey	charcoal grey	#3C4142
+xkcd	squash	squash	squash	#F2AB15
+xkcd	cinnamon	cinnamon	cinnamon	#AC4F06
+xkcd	light pea green	light pea green	light pea green	#C4FE82
+xkcd	radioactive green	radioactive green	radioactive green	#2CFA1F
+xkcd	raw sienna	raw sienna	raw sienna	#9A6200
+xkcd	baby purple	baby purple	baby purple	#CA9BF7
+xkcd	cocoa	cocoa	cocoa	#875F42
+xkcd	light royal blue	light royal blue	light royal blue	#3A2EFE
+xkcd	orangeish	orangeish	orangeish	#FD8D49
+xkcd	rust brown	rust brown	rust brown	#8B3103
+xkcd	sand brown	sand brown	sand brown	#CBA560
+xkcd	swamp	swamp	swamp	#698339
+xkcd	tealish green	tealish green	tealish green	#0CDC73
+xkcd	burnt siena	burnt siena	burnt siena	#B75203
+xkcd	camo	camo	camo	#7F8F4E
+xkcd	dusk blue	dusk blue	dusk blue	#26538D
+xkcd	fern	fern	fern	#63A950
+xkcd	old rose	old rose	old rose	#C87F89
+xkcd	pale light green	pale light green	pale light green	#B1FC99
+xkcd	peachy pink	peachy pink	peachy pink	#FF9A8A
+xkcd	rosy pink	rosy pink	rosy pink	#F6688E
+xkcd	light bluish green	light bluish green	light bluish green	#76FDA8
+xkcd	light bright green	light bright green	light bright green	#53FE5C
+xkcd	light neon green	light neon green	light neon green	#4EFD54
+xkcd	light seafoam	light seafoam	light seafoam	#A0FEBF
+xkcd	tiffany blue	tiffany blue	tiffany blue	#7BF2DA
+xkcd	washed out green	washed out green	washed out green	#BCF5A6
+xkcd	browny orange	browny orange	browny orange	#CA6B02
+xkcd	nice blue	nice blue	nice blue	#107AB0
+xkcd	sapphire	sapphire	sapphire	#2138AB
+xkcd	greyish teal	greyish teal	greyish teal	#719F91
+xkcd	orangey yellow	orangey yellow	orangey yellow	#FDB915
+xkcd	parchment	parchment	parchment	#FEFCAF
+xkcd	straw	straw	straw	#FCF679
+xkcd	very dark brown	very dark brown	very dark brown	#1D0200
+xkcd	terracota	terracota	terracota	#CB6843
+xkcd	ugly blue	ugly blue	ugly blue	#31668A
+xkcd	clear blue	clear blue	clear blue	#247AFD
+xkcd	creme	creme	creme	#FFFFB6
+xkcd	foam green	foam green	foam green	#90FDA9
+xkcd	grey/green	grey/green	grey/green	#86A17D
+xkcd	light gold	light gold	light gold	#FDDC5C
+xkcd	seafoam blue	seafoam blue	seafoam blue	#78D1B6
+xkcd	topaz	topaz	topaz	#13BBAF
+xkcd	violet pink	violet pink	violet pink	#FB5FFC
+xkcd	wintergreen	wintergreen	wintergreen	#20F986
+xkcd	yellow tan	yellow tan	yellow tan	#FFE36E
+xkcd	dark fuchsia	dark fuchsia	dark fuchsia	#9D0759
+xkcd	indigo blue	indigo blue	indigo blue	#3A18B1
+xkcd	light yellowish green	light yellowish green	light yellowish green	#C2FF89
+xkcd	pale magenta	pale magenta	pale magenta	#D767AD
+xkcd	rich purple	rich purple	rich purple	#720058
+xkcd	sunflower yellow	sunflower yellow	sunflower yellow	#FFDA03
+xkcd	green/blue	green/blue	green/blue	#01C08D
+xkcd	leather	leather	leather	#AC7434
+xkcd	racing green	racing green	racing green	#014600
+xkcd	vivid purple	vivid purple	vivid purple	#9900FA
+xkcd	dark royal blue	dark royal blue	dark royal blue	#02066F
+xkcd	hazel	hazel	hazel	#8E7618
+xkcd	muted pink	muted pink	muted pink	#D1768F
+xkcd	booger green	booger green	booger green	#96B403
+xkcd	canary	canary	canary	#FDFF63
+xkcd	cool grey	cool grey	cool grey	#95A3A6
+xkcd	dark taupe	dark taupe	dark taupe	#7F684E
+xkcd	darkish purple	darkish purple	darkish purple	#751973
+xkcd	true green	true green	true green	#089404
+xkcd	coral pink	coral pink	coral pink	#FF6163
+xkcd	dark sage	dark sage	dark sage	#598556
+xkcd	dark slate blue	dark slate blue	dark slate blue	#214761
+xkcd	flat blue	flat blue	flat blue	#3C73A8
+xkcd	mushroom	mushroom	mushroom	#BA9E88
+xkcd	rich blue	rich blue	rich blue	#021BF9
+xkcd	dirty purple	dirty purple	dirty purple	#734A65
+xkcd	greenblue	greenblue	greenblue	#23C48B
+xkcd	icky green	icky green	icky green	#8FAE22
+xkcd	light khaki	light khaki	light khaki	#E6F2A2
+xkcd	warm blue	warm blue	warm blue	#4B57DB
+xkcd	dark hot pink	dark hot pink	dark hot pink	#D90166
+xkcd	deep sea blue	deep sea blue	deep sea blue	#015482
+xkcd	carmine	carmine	carmine	#9D0216
+xkcd	dark yellow green	dark yellow green	dark yellow green	#728F02
+xkcd	pale peach	pale peach	pale peach	#FFE5AD
+xkcd	plum purple	plum purple	plum purple	#4E0550
+xkcd	golden rod	golden rod	golden rod	#F9BC08
+xkcd	neon red	neon red	neon red	#FF073A
+xkcd	old pink	old pink	old pink	#C77986
+xkcd	very pale blue	very pale blue	very pale blue	#D6FFFE
+xkcd	blood orange	blood orange	blood orange	#FE4B03
+xkcd	grapefruit	grapefruit	grapefruit	#FD5956
+xkcd	sand yellow	sand yellow	sand yellow	#FCE166
+xkcd	clay brown	clay brown	clay brown	#B2713D
+xkcd	dark blue grey	dark blue grey	dark blue grey	#1F3B4D
+xkcd	flat green	flat green	flat green	#699D4C
+xkcd	light green blue	light green blue	light green blue	#56FCA2
+xkcd	warm pink	warm pink	warm pink	#FB5581
+xkcd	dodger blue	dodger blue	dodger blue	#3E82FC
+xkcd	gross green	gross green	gross green	#A0BF16
+xkcd	ice	ice	ice	#D6FFFA
+xkcd	metallic blue	metallic blue	metallic blue	#4F738E
+xkcd	pale salmon	pale salmon	pale salmon	#FFB19A
+xkcd	sap green	sap green	sap green	#5C8B15
+xkcd	algae	algae	algae	#54AC68
+xkcd	bluey grey	bluey grey	bluey grey	#89A0B0
+xkcd	greeny grey	greeny grey	greeny grey	#7EA07A
+xkcd	highlighter green	highlighter green	highlighter green	#1BFC06
+xkcd	light light blue	light light blue	light light blue	#CAFFFB
+xkcd	light mint	light mint	light mint	#B6FFBB
+xkcd	raw umber	raw umber	raw umber	#A75E09
+xkcd	vivid blue	vivid blue	vivid blue	#152EFF
+xkcd	deep lavender	deep lavender	deep lavender	#8D5EB7
+xkcd	dull teal	dull teal	dull teal	#5F9E8F
+xkcd	light greenish blue	light greenish blue	light greenish blue	#63F7B4
+xkcd	mud green	mud green	mud green	#606602
+xkcd	pinky	pinky	pinky	#FC86AA
+xkcd	red wine	red wine	red wine	#8C0034
+xkcd	shit green	shit green	shit green	#758000
+xkcd	tan brown	tan brown	tan brown	#AB7E4C
+xkcd	darkblue	darkblue	darkblue	#030764
+xkcd	rosa	rosa	rosa	#FE86A4
+xkcd	lipstick	lipstick	lipstick	#D5174E
+xkcd	pale mauve	pale mauve	pale mauve	#FED0FC
+xkcd	claret	claret	claret	#680018
+xkcd	dandelion	dandelion	dandelion	#FEDF08
+xkcd	orangered	orangered	orangered	#FE420F
+xkcd	poop green	poop green	poop green	#6F7C00
+xkcd	ruby	ruby	ruby	#CA0147
+xkcd	dark	dark	dark	#1B2431
+xkcd	greenish turquoise	greenish turquoise	greenish turquoise	#00FBB0
+xkcd	pastel red	pastel red	pastel red	#DB5856
+xkcd	piss yellow	piss yellow	piss yellow	#DDD618
+xkcd	bright cyan	bright cyan	bright cyan	#41FDFE
+xkcd	dark coral	dark coral	dark coral	#CF524E
+xkcd	algae green	algae green	algae green	#21C36F
+xkcd	darkish red	darkish red	darkish red	#A90308
+xkcd	reddy brown	reddy brown	reddy brown	#6E1005
+xkcd	blush pink	blush pink	blush pink	#FE828C
+xkcd	camouflage green	camouflage green	camouflage green	#4B6113
+xkcd	lawn green	lawn green	lawn green	#4DA409
+xkcd	putty	putty	putty	#BEAE8A
+xkcd	vibrant blue	vibrant blue	vibrant blue	#0339F8
+xkcd	dark sand	dark sand	dark sand	#A88F59
+xkcd	purple/blue	purple/blue	purple/blue	#5D21D0
+xkcd	saffron	saffron	saffron	#FEB209
+xkcd	twilight	twilight	twilight	#4E518B
+xkcd	warm brown	warm brown	warm brown	#964E02
+xkcd	bluegrey	bluegrey	bluegrey	#85A3B2
+xkcd	bubble gum pink	bubble gum pink	bubble gum pink	#FF69AF
+xkcd	duck egg blue	duck egg blue	duck egg blue	#C3FBF4
+xkcd	greenish cyan	greenish cyan	greenish cyan	#2AFEB7
+xkcd	petrol	petrol	petrol	#005F6A
+xkcd	royal	royal	royal	#0C1793
+xkcd	butter	butter	butter	#FFFF81
+xkcd	dusty orange	dusty orange	dusty orange	#F0833A
+xkcd	off yellow	off yellow	off yellow	#F1F33F
+xkcd	pale olive green	pale olive green	pale olive green	#B1D27B
+xkcd	orangish	orangish	orangish	#FC824A
+xkcd	leaf	leaf	leaf	#71AA34
+xkcd	light blue grey	light blue grey	light blue grey	#B7C9E2
+xkcd	dried blood	dried blood	dried blood	#4B0101
+xkcd	lightish purple	lightish purple	lightish purple	#A552E6
+xkcd	rusty red	rusty red	rusty red	#AF2F0D
+xkcd	lavender blue	lavender blue	lavender blue	#8B88F8
+xkcd	light grass green	light grass green	light grass green	#9AF764
+xkcd	light mint green	light mint green	light mint green	#A6FBB2
+xkcd	sunflower	sunflower	sunflower	#FFC512
+xkcd	velvet	velvet	velvet	#750851
+xkcd	brick orange	brick orange	brick orange	#C14A09
+xkcd	lightish red	lightish red	lightish red	#FE2F4A
+xkcd	pure blue	pure blue	pure blue	#0203E2
+xkcd	twilight blue	twilight blue	twilight blue	#0A437A
+xkcd	violet red	violet red	violet red	#A50055
+xkcd	yellowy brown	yellowy brown	yellowy brown	#AE8B0C
+xkcd	carnation	carnation	carnation	#FD798F
+xkcd	muddy yellow	muddy yellow	muddy yellow	#BFAC05
+xkcd	dark seafoam green	dark seafoam green	dark seafoam green	#3EAF76
+xkcd	deep rose	deep rose	deep rose	#C74767
+xkcd	dusty red	dusty red	dusty red	#B9484E
+xkcd	grey/blue	grey/blue	grey/blue	#647D8E
+xkcd	lemon lime	lemon lime	lemon lime	#BFFE28
+xkcd	purple/pink	purple/pink	purple/pink	#D725DE
+xkcd	brown yellow	brown yellow	brown yellow	#B29705
+xkcd	purple brown	purple brown	purple brown	#673A3F
+xkcd	wisteria	wisteria	wisteria	#A87DC2
+xkcd	banana yellow	banana yellow	banana yellow	#FAFE4B
+xkcd	lipstick red	lipstick red	lipstick red	#C0022F
+xkcd	water blue	water blue	water blue	#0E87CC
+xkcd	brown grey	brown grey	brown grey	#8D8468
+xkcd	vibrant purple	vibrant purple	vibrant purple	#AD03DE
+xkcd	baby green	baby green	baby green	#8CFF9E
+xkcd	barf green	barf green	barf green	#94AC02
+xkcd	eggshell blue	eggshell blue	eggshell blue	#C4FFF7
+xkcd	sandy yellow	sandy yellow	sandy yellow	#FDEE73
+xkcd	cool green	cool green	cool green	#33B864
+xkcd	pale	pale	pale	#FFF9D0
+xkcd	blue/grey	blue/grey	blue/grey	#758DA3
+xkcd	hot magenta	hot magenta	hot magenta	#F504C9
+xkcd	greyblue	greyblue	greyblue	#77A1B5
+xkcd	purpley	purpley	purpley	#8756E4
+xkcd	baby shit green	baby shit green	baby shit green	#889717
+xkcd	brownish pink	brownish pink	brownish pink	#C27E79
+xkcd	dark aquamarine	dark aquamarine	dark aquamarine	#017371
+xkcd	diarrhea	diarrhea	diarrhea	#9F8303
+xkcd	light mustard	light mustard	light mustard	#F7D560
+xkcd	pale sky blue	pale sky blue	pale sky blue	#BDF6FE
+xkcd	turtle green	turtle green	turtle green	#75B84F
+xkcd	bright olive	bright olive	bright olive	#9CBB04
+xkcd	dark grey blue	dark grey blue	dark grey blue	#29465B
+xkcd	greeny brown	greeny brown	greeny brown	#696006
+xkcd	lemon green	lemon green	lemon green	#ADF802
+xkcd	light periwinkle	light periwinkle	light periwinkle	#C1C6FC
+xkcd	seaweed green	seaweed green	seaweed green	#35AD6B
+xkcd	sunshine yellow	sunshine yellow	sunshine yellow	#FFFD37
+xkcd	ugly purple	ugly purple	ugly purple	#A442A0
+xkcd	medium pink	medium pink	medium pink	#F36196
+xkcd	puke brown	puke brown	puke brown	#947706
+xkcd	very light pink	very light pink	very light pink	#FFF4F2
+xkcd	viridian	viridian	viridian	#1E9167
+xkcd	bile	bile	bile	#B5C306
+xkcd	faded yellow	faded yellow	faded yellow	#FEFF7F
+xkcd	very pale green	very pale green	very pale green	#CFFDBC
+xkcd	vibrant green	vibrant green	vibrant green	#0ADD08
+xkcd	bright lime	bright lime	bright lime	#87FD05
+xkcd	spearmint	spearmint	spearmint	#1EF876
+xkcd	light aquamarine	light aquamarine	light aquamarine	#7BFDC7
+xkcd	light sage	light sage	light sage	#BCECAC
+xkcd	yellowgreen	yellowgreen	yellowgreen	#BBF90F
+xkcd	baby poo	baby poo	baby poo	#AB9004
+xkcd	dark seafoam	dark seafoam	dark seafoam	#1FB57A
+xkcd	deep teal	deep teal	deep teal	#00555A
+xkcd	heather	heather	heather	#A484AC
+xkcd	rust orange	rust orange	rust orange	#C45508
+xkcd	dirty blue	dirty blue	dirty blue	#3F829D
+xkcd	fern green	fern green	fern green	#548D44
+xkcd	bright lilac	bright lilac	bright lilac	#C95EFB
+xkcd	weird green	weird green	weird green	#3AE57F
+xkcd	peacock blue	peacock blue	peacock blue	#016795
+xkcd	avocado green	avocado green	avocado green	#87A922
+xkcd	faded orange	faded orange	faded orange	#F0944D
+xkcd	grape purple	grape purple	grape purple	#5D1451
+xkcd	hot green	hot green	hot green	#25FF29
+xkcd	lime yellow	lime yellow	lime yellow	#D0FE1D
+xkcd	mango	mango	mango	#FFA62B
+xkcd	shamrock	shamrock	shamrock	#01B44C
+xkcd	bubblegum	bubblegum	bubblegum	#FF6CB5
+xkcd	purplish brown	purplish brown	purplish brown	#6B4247
+xkcd	vomit yellow	vomit yellow	vomit yellow	#C7C10C
+xkcd	pale cyan	pale cyan	pale cyan	#B7FFFA
+xkcd	key lime	key lime	key lime	#AEFF6E
+xkcd	tomato red	tomato red	tomato red	#EC2D01
+xkcd	lightgreen	lightgreen	lightgreen	#76FF7B
+xkcd	merlot	merlot	merlot	#730039
+xkcd	night blue	night blue	night blue	#040348
+xkcd	purpleish pink	purpleish pink	purpleish pink	#DF4EC8
+xkcd	apple	apple	apple	#6ECB3C
+xkcd	baby poop green	baby poop green	baby poop green	#8F9805
+xkcd	green apple	green apple	green apple	#5EDC1F
+xkcd	heliotrope	heliotrope	heliotrope	#D94FF5
+xkcd	yellow/green	yellow/green	yellow/green	#C8FD3D
+xkcd	almost black	almost black	almost black	#070D0D
+xkcd	cool blue	cool blue	cool blue	#4984B8
+xkcd	leafy green	leafy green	leafy green	#51B73B
+xkcd	mustard brown	mustard brown	mustard brown	#AC7E04
+xkcd	dusk	dusk	dusk	#4E5481
+xkcd	dull brown	dull brown	dull brown	#876E4B
+xkcd	frog green	frog green	frog green	#58BC08
+xkcd	vivid green	vivid green	vivid green	#2FEF10
+xkcd	bright light green	bright light green	bright light green	#2DFE54
+xkcd	fluro green	fluro green	fluro green	#0AFF02
+xkcd	kiwi	kiwi	kiwi	#9CEF43
+xkcd	seaweed	seaweed	seaweed	#18D17B
+xkcd	navy green	navy green	navy green	#35530A
+xkcd	ultramarine blue	ultramarine blue	ultramarine blue	#1805DB
+xkcd	iris	iris	iris	#6258C4
+xkcd	pastel orange	pastel orange	pastel orange	#FF964F
+xkcd	yellowish orange	yellowish orange	yellowish orange	#FFAB0F
+xkcd	perrywinkle	perrywinkle	perrywinkle	#8F8CE7
+xkcd	tealish	tealish	tealish	#24BCA8
+xkcd	dark plum	dark plum	dark plum	#3F012C
+xkcd	pear	pear	pear	#CBF85F
+xkcd	pinkish orange	pinkish orange	pinkish orange	#FF724C
+xkcd	midnight purple	midnight purple	midnight purple	#280137
+xkcd	light urple	light urple	light urple	#B36FF6
+xkcd	dark mint	dark mint	dark mint	#48C072
+xkcd	greenish tan	greenish tan	greenish tan	#BCCB7A
+xkcd	light burgundy	light burgundy	light burgundy	#A8415B
+xkcd	turquoise blue	turquoise blue	turquoise blue	#06B1C4
+xkcd	ugly pink	ugly pink	ugly pink	#CD7584
+xkcd	sandy	sandy	sandy	#F1DA7A
+xkcd	electric pink	electric pink	electric pink	#FF0490
+xkcd	muted purple	muted purple	muted purple	#805B87
+xkcd	mid green	mid green	mid green	#50A747
+xkcd	greyish	greyish	greyish	#A8A495
+xkcd	neon yellow	neon yellow	neon yellow	#CFFF04
+xkcd	banana	banana	banana	#FFFF7E
+xkcd	carnation pink	carnation pink	carnation pink	#FF7FA7
+xkcd	tomato	tomato	tomato	#EF4026
+xkcd	sea	sea	sea	#3C9992
+xkcd	muddy brown	muddy brown	muddy brown	#886806
+xkcd	turquoise green	turquoise green	turquoise green	#04F489
+xkcd	buff	buff	buff	#FEF69E
+xkcd	fawn	fawn	fawn	#CFAF7B
+xkcd	muted blue	muted blue	muted blue	#3B719F
+xkcd	pale rose	pale rose	pale rose	#FDC1C5
+xkcd	dark mint green	dark mint green	dark mint green	#20C073
+xkcd	amethyst	amethyst	amethyst	#9B5FC0
+xkcd	blue/green	blue/green	blue/green	#0F9B8E
+xkcd	chestnut	chestnut	chestnut	#742802
+xkcd	sick green	sick green	sick green	#9DB92C
+xkcd	pea	pea	pea	#A4BF20
+xkcd	rusty orange	rusty orange	rusty orange	#CD5909
+xkcd	stone	stone	stone	#ADA587
+xkcd	rose red	rose red	rose red	#BE013C
+xkcd	pale aqua	pale aqua	pale aqua	#B8FFEB
+xkcd	deep orange	deep orange	deep orange	#DC4D01
+xkcd	earth	earth	earth	#A2653E
+xkcd	mossy green	mossy green	mossy green	#638B27
+xkcd	grassy green	grassy green	grassy green	#419C03
+xkcd	pale lime green	pale lime green	pale lime green	#B1FF65
+xkcd	light grey blue	light grey blue	light grey blue	#9DBCD4
+xkcd	pale grey	pale grey	pale grey	#FDFDFE
+xkcd	asparagus	asparagus	asparagus	#77AB56
+xkcd	blueberry	blueberry	blueberry	#464196
+xkcd	purple red	purple red	purple red	#990147
+xkcd	pale lime	pale lime	pale lime	#BEFD73
+xkcd	greenish teal	greenish teal	greenish teal	#32BF84
+xkcd	caramel	caramel	caramel	#AF6F09
+xkcd	deep magenta	deep magenta	deep magenta	#A0025C
+xkcd	light peach	light peach	light peach	#FFD8B1
+xkcd	milk chocolate	milk chocolate	milk chocolate	#7F4E1E
+xkcd	ocher	ocher	ocher	#BF9B0C
+xkcd	off green	off green	off green	#6BA353
+xkcd	purply pink	purply pink	purply pink	#F075E6
+xkcd	lightblue	lightblue	lightblue	#7BC8F6
+xkcd	dusky blue	dusky blue	dusky blue	#475F94
+xkcd	golden	golden	golden	#F5BF03
+xkcd	light beige	light beige	light beige	#FFFEB6
+xkcd	butter yellow	butter yellow	butter yellow	#FFFD74
+xkcd	dusky purple	dusky purple	dusky purple	#895B7B
+xkcd	french blue	french blue	french blue	#436BAD
+xkcd	ugly yellow	ugly yellow	ugly yellow	#D0C101
+xkcd	greeny yellow	greeny yellow	greeny yellow	#C6F808
+xkcd	orangish red	orangish red	orangish red	#F43605
+xkcd	shamrock green	shamrock green	shamrock green	#02C14D
+xkcd	orangish brown	orangish brown	orangish brown	#B25F03
+xkcd	tree green	tree green	tree green	#2A7E19
+xkcd	deep violet	deep violet	deep violet	#490648
+xkcd	gunmetal	gunmetal	gunmetal	#536267
+xkcd	blue/purple	blue/purple	blue/purple	#5A06EF
+xkcd	cherry	cherry	cherry	#CF0234
+xkcd	sandy brown	sandy brown	sandy brown	#C4A661
+xkcd	warm grey	warm grey	warm grey	#978A84
+xkcd	dark indigo	dark indigo	dark indigo	#1F0954
+xkcd	midnight	midnight	midnight	#03012D
+xkcd	bluey green	bluey green	bluey green	#2BB179
+xkcd	grey pink	grey pink	grey pink	#C3909B
+xkcd	soft purple	soft purple	soft purple	#A66FB5
+xkcd	blood	blood	blood	#770001
+xkcd	brown red	brown red	brown red	#922B05
+xkcd	medium grey	medium grey	medium grey	#7D7F7C
+xkcd	berry	berry	berry	#990F4B
+xkcd	poo	poo	poo	#8F7303
+xkcd	purpley pink	purpley pink	purpley pink	#C83CB9
+xkcd	light salmon	light salmon	light salmon	#FEA993
+xkcd	snot	snot	snot	#ACBB0D
+xkcd	easter purple	easter purple	easter purple	#C071FE
+xkcd	light yellow green	light yellow green	light yellow green	#CCFD7F
+xkcd	dark navy blue	dark navy blue	dark navy blue	#00022E
+xkcd	drab	drab	drab	#828344
+xkcd	light rose	light rose	light rose	#FFC5CB
+xkcd	rouge	rouge	rouge	#AB1239
+xkcd	purplish red	purplish red	purplish red	#B0054B
+xkcd	slime green	slime green	slime green	#99CC04
+xkcd	baby poop	baby poop	baby poop	#937C00
+xkcd	irish green	irish green	irish green	#019529
+xkcd	pink/purple	pink/purple	pink/purple	#EF1DE7
+xkcd	dark navy	dark navy	dark navy	#000435
+xkcd	greeny blue	greeny blue	greeny blue	#42B395
+xkcd	light plum	light plum	light plum	#9D5783
+xkcd	pinkish grey	pinkish grey	pinkish grey	#C8ACA9
+xkcd	dirty orange	dirty orange	dirty orange	#C87606
+xkcd	rust red	rust red	rust red	#AA2704
+xkcd	pale lilac	pale lilac	pale lilac	#E4CBFF
+xkcd	orangey red	orangey red	orangey red	#FA4224
+xkcd	primary blue	primary blue	primary blue	#0804F9
+xkcd	kermit green	kermit green	kermit green	#5CB200
+xkcd	brownish purple	brownish purple	brownish purple	#76424E
+xkcd	murky green	murky green	murky green	#6C7A0E
+xkcd	wheat	wheat	wheat	#FBDD7E
+xkcd	very dark purple	very dark purple	very dark purple	#2A0134
+xkcd	bottle green	bottle green	bottle green	#044A05
+xkcd	watermelon	watermelon	watermelon	#FD4659
+xkcd	deep sky blue	deep sky blue	deep sky blue	#0D75F8
+xkcd	fire engine red	fire engine red	fire engine red	#FE0002
+xkcd	yellow ochre	yellow ochre	yellow ochre	#CB9D06
+xkcd	pumpkin orange	pumpkin orange	pumpkin orange	#FB7D07
+xkcd	pale olive	pale olive	pale olive	#B9CC81
+xkcd	light lilac	light lilac	light lilac	#EDC8FF
+xkcd	lightish green	lightish green	lightish green	#61E160
+xkcd	carolina blue	carolina blue	carolina blue	#8AB8FE
+xkcd	mulberry	mulberry	mulberry	#920A4E
+xkcd	shocking pink	shocking pink	shocking pink	#FE02A2
+xkcd	auburn	auburn	auburn	#9A3001
+xkcd	bright lime green	bright lime green	bright lime green	#65FE08
+xkcd	celadon	celadon	celadon	#BEFDB7
+xkcd	pinkish brown	pinkish brown	pinkish brown	#B17261
+xkcd	poo brown	poo brown	poo brown	#885F01
+xkcd	bright sky blue	bright sky blue	bright sky blue	#02CCFE
+xkcd	celery	celery	celery	#C1FD95
+xkcd	dirt brown	dirt brown	dirt brown	#836539
+xkcd	strawberry	strawberry	strawberry	#FB2943
+xkcd	dark lime	dark lime	dark lime	#84B701
+xkcd	copper	copper	copper	#B66325
+xkcd	medium brown	medium brown	medium brown	#7F5112
+xkcd	muted green	muted green	muted green	#5FA052
+xkcd	robin's egg	robin's egg	robin's egg	#6DEDFD
+xkcd	bright aqua	bright aqua	bright aqua	#0BF9EA
+xkcd	bright lavender	bright lavender	bright lavender	#C760FF
+xkcd	ivory	ivory	ivory	#FFFFCB
+xkcd	very light purple	very light purple	very light purple	#F6CEFC
+xkcd	light navy	light navy	light navy	#155084
+xkcd	pink red	pink red	pink red	#F5054F
+xkcd	olive brown	olive brown	olive brown	#645403
+xkcd	poop brown	poop brown	poop brown	#7A5901
+xkcd	mustard green	mustard green	mustard green	#A8B504
+xkcd	ocean green	ocean green	ocean green	#3D9973
+xkcd	very dark blue	very dark blue	very dark blue	#000133
+xkcd	dusty green	dusty green	dusty green	#76A973
+xkcd	light navy blue	light navy blue	light navy blue	#2E5A88
+xkcd	minty green	minty green	minty green	#0BF77D
+xkcd	adobe	adobe	adobe	#BD6C48
+xkcd	barney	barney	barney	#AC1DB8
+xkcd	jade green	jade green	jade green	#2BAF6A
+xkcd	bright light blue	bright light blue	bright light blue	#26F7FD
+xkcd	light lime	light lime	light lime	#AEFD6C
+xkcd	dark khaki	dark khaki	dark khaki	#9B8F55
+xkcd	orange yellow	orange yellow	orange yellow	#FFAD01
+xkcd	ocre	ocre	ocre	#C69C04
+xkcd	maize	maize	maize	#F4D054
+xkcd	faded pink	faded pink	faded pink	#DE9DAC
+xkcd	british racing green	british racing green	british racing green	#05480D
+xkcd	sandstone	sandstone	sandstone	#C9AE74
+xkcd	mud brown	mud brown	mud brown	#60460F
+xkcd	light sea green	light sea green	light sea green	#98F6B0
+xkcd	robin egg blue	robin egg blue	robin egg blue	#8AF1FE
+xkcd	aqua marine	aqua marine	aqua marine	#2EE8BB
+xkcd	dark sea green	dark sea green	dark sea green	#11875D
+xkcd	soft pink	soft pink	soft pink	#FDB0C0
+xkcd	orangey brown	orangey brown	orangey brown	#B16002
+xkcd	cherry red	cherry red	cherry red	#F7022A
+xkcd	burnt yellow	burnt yellow	burnt yellow	#D5AB09
+xkcd	brownish grey	brownish grey	brownish grey	#86775F
+xkcd	camel	camel	camel	#C69F59
+xkcd	purplish grey	purplish grey	purplish grey	#7A687F
+xkcd	marine	marine	marine	#042E60
+xkcd	greyish pink	greyish pink	greyish pink	#C88D94
+xkcd	pale turquoise	pale turquoise	pale turquoise	#A5FBD5
+xkcd	pastel yellow	pastel yellow	pastel yellow	#FFFE71
+xkcd	bluey purple	bluey purple	bluey purple	#6241C7
+xkcd	canary yellow	canary yellow	canary yellow	#FFFE40
+xkcd	faded red	faded red	faded red	#D3494E
+xkcd	sepia	sepia	sepia	#985E2B
+xkcd	coffee	coffee	coffee	#A6814C
+xkcd	bright magenta	bright magenta	bright magenta	#FF08E8
+xkcd	mocha	mocha	mocha	#9D7651
+xkcd	ecru	ecru	ecru	#FEFFCA
+xkcd	purpleish	purpleish	purpleish	#98568D
+xkcd	cranberry	cranberry	cranberry	#9E003A
+xkcd	darkish green	darkish green	darkish green	#287C37
+xkcd	brown orange	brown orange	brown orange	#B96902
+xkcd	dusky rose	dusky rose	dusky rose	#BA6873
+xkcd	melon	melon	melon	#FF7855
+xkcd	sickly green	sickly green	sickly green	#94B21C
+xkcd	silver	silver	silver	#C5C9C7
+xkcd	purply blue	purply blue	purply blue	#661AEE
+xkcd	purpleish blue	purpleish blue	purpleish blue	#6140EF
+xkcd	hospital green	hospital green	hospital green	#9BE5AA
+xkcd	shit brown	shit brown	shit brown	#7B5804
+xkcd	mid blue	mid blue	mid blue	#276AB3
+xkcd	amber	amber	amber	#FEB308
+xkcd	easter green	easter green	easter green	#8CFD7E
+xkcd	soft blue	soft blue	soft blue	#6488EA
+xkcd	cerulean blue	cerulean blue	cerulean blue	#056EEE
+xkcd	golden brown	golden brown	golden brown	#B27A01
+xkcd	bright turquoise	bright turquoise	bright turquoise	#0FFEF9
+xkcd	red pink	red pink	red pink	#FA2A55
+xkcd	red purple	red purple	red purple	#820747
+xkcd	greyish brown	greyish brown	greyish brown	#7A6A4F
+xkcd	vermillion	vermillion	vermillion	#F4320C
+xkcd	russet	russet	russet	#A13905
+xkcd	steel grey	steel grey	steel grey	#6F828A
+xkcd	lighter purple	lighter purple	lighter purple	#A55AF4
+xkcd	bright violet	bright violet	bright violet	#AD0AFD
+xkcd	prussian blue	prussian blue	prussian blue	#004577
+xkcd	slate green	slate green	slate green	#658D6D
+xkcd	dirty pink	dirty pink	dirty pink	#CA7B80
+xkcd	dark blue green	dark blue green	dark blue green	#005249
+xkcd	pine	pine	pine	#2B5D34
+xkcd	yellowy green	yellowy green	yellowy green	#BFF128
+xkcd	dark gold	dark gold	dark gold	#B59410
+xkcd	bluish	bluish	bluish	#2976BB
+xkcd	darkish blue	darkish blue	darkish blue	#014182
+xkcd	dull red	dull red	dull red	#BB3F3F
+xkcd	pinky red	pinky red	pinky red	#FC2647
+xkcd	bronze	bronze	bronze	#A87900
+xkcd	pale teal	pale teal	pale teal	#82CBB2
+xkcd	military green	military green	military green	#667C3E
+xkcd	barbie pink	barbie pink	barbie pink	#FE46A5
+xkcd	bubblegum pink	bubblegum pink	bubblegum pink	#FE83CC
+xkcd	pea soup green	pea soup green	pea soup green	#94A617
+xkcd	dark mustard	dark mustard	dark mustard	#A88905
+xkcd	shit	shit	shit	#7F5F00
+xkcd	medium purple	medium purple	medium purple	#9E43A2
+xkcd	very dark green	very dark green	very dark green	#062E03
+xkcd	dirt	dirt	dirt	#8A6E45
+xkcd	dusky pink	dusky pink	dusky pink	#CC7A8B
+xkcd	red violet	red violet	red violet	#9E0168
+xkcd	lemon yellow	lemon yellow	lemon yellow	#FDFF38
+xkcd	pistachio	pistachio	pistachio	#C0FA8B
+xkcd	dull yellow	dull yellow	dull yellow	#EEDC5B
+xkcd	dark lime green	dark lime green	dark lime green	#7EBD01
+xkcd	denim blue	denim blue	denim blue	#3B5B92
+xkcd	teal blue	teal blue	teal blue	#01889F
+xkcd	lightish blue	lightish blue	lightish blue	#3D7AFD
+xkcd	purpley blue	purpley blue	purpley blue	#5F34E7
+xkcd	light indigo	light indigo	light indigo	#6D5ACF
+xkcd	swamp green	swamp green	swamp green	#748500
+xkcd	brown green	brown green	brown green	#706C11
+xkcd	dark maroon	dark maroon	dark maroon	#3C0008
+xkcd	hot purple	hot purple	hot purple	#CB00F5
+xkcd	dark forest green	dark forest green	dark forest green	#002D04
+xkcd	faded blue	faded blue	faded blue	#658CBB
+xkcd	drab green	drab green	drab green	#749551
+xkcd	light lime green	light lime green	light lime green	#B9FF66
+xkcd	snot green	snot green	snot green	#9DC100
+xkcd	yellowish	yellowish	yellowish	#FAEE66
+xkcd	light blue green	light blue green	light blue green	#7EFBB3
+xkcd	bordeaux	bordeaux	bordeaux	#7B002C
+xkcd	light mauve	light mauve	light mauve	#C292A1
+xkcd	ocean	ocean	ocean	#017B92
+xkcd	marigold	marigold	marigold	#FCC006
+xkcd	muddy green	muddy green	muddy green	#657432
+xkcd	dull orange	dull orange	dull orange	#D8863B
+xkcd	steel	steel	steel	#738595
+xkcd	electric purple	electric purple	electric purple	#AA23FF
+xkcd	fluorescent green	fluorescent green	fluorescent green	#08FF08
+xkcd	yellowish brown	yellowish brown	yellowish brown	#9B7A01
+xkcd	blush	blush	blush	#F29E8E
+xkcd	soft green	soft green	soft green	#6FC276
+xkcd	bright orange	bright orange	bright orange	#FF5B00
+xkcd	lemon	lemon	lemon	#FDFF52
+xkcd	purple grey	purple grey	purple grey	#866F85
+xkcd	acid green	acid green	acid green	#8FFE09
+xkcd	pale lavender	pale lavender	pale lavender	#EECFFE
+xkcd	violet blue	violet blue	violet blue	#510AC9
+xkcd	light forest green	light forest green	light forest green	#4F9153
+xkcd	burnt red	burnt red	burnt red	#9F2305
+xkcd	khaki green	khaki green	khaki green	#728639
+xkcd	cerise	cerise	cerise	#DE0C62
+xkcd	faded purple	faded purple	faded purple	#916E99
+xkcd	apricot	apricot	apricot	#FFB16D
+xkcd	dark olive green	dark olive green	dark olive green	#3C4D03
+xkcd	grey brown	grey brown	grey brown	#7F7053
+xkcd	green grey	green grey	green grey	#77926F
+xkcd	true blue	true blue	true blue	#010FCC
+xkcd	pale violet	pale violet	pale violet	#CEAEFA
+xkcd	periwinkle blue	periwinkle blue	periwinkle blue	#8F99FB
+xkcd	light sky blue	light sky blue	light sky blue	#C6FCFF
+xkcd	blurple	blurple	blurple	#5539CC
+xkcd	green brown	green brown	green brown	#544E03
+xkcd	bluegreen	bluegreen	bluegreen	#017A79
+xkcd	bright teal	bright teal	bright teal	#01F9C6
+xkcd	brownish yellow	brownish yellow	brownish yellow	#C9B003
+xkcd	pea soup	pea soup	pea soup	#929901
+xkcd	forest	forest	forest	#0B5509
+xkcd	barney purple	barney purple	barney purple	#A00498
+xkcd	ultramarine	ultramarine	ultramarine	#2000B1
+xkcd	purplish	purplish	purplish	#94568C
+xkcd	puke yellow	puke yellow	puke yellow	#C2BE0E
+xkcd	bluish grey	bluish grey	bluish grey	#748B97
+xkcd	dark periwinkle	dark periwinkle	dark periwinkle	#665FD1
+xkcd	dark lilac	dark lilac	dark lilac	#9C6DA5
+xkcd	reddish	reddish	reddish	#C44240
+xkcd	light maroon	light maroon	light maroon	#A24857
+xkcd	dusty purple	dusty purple	dusty purple	#825F87
+xkcd	terra cotta	terra cotta	terra cotta	#C9643B
+xkcd	avocado	avocado	avocado	#90B134
+xkcd	marine blue	marine blue	marine blue	#01386A
+xkcd	teal green	teal green	teal green	#25A36F
+xkcd	slate grey	slate grey	slate grey	#59656D
+xkcd	lighter green	lighter green	lighter green	#75FD63
+xkcd	electric green	electric green	electric green	#21FC0D
+xkcd	dusty blue	dusty blue	dusty blue	#5A86AD
+xkcd	golden yellow	golden yellow	golden yellow	#FEC615
+xkcd	bright yellow	bright yellow	bright yellow	#FFFD01
+xkcd	light lavender	light lavender	light lavender	#DFC5FE
+xkcd	umber	umber	umber	#B26400
+xkcd	poop	poop	poop	#7F5E00
+xkcd	dark peach	dark peach	dark peach	#DE7E5D
+xkcd	jungle green	jungle green	jungle green	#048243
+xkcd	eggshell	eggshell	eggshell	#FFFFD4
+xkcd	denim	denim	denim	#3B638C
+xkcd	yellow brown	yellow brown	yellow brown	#B79400
+xkcd	dull purple	dull purple	dull purple	#84597E
+xkcd	chocolate brown	chocolate brown	chocolate brown	#411900
+xkcd	wine red	wine red	wine red	#7B0323
+xkcd	neon blue	neon blue	neon blue	#04D9FF
+xkcd	dirty green	dirty green	dirty green	#667E2C
+xkcd	light tan	light tan	light tan	#FBEEAC
+xkcd	ice blue	ice blue	ice blue	#D7FFFE
+xkcd	cadet blue	cadet blue	cadet blue	#4E7496
+xkcd	dark mauve	dark mauve	dark mauve	#874C62
+xkcd	very light blue	very light blue	very light blue	#D5FFFF
+xkcd	grey purple	grey purple	grey purple	#826D8C
+xkcd	pastel pink	pastel pink	pastel pink	#FFBACD
+xkcd	very light green	very light green	very light green	#D1FFBD
+xkcd	dark sky blue	dark sky blue	dark sky blue	#448EE4
+xkcd	evergreen	evergreen	evergreen	#05472A
+xkcd	dull pink	dull pink	dull pink	#D5869D
+xkcd	aubergine	aubergine	aubergine	#3D0734
+xkcd	mahogany	mahogany	mahogany	#4A0100
+xkcd	reddish orange	reddish orange	reddish orange	#F8481C
+xkcd	deep green	deep green	deep green	#02590F
+xkcd	vomit green	vomit green	vomit green	#89A203
+xkcd	purple pink	purple pink	purple pink	#E03FD8
+xkcd	dusty pink	dusty pink	dusty pink	#D58A94
+xkcd	faded green	faded green	faded green	#7BB274
+xkcd	camo green	camo green	camo green	#526525
+xkcd	pinky purple	pinky purple	pinky purple	#C94CBE
+xkcd	pink purple	pink purple	pink purple	#DB4BDA
+xkcd	brownish red	brownish red	brownish red	#9E3623
+xkcd	dark rose	dark rose	dark rose	#B5485D
+xkcd	mud	mud	mud	#735C12
+xkcd	brownish	brownish	brownish	#9C6D57
+xkcd	emerald green	emerald green	emerald green	#028F1E
+xkcd	pale brown	pale brown	pale brown	#B1916E
+xkcd	dull blue	dull blue	dull blue	#49759C
+xkcd	burnt umber	burnt umber	burnt umber	#A0450E
+xkcd	medium green	medium green	medium green	#39AD48
+xkcd	clay	clay	clay	#B66A50
+xkcd	light aqua	light aqua	light aqua	#8CFFDB
+xkcd	light olive green	light olive green	light olive green	#A4BE5C
+xkcd	brownish orange	brownish orange	brownish orange	#CB7723
+xkcd	dark aqua	dark aqua	dark aqua	#05696B
+xkcd	purplish pink	purplish pink	purplish pink	#CE5DAE
+xkcd	dark salmon	dark salmon	dark salmon	#C85A53
+xkcd	greenish grey	greenish grey	greenish grey	#96AE8D
+xkcd	jade	jade	jade	#1FA774
+xkcd	ugly green	ugly green	ugly green	#7A9703
+xkcd	dark beige	dark beige	dark beige	#AC9362
+xkcd	emerald	emerald	emerald	#01A049
+xkcd	pale red	pale red	pale red	#D9544D
+xkcd	light magenta	light magenta	light magenta	#FA5FF7
+xkcd	sky	sky	sky	#82CAFC
+xkcd	light cyan	light cyan	light cyan	#ACFFFC
+xkcd	yellow orange	yellow orange	yellow orange	#FCB001
+xkcd	reddish purple	reddish purple	reddish purple	#910951
+xkcd	reddish pink	reddish pink	reddish pink	#FE2C54
+xkcd	orchid	orchid	orchid	#C875C4
+xkcd	dirty yellow	dirty yellow	dirty yellow	#CDC50A
+xkcd	orange red	orange red	orange red	#FD411E
+xkcd	deep red	deep red	deep red	#9A0200
+xkcd	orange brown	orange brown	orange brown	#BE6400
+xkcd	cobalt blue	cobalt blue	cobalt blue	#030AA7
+xkcd	neon pink	neon pink	neon pink	#FE019A
+xkcd	rose pink	rose pink	rose pink	#F7879A
+xkcd	greyish purple	greyish purple	greyish purple	#887191
+xkcd	raspberry	raspberry	raspberry	#B00149
+xkcd	aqua green	aqua green	aqua green	#12E193
+xkcd	salmon pink	salmon pink	salmon pink	#FE7B7C
+xkcd	tangerine	tangerine	tangerine	#FF9408
+xkcd	brownish green	brownish green	brownish green	#6A6E09
+xkcd	red brown	red brown	red brown	#8B2E16
+xkcd	greenish brown	greenish brown	greenish brown	#696112
+xkcd	pumpkin	pumpkin	pumpkin	#E17701
+xkcd	pine green	pine green	pine green	#0A481E
+xkcd	charcoal	charcoal	charcoal	#343837
+xkcd	baby pink	baby pink	baby pink	#FFB7CE
+xkcd	cornflower	cornflower	cornflower	#6A79F7
+xkcd	blue violet	blue violet	blue violet	#5D06E9
+xkcd	chocolate	chocolate	chocolate	#3D1C02
+xkcd	greyish green	greyish green	greyish green	#82A67D
+xkcd	scarlet	scarlet	scarlet	#BE0119
+xkcd	green yellow	green yellow	green yellow	#C9FF27
+xkcd	dark olive	dark olive	dark olive	#373E02
+xkcd	sienna	sienna	sienna	#A9561E
+xkcd	pastel purple	pastel purple	pastel purple	#CAA0FF
+xkcd	terracotta	terracotta	terracotta	#CA6641
+xkcd	aqua blue	aqua blue	aqua blue	#02D8E9
+xkcd	sage green	sage green	sage green	#88B378
+xkcd	blood red	blood red	blood red	#980002
+xkcd	deep pink	deep pink	deep pink	#CB0162
+xkcd	grass	grass	grass	#5CAC2D
+xkcd	moss	moss	moss	#769958
+xkcd	pastel blue	pastel blue	pastel blue	#A2BFFE
+xkcd	bluish green	bluish green	bluish green	#10A674
+xkcd	green blue	green blue	green blue	#06B48B
+xkcd	dark tan	dark tan	dark tan	#AF884A
+xkcd	greenish blue	greenish blue	greenish blue	#0B8B87
+xkcd	pale orange	pale orange	pale orange	#FFA756
+xkcd	vomit	vomit	vomit	#A2A415
+xkcd	forrest green	forrest green	forrest green	#154406
+xkcd	dark lavender	dark lavender	dark lavender	#856798
+xkcd	dark violet	dark violet	dark violet	#34013F
+xkcd	purple blue	purple blue	purple blue	#632DE9
+xkcd	dark cyan	dark cyan	dark cyan	#0A888A
+xkcd	olive drab	olive drab	olive drab	#6F7632
+xkcd	pinkish	pinkish	pinkish	#D46A7E
+xkcd	cobalt	cobalt	cobalt	#1E488F
+xkcd	neon purple	neon purple	neon purple	#BC13FE
+xkcd	light turquoise	light turquoise	light turquoise	#7EF4CC
+xkcd	apple green	apple green	apple green	#76CD26
+xkcd	dull green	dull green	dull green	#74A662
+xkcd	wine	wine	wine	#80013F
+xkcd	powder blue	powder blue	powder blue	#B1D1FC
+xkcd	off white	off white	off white	#FFFFE4
+xkcd	electric blue	electric blue	electric blue	#0652FF
+xkcd	dark turquoise	dark turquoise	dark turquoise	#045C5A
+xkcd	blue purple	blue purple	blue purple	#5729CE
+xkcd	azure	azure	azure	#069AF3
+xkcd	bright red	bright red	bright red	#FF000D
+xkcd	pinkish red	pinkish red	pinkish red	#F10C45
+xkcd	cornflower blue	cornflower blue	cornflower blue	#5170D7
+xkcd	light olive	light olive	light olive	#ACBF69
+xkcd	grape	grape	grape	#6C3461
+xkcd	greyish blue	greyish blue	greyish blue	#5E819D
+xkcd	purplish blue	purplish blue	purplish blue	#601EF9
+xkcd	yellowish green	yellowish green	yellowish green	#B0DD16
+xkcd	greenish yellow	greenish yellow	greenish yellow	#CDFD02
+xkcd	medium blue	medium blue	medium blue	#2C6FBB
+xkcd	dusty rose	dusty rose	dusty rose	#C0737A
+xkcd	light violet	light violet	light violet	#D6B4FC
+xkcd	midnight blue	midnight blue	midnight blue	#020035
+xkcd	bluish purple	bluish purple	bluish purple	#703BE7
+xkcd	red orange	red orange	red orange	#FD3C06
+xkcd	dark magenta	dark magenta	dark magenta	#960056
+xkcd	greenish	greenish	greenish	#40A368
+xkcd	ocean blue	ocean blue	ocean blue	#03719C
+xkcd	coral	coral	coral	#FC5A50
+xkcd	cream	cream	cream	#FFFFC2
+xkcd	reddish brown	reddish brown	reddish brown	#7F2B0A
+xkcd	burnt sienna	burnt sienna	burnt sienna	#B04E0F
+xkcd	brick	brick	brick	#A03623
+xkcd	sage	sage	sage	#87AE73
+xkcd	grey green	grey green	grey green	#789B73
+xkcd	white	white	white	#FFFFFF
+xkcd	robin's egg blue	robin's egg blue	robin's egg blue	#98EFF9
+xkcd	moss green	moss green	moss green	#658B38
+xkcd	steel blue	steel blue	steel blue	#5A7D9A
+xkcd	eggplant	eggplant	eggplant	#380835
+xkcd	light yellow	light yellow	light yellow	#FFFE7A
+xkcd	leaf green	leaf green	leaf green	#5CA904
+xkcd	light grey	light grey	light grey	#D8DCD6
+xkcd	puke	puke	puke	#A5A502
+xkcd	pinkish purple	pinkish purple	pinkish purple	#D648D7
+xkcd	sea blue	sea blue	sea blue	#047495
+xkcd	pale purple	pale purple	pale purple	#B790D4
+xkcd	slate blue	slate blue	slate blue	#5B7C99
+xkcd	blue grey	blue grey	blue grey	#607C8E
+xkcd	hunter green	hunter green	hunter green	#0B4008
+xkcd	fuchsia	fuchsia	fuchsia	#ED0DD9
+xkcd	crimson	crimson	crimson	#8C000F
+xkcd	pale yellow	pale yellow	pale yellow	#FFFF84
+xkcd	ochre	ochre	ochre	#BF9005
+xkcd	mustard yellow	mustard yellow	mustard yellow	#D2BD0A
+xkcd	light red	light red	light red	#FF474C
+xkcd	cerulean	cerulean	cerulean	#0485D1
+xkcd	pale pink	pale pink	pale pink	#FFCFDC
+xkcd	deep blue	deep blue	deep blue	#040273
+xkcd	rust	rust	rust	#A83C09
+xkcd	light teal	light teal	light teal	#90E4C1
+xkcd	slate	slate	slate	#516572
+xkcd	goldenrod	goldenrod	goldenrod	#FAC205
+xkcd	dark yellow	dark yellow	dark yellow	#D5B60A
+xkcd	dark grey	dark grey	dark grey	#363737
+xkcd	army green	army green	army green	#4B5D16
+xkcd	grey blue	grey blue	grey blue	#6B8BA4
+xkcd	seafoam	seafoam	seafoam	#80F9AD
+xkcd	puce	puce	puce	#A57E52
+xkcd	spring green	spring green	spring green	#A9F971
+xkcd	dark orange	dark orange	dark orange	#C65102
+xkcd	sand	sand	sand	#E2CA76
+xkcd	pastel green	pastel green	pastel green	#B0FF9D
+xkcd	mint	mint	mint	#9FFEB0
+xkcd	light orange	light orange	light orange	#FDAA48
+xkcd	bright pink	bright pink	bright pink	#FE01B1
+xkcd	chartreuse	chartreuse	chartreuse	#C1F80A
+xkcd	deep purple	deep purple	deep purple	#36013F
+xkcd	dark brown	dark brown	dark brown	#341C02
+xkcd	taupe	taupe	taupe	#B9A281
+xkcd	pea green	pea green	pea green	#8EAB12
+xkcd	puke green	puke green	puke green	#9AAE07
+xkcd	kelly green	kelly green	kelly green	#02AB2E
+xkcd	seafoam green	seafoam green	seafoam green	#7AF9AB
+xkcd	blue green	blue green	blue green	#137E6D
+xkcd	khaki	khaki	khaki	#AAA662
+xkcd	burgundy	burgundy	burgundy	#610023
+xkcd	dark teal	dark teal	dark teal	#014D4E
+xkcd	brick red	brick red	brick red	#8F1402
+xkcd	royal purple	royal purple	royal purple	#4B006E
+xkcd	plum	plum	plum	#580F41
+xkcd	mint green	mint green	mint green	#8FFF9F
+xkcd	gold	gold	gold	#DBB40C
+xkcd	baby blue	baby blue	baby blue	#A2CFFE
+xkcd	yellow green	yellow green	yellow green	#C0FB2D
+xkcd	bright purple	bright purple	bright purple	#BE03FD
+xkcd	dark red	dark red	dark red	#840000
+xkcd	pale blue	pale blue	pale blue	#D0FEFE
+xkcd	grass green	grass green	grass green	#3F9B0B
+xkcd	navy	navy	navy	#01153E
+xkcd	aquamarine	aquamarine	aquamarine	#04D8B2
+xkcd	burnt orange	burnt orange	burnt orange	#C04E01
+xkcd	neon green	neon green	neon green	#0CFF0C
+xkcd	bright blue	bright blue	bright blue	#0165FC
+xkcd	rose	rose	rose	#CF6275
+xkcd	light pink	light pink	light pink	#FFD1DF
+xkcd	mustard	mustard	mustard	#CEB301
+xkcd	indigo	indigo	indigo	#380282
+xkcd	lime	lime	lime	#AAFF32
+xkcd	sea green	sea green	sea green	#53FCA1
+xkcd	periwinkle	periwinkle	periwinkle	#8E82FE
+xkcd	dark pink	dark pink	dark pink	#CB416B
+xkcd	olive green	olive green	olive green	#677A04
+xkcd	peach	peach	peach	#FFB07C
+xkcd	pale green	pale green	pale green	#C7FDB5
+xkcd	light brown	light brown	light brown	#AD8150
+xkcd	hot pink	hot pink	hot pink	#FF028D
+xkcd	black	black	black	#000000
+xkcd	lilac	lilac	lilac	#CEA2FD
+xkcd	navy blue	navy blue	navy blue	#001146
+xkcd	royal blue	royal blue	royal blue	#0504AA
+xkcd	beige	beige	beige	#E6DAA6
+xkcd	salmon	salmon	salmon	#FF796C
+xkcd	olive	olive	olive	#6E750E
+xkcd	maroon	maroon	maroon	#650021
+xkcd	bright green	bright green	bright green	#01FF07
+xkcd	dark purple	dark purple	dark purple	#35063E
+xkcd	mauve	mauve	mauve	#AE7181
+xkcd	forest green	forest green	forest green	#06470C
+xkcd	aqua	aqua	aqua	#13EAC9
+xkcd	cyan	cyan	cyan	#00FFFF
+xkcd	tan	tan	tan	#D1B26F
+xkcd	dark blue	dark blue	dark blue	#00035B
+xkcd	lavender	lavender	lavender	#C79FEF
+xkcd	turquoise	turquoise	turquoise	#06C2AC
+xkcd	dark green	dark green	dark green	#033500
+xkcd	violet	violet	violet	#9A0EEA
+xkcd	light purple	light purple	light purple	#BF77F6
+xkcd	lime green	lime green	lime green	#89FE05
+xkcd	grey	grey	grey	#929591
+xkcd	sky blue	sky blue	sky blue	#75BBFD
+xkcd	yellow	yellow	yellow	#FFFF14
+xkcd	magenta	magenta	magenta	#C20078
+xkcd	light green	light green	light green	#96F97B
+xkcd	orange	orange	orange	#F97306
+xkcd	teal	teal	teal	#029386
+xkcd	light blue	light blue	light blue	#95D0FC
+xkcd	red	red	red	#E50000
+xkcd	brown	brown	brown	#653700
+xkcd	pink	pink	pink	#FF81C0
+xkcd	blue	blue	blue	#0343DF
+xkcd	green	green	green	#15B01A
+xkcd	purple	purple	purple	#7E1E9C

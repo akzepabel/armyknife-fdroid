@@ -1,0 +1,10 @@
+Script romanisation data and rules
+
+Wikipedia contributors, "Hepburn romanization", revision 1381583755, https://en.wikipedia.org/w/index.php?oldid=1381583755
+Wikipedia contributors, "Revised Romanization of Korean", revision 1382445815, https://en.wikipedia.org/w/index.php?oldid=1382445815
+Wikipedia contributors, "Romanization of Georgian", revision 1358408336, https://en.wikipedia.org/w/index.php?oldid=1358408336
+Wikipedia contributors, "Romanization of Armenian" (ISO 9985:1996 table), revision 1374531934, https://en.wikipedia.org/w/index.php?oldid=1374531934
+
+These article tables are licensed under Creative Commons Attribution-ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/
+Generated table extraction: data/lookup/build_scripts.py.
+Hangul syllable decomposition/composition follows The Unicode Standard, Version 17.0, section 3.12; see licenses/unicode.txt.

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "primfaktor",
+  "src": "prealgebra-2e/m81273",
+  "sec": "fs-id3399573",
+  "label": "So geht's (Leiter-Methode)",
+  "en": [
+   "Divide the number by the smallest prime.",
+   "Continue dividing by that prime until it no longer divides evenly.",
+   "Divide by the next prime until it no longer divides evenly.",
+   "Continue until the quotient is a prime.",
+   "Write the composite number as the product of all the primes on the sides and top of the ladder."
+  ],
+  "de": "<ol><li>Teile die Zahl durch die kleinste Primzahl.</li><li>Teile weiter durch diese Primzahl, bis sie nicht mehr ohne Rest aufgeht.</li><li>Teile durch die nächste Primzahl, bis auch sie nicht mehr ohne Rest aufgeht.</li><li>Mach weiter, bis der Quotient eine Primzahl ist.</li><li>Schreibe die zusammengesetzte Zahl als Produkt aller Primzahlen, durch die du geteilt hast, und des letzten Quotienten.</li></ol>"
+ },
+ {
+  "id": "wurzel",
+  "src": "elementary-algebra-2e/m82545",
+  "sec": "fs-id1169596533951",
+  "label": "Merke",
+  "en": [
+   "Note that the square root of a negative number is not a real number.",
+   "Every positive number has two square roots, one positive and one negative. The positive square root of a positive number is the principal square root.",
+   "We can estimate square roots using nearby perfect squares."
+  ],
+  "de": "<ul><li>Die Quadratwurzel einer negativen Zahl ist keine reelle Zahl.</li><li>Jede positive Zahl hat zwei Quadratwurzeln, eine positive und eine negative. Die positive davon ist <i>die</i> Quadratwurzel (der Hauptwert).</li><li>Quadratwurzeln kann man mit benachbarten Quadratzahlen abschätzen.</li></ul>"
+ },
+ {
+  "id": "zinsen",
+  "src": "prealgebra-2e/m81308",
+  "sec": "fs-id1359973",
+  "label": "Einfache Zinsen",
+  "en": [
+   "If an amount of money, $P$ , the principal, is invested for a period of $t$ years at an annual interest rate $r$ , the amount of interest, $I$ , earned is $I=Prt$",
+   "Interest earned according to this formula is called simple interest."
+  ],
+  "de": "<p>Wird ein Geldbetrag $K$ (das Kapital) für $t$ Jahre zum jährlichen Zinssatz $p\\,\\%$ angelegt, so erhält man die Zinsen $Z=K\\cdot\\frac{p}{100}\\cdot t$. Zinsen nach dieser Formel heißen einfache Zinsen.</p>"
+ },
+ {
+  "id": "zinsen",
+  "src": "intermediate-algebra-2e/m81409",
+  "sec": "fs-id1167836684031",
+  "label": "Zinseszins",
+  "en": [
+   "Compound Interest: For a principal, $P,$ invested at an interest rate, $r,$ for $t$ years, the new balance, $A,$ is"
+  ],
+  "de": "<p>Zinseszins: Für ein Kapital $K_0$, das zum Zinssatz $p\\,\\%$ für $n$ Jahre angelegt ist und jährlich verzinst wird, ist das neue Guthaben $K_n=K_0\\cdot\\left(1+\\frac{p}{100}\\right)^n$.</p>"
+ },
+ {
+  "id": "ungl",
+  "src": "intermediate-algebra-2e/m81366",
+  "sec": "fs-id1167835377798",
+  "label": "Regeln",
+  "en": [
+   "A linear inequality is an inequality in one variable that can be written in one of the following forms",
+   "We can add or subtract the same quantity from both sides of an inequality and still keep the inequality.",
+   "multiply or divide by a negative"
+  ],
+  "de": "<ul><li>Eine lineare Ungleichung ist eine Ungleichung mit einer Variablen, die sich in einer dieser Formen schreiben lässt ($a\\neq0$): $ax+b<c$, $ax+b\\le c$, $ax+b>c$, $ax+b\\ge c$.</li><li>Man darf auf beiden Seiten dieselbe Zahl addieren oder subtrahieren; die Ungleichung bleibt bestehen.</li><li>Multipliziert oder dividiert man mit einer positiven Zahl, bleibt das Zeichen. Bei einer negativen Zahl dreht es sich um: aus $a<b$ und $c<0$ folgt $ac>bc$ und $\\frac{a}{c}>\\frac{b}{c}$.</li></ul>"
+ },
+ {
+  "id": "biquad",
+  "src": "intermediate-algebra-2e/m81402",
+  "sec": "fs-id1167836513746",
+  "label": "So geht's",
+  "en": [
+   "Identify a substitution that will put the equation in quadratic form.",
+   "Rewrite the equation with the substitution to put it in quadratic form.",
+   "Solve the quadratic equation for u.",
+   "Substitute the original variable back into the results, using the substitution.",
+   "Solve for the original variable.",
+   "Check the solutions."
+  ],
+  "de": "<ol><li>Such eine Substitution, die die Gleichung in quadratische Form bringt (hier $z=x^2$).</li><li>Schreib die Gleichung mit der Substitution um, sodass sie quadratisch ist.</li><li>Löse die quadratische Gleichung nach $z$.</li><li>Setz die ursprüngliche Variable wieder ein (Rücksubstitution).</li><li>Löse nach der ursprünglichen Variablen auf.</li><li>Prüfe die Lösungen.</li></ol>"
+ },
+ {
+  "id": "bruchgl",
+  "src": "elementary-algebra-2e/m82538",
+  "sec": "fs-id1169597419269",
+  "label": "So geht's",
+  "en": [
+   "Note any value of the variable that would make any denominator zero.",
+   "Find the least common denominator of all denominators in the equation.",
+   "Clear the fractions by multiplying both sides of the equation by the LCD.",
+   "Solve the resulting equation.",
+   "If any values found in Step 1 are algebraic solutions, discard them.",
+   "Check any remaining solutions in the original equation."
+  ],
+  "de": "<ol><li>Notiere alle Werte der Variablen, für die ein Nenner null wird.</li><li>Bestimme den Hauptnenner aller Nenner der Gleichung.</li><li>Multipliziere beide Seiten mit dem Hauptnenner; dann fallen die Brüche weg.</li><li>Löse die entstandene Gleichung.</li><li>Prüfe: Ist ein Wert aus Schritt 1 herausgekommen, streiche ihn.</li><li>Setze die übrigen Lösungen zur Probe in die Ausgangsgleichung ein.</li></ol>"
+ },
+ {
+  "id": "expgl",
+  "src": "intermediate-algebra-2e/m81409",
+  "sec": "fs-id1167836684031",
+  "label": "So geht's",
+  "en": [
+   "Write both sides of the equation with the same base, if possible.",
+   "Write a new equation by setting the exponents equal.",
+   "Solve the equation.",
+   "Check the solution."
+  ],
+  "de": "<ol><li>Schreib beide Seiten der Gleichung, wenn möglich, als Potenzen mit derselben Basis.</li><li>Setz die Exponenten gleich; das ergibt eine neue Gleichung.</li><li>Löse diese Gleichung.</li><li>Prüfe die Lösung.</li></ol>"
+ },
+ {
+  "id": "expfkt",
+  "src": "precalculus-2e/m49361",
+  "sec": "fs-id1165137846440",
+  "label": "Merke",
+  "en": [
+   "An exponential function is defined as a function with a positive constant other than $1$ raised to a variable exponent.",
+   "The number $e$ is a mathematical constant often used as the base of real world exponential growth and decay models. Its decimal approximation is $e≈2.718282.$",
+   "Continuous growth or decay models are exponential models that use $e$ as the base."
+  ],
+  "de": "<ul><li>Eine Exponentialfunktion ist eine Funktion, bei der eine positive Konstante ungleich $1$ mit einem variablen Exponenten potenziert wird.</li><li>Die Zahl $e$ ist eine mathematische Konstante, die oft als Basis für Wachstums- und Zerfallsmodelle aus der Wirklichkeit dient. Ihr Näherungswert ist $e\\approx2{,}718282$.</li><li>Modelle für stetiges Wachstum oder stetigen Zerfall sind Exponentialmodelle mit der Basis $e$.</li></ul>"
+ },
+ {
+  "id": "trigfkt",
+  "src": "precalculus-2e/m49387",
+  "sec": "fs-id1165137540392",
+  "label": "Merke",
+  "en": [
+   "Periodic functions repeat after a given value. The smallest such value is the period. The basic sine and cosine functions have a period of $2π.$",
+   "In the general formula for a sinusoidal function, the period is $P=\\frac{2π}{|B|}.$",
+   "represents amplitude.",
+   "indicates the phase shift.",
+   "indicates the vertical shift from the midline."
+  ],
+  "de": "<ul><li>Periodische Funktionen wiederholen sich nach einem festen Wert. Der kleinste solche Wert ist die Periode. Sinus und Kosinus haben die Periode $2\\pi$.</li><li>Für $f(x)=a\\cdot\\sin(b\\cdot(x-c))+d$ gilt: Die Periode ist $T=\\frac{2\\pi}{|b|}$.</li><li>$|a|$ ist die Amplitude. Für $|a|>1$ wird der Graph gestreckt, für $|a|<1$ gestaucht.</li><li>$c$ gibt die Verschiebung in $x$-Richtung an, $d$ die Verschiebung in $y$-Richtung gegenüber der Mittellinie.</li></ul>"
+ },
+ {
+  "id": "winkel",
+  "src": "prealgebra-2e/m81326",
+  "sec": "fs-id1333598",
+  "label": "Merke",
+  "en": [
+   "If the sum of the measures of two angles is 180°, then the angles are supplementary."
+  ],
+  "de": "<p>Ist die Summe zweier Winkel 180°, so ergänzen sie sich zu 180° (Supplementwinkel): $\\alpha+\\beta=180^\\circ$.</p>"
+ },
+ {
+  "id": "innenwinkel",
+  "src": "prealgebra-2e/m81326",
+  "sec": "fs-id1333598",
+  "label": "Merke",
+  "en": [
+   "the sum of the measures is 180°",
+   "A right triangle is a triangle that has one 90° angle"
+  ],
+  "de": "<p>In jedem Dreieck $ABC$ ist die Summe der Innenwinkel 180°: $\\alpha+\\beta+\\gamma=180^\\circ$. Ein rechtwinkliges Dreieck ist ein Dreieck mit einem Winkel von 90°.</p>"
+ },
+ {
+  "id": "vierecke",
+  "src": "prealgebra-2e/m81332",
+  "sec": "fs-id2024672",
+  "label": "Merke",
+  "en": [
+   "The perimeter, $P$ , of a rectangle is the sum of twice the length and twice the width.",
+   "The perimeter of a triangle is the sum of the lengths of the sides.",
+   "The area of a triangle is one-half the base, b, times the height, h."
+  ],
+  "de": "<ul><li>Der Umfang eines Rechtecks ist die Summe aus doppelter Länge und doppelter Breite: $u=2a+2b$.</li><li>Der Umfang eines Dreiecks ist die Summe der Seitenlängen: $u=a+b+c$.</li><li>Der Flächeninhalt eines Dreiecks ist die Hälfte von Grundseite $g$ mal Höhe $h$: $A=\\frac{1}{2}g\\cdot h$.</li></ul>"
+ },
+ {
+  "id": "kreis",
+  "src": "prealgebra-2e/m81327",
+  "sec": "eip-370",
+  "label": "Eigenschaften des Kreises",
+  "en": [
+   "Properties of Circles",
+   "Area: $A=πr^{2}$"
+  ],
+  "de": "<p>Durchmesser $d=2r$. Umfang: $u=2\\pi r$ oder $u=\\pi d$. Flächeninhalt: $A=\\pi r^2$.</p>"
+ },
+ {
+  "id": "trig",
+  "src": "precalculus-2e/m49384",
+  "sec": "fs-id1165137481899",
+  "label": "Merke",
+  "en": [
+   "We can define trigonometric functions as ratios of the side lengths of a right triangle.",
+   "If two angles are complementary, the cofunction identities state that the sine of one equals the cosine of the other and vice versa.",
+   "We can use trigonometric functions of an angle to find unknown side lengths.",
+   "Select the trigonometric function representing the ratio of the unknown side to the known side."
+  ],
+  "de": "<ul><li>Sinus, Kosinus und Tangens sind Verhältnisse von Seitenlängen im rechtwinkligen Dreieck.</li><li>Ergänzen sich zwei Winkel zu 90°, ist der Sinus des einen gleich dem Kosinus des anderen und umgekehrt.</li><li>Mit diesen Funktionen kann man unbekannte Seitenlängen berechnen: Wähle die Funktion, die das Verhältnis aus unbekannter und bekannter Seite beschreibt.</li></ul>"
+ },
+ {
+  "id": "sinsatz",
+  "src": "precalculus-2e/m49404",
+  "sec": "fs-id1165135252053",
+  "label": "Sinussatz",
+  "en": [
+   "The Law of Sines can be used to solve oblique triangles, which are non-right triangles.",
+   "According to the Law of Sines, the ratio of the measurement of one of the angles to the length of its opposite side equals the other two ratios of angle measure to opposite side.",
+   "The ambiguous case arises when an oblique triangle can have different outcomes."
+  ],
+  "de": "<ul><li>Mit dem Sinussatz berechnet man Dreiecke, die nicht rechtwinklig sind.</li><li>Nach dem Sinussatz ist das Verhältnis aus dem Sinus eines Winkels und der gegenüberliegenden Seite für alle drei Winkel gleich.</li><li>Sind zwei Seiten und ein nicht eingeschlossener Winkel gegeben (SsW), kann es eine, zwei oder keine Lösung geben.</li></ul>"
+ },
+ {
+  "id": "bogen",
+  "src": "precalculus-2e/m49371",
+  "sec": "fs-id1165135431038",
+  "label": "Merke",
+  "en": [
+   "In addition to degrees, the measure of an angle can be described in radians.",
+   "To convert between degrees and radians, use the proportion",
+   "The length of a circular arc is a fraction of the circumference of the entire circle."
+  ],
+  "de": "<ul><li>Außer in Grad kann man einen Winkel auch im Bogenmaß angeben.</li><li>Zum Umrechnen zwischen Grad und Bogenmaß dient die Verhältnisgleichung $\\frac{\\alpha}{180^\\circ}=\\frac{x}{\\pi}$.</li><li>Die Länge eines Kreisbogens ist ein Bruchteil des ganzen Kreisumfangs.</li></ul>"
+ },
+ {
+  "id": "laplace",
+  "src": "precalculus-2e/m49450",
+  "sec": "fs-id1457229",
+  "label": "Merke",
+  "en": [
+   "Probability is always a number between 0 and 1, where 0 means an event is impossible and 1 means an event is certain.",
+   "When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in the sample space for the experiment.",
+   "The probability of the complement of an event is the difference between 1 and the probability that the event occurs."
+  ],
+  "de": "<ul><li>Eine Wahrscheinlichkeit ist immer eine Zahl zwischen 0 und 1; 0 heißt, das Ereignis ist unmöglich, 1 heißt, es ist sicher.</li><li>Sind alle Ergebnisse eines Versuchs gleich wahrscheinlich, erhält man die Wahrscheinlichkeit eines Ereignisses, indem man die Anzahl der günstigen Ergebnisse durch die Anzahl aller möglichen Ergebnisse teilt.</li><li>Die Wahrscheinlichkeit des Gegenereignisses ist 1 minus die Wahrscheinlichkeit des Ereignisses.</li></ul>"
+ },
+ {
+  "id": "pfad",
+  "src": "introductory-statistics-2e/m46944",
+  "sec": "fs-idp113760352",
+  "label": "Erklärung",
+  "en": [
+   "A tree diagram is a special type of graph used to determine the outcomes of an experiment. It consists of \"branches\" that are labeled with either frequencies or probabilities. Tree diagrams can make some probability problems easier to visualize and solve."
+  ],
+  "de": "<p>Ein Baumdiagramm ist eine besondere Art von Grafik, mit der man die Ergebnisse eines Zufallsversuchs bestimmt. Es besteht aus „Ästen“, die mit Häufigkeiten oder Wahrscheinlichkeiten beschriftet sind. Mit einem Baumdiagramm lassen sich manche Aufgaben zur Wahrscheinlichkeit leichter überblicken und lösen.</p>"
+ },
+ {
+  "id": "sigma",
+  "src": "introductory-statistics-2e/m46980",
+  "sec": "fs-idp52480624",
+  "label": "Die 68-95-99,7-Regel",
+  "en": [
+   "If X is a random variable and has a normal distribution with mean µ and standard deviation σ, then the Empirical Rule states the following:",
+   "About 68% of the x values lie between –1σ and +1σ of the mean µ",
+   "About 95% of the x values lie between –2σ and +2σ of the mean µ",
+   "About 99.7% of the x values lie between –3σ and +3σ of the mean µ"
+  ],
+  "de": "<p>Ist eine Zufallsgröße $X$ normalverteilt mit Erwartungswert $\\mu$ und Standardabweichung $\\sigma$, so gilt:</p><ul><li>Etwa 68 % der Werte liegen zwischen $\\mu-\\sigma$ und $\\mu+\\sigma$.</li><li>Etwa 95 % der Werte liegen zwischen $\\mu-2\\sigma$ und $\\mu+2\\sigma$.</li><li>Etwa 99,7 % der Werte liegen zwischen $\\mu-3\\sigma$ und $\\mu+3\\sigma$; fast alle Werte liegen also innerhalb von drei Standardabweichungen.</li></ul>"
+ },
+ {
+  "id": "test",
+  "src": "introductory-statistics-2e/m47029",
+  "sec": "intro",
+  "label": "Fehler 1. und 2. Art",
+  "en": [
+   "When you perform a hypothesis test, there are four possible outcomes depending on the actual truth (or falseness) of the null hypothesis H0 and the decision to reject or not.",
+   "The decision is to reject H0 when H0 is true (incorrect decision known as aType I error).",
+   "The decision is not to reject H0 when, in fact, H0 is false (incorrect decision known as a Type II error).",
+   "α = probability of a Type I error",
+   "β = probability of a Type II error",
+   "α and β should be as small as possible because they are probabilities of errors. They are rarely zero."
+  ],
+  "de": "<p>Bei einem Hypothesentest gibt es vier mögliche Ausgänge, je nachdem, ob die Nullhypothese $H_0$ wahr ist und ob man sie ablehnt.</p><ul><li>Man lehnt $H_0$ ab, obwohl $H_0$ wahr ist: Fehler 1. Art.</li><li>Man lehnt $H_0$ nicht ab, obwohl $H_0$ falsch ist: Fehler 2. Art.</li></ul><p>$\\alpha$ ist die Wahrscheinlichkeit für einen Fehler 1. Art, $\\beta$ die für einen Fehler 2. Art. Beide sollen möglichst klein sein, weil es Wahrscheinlichkeiten für Fehler sind; null sind sie fast nie.</p>"
+ },
+ {
+  "id": "tangente",
+  "src": "calculus-volume-1/m53495",
+  "sec": "fs-id1169736611554",
+  "label": "Merke",
+  "en": [
+   "The slope of the tangent line to a curve measures the instantaneous rate of change of a curve. We can calculate it by finding the limit of the difference quotient or the difference quotient with increment $h.$",
+   "The derivative of a function $f(x)$ at a value $a$ is found using either of the definitions for the slope of the tangent line."
+  ],
+  "de": "<p>Die Steigung der Tangente an eine Kurve misst die momentane Änderungsrate. Man berechnet sie als Grenzwert des Differenzenquotienten. Die Ableitung einer Funktion an einer Stelle ist diese Tangentensteigung.</p>"
+ },
+ {
+  "id": "newton",
+  "src": "calculus-volume-1/m53620",
+  "sec": "fs-id1165042369575",
+  "label": "Merke",
+  "en": [
+   "Newton’s method approximates roots of $f(x)=0$ by starting with an initial approximation $x_{0},$ then uses tangent lines to the graph of $f$ to create a sequence of approximations $x_{1},x_{2},x_{3},….$",
+   "In certain cases, Newton’s method fails to work because the list of numbers"
+  ],
+  "de": "<p>Das Newton-Verfahren nähert Nullstellen von $f(x)=0$ an: Man beginnt mit einem Startwert $x_0$ und erzeugt mit Tangenten an den Graphen von $f$ eine Folge von Näherungen $x_1, x_2, x_3, \\dots$. Manchmal versagt das Verfahren, weil die Folge keinem Wert zustrebt oder einem anderen Wert als der gesuchten Nullstelle.</p>"
+ },
+ {
+  "id": "extrem",
+  "src": "calculus-volume-1/m53614",
+  "sec": "fs-id1165042376057",
+  "label": "So geht's",
+  "en": [
+   "To solve an optimization problem, begin by drawing a picture and introducing variables.",
+   "Find an equation relating the variables.",
+   "Find a function of one variable to describe the quantity that is to be minimized or maximized.",
+   "Look for critical points to locate local extrema."
+  ],
+  "de": "<ol><li>Mach eine Skizze und führe Variablen ein.</li><li>Stell eine Gleichung auf, die die Variablen verbindet (Nebenbedingung).</li><li>Stell eine Funktion mit nur einer Variablen für die Größe auf, die minimal oder maximal werden soll (Zielfunktion).</li><li>Such die Stellen mit $f'(x)=0$, um lokale Extrema zu finden.</li></ol>"
+ },
+ {
+  "id": "vektor",
+  "src": "precalculus-2e/m49412",
+  "sec": "fs-id1165137686628",
+  "label": "Merke",
+  "en": [
+   "The position vector has its initial point at the origin.",
+   "Vectors are defined by their magnitude and direction.",
+   "Vector addition and subtraction result in a new vector found by adding or subtracting corresponding elements.",
+   "Scalar multiplication is multiplying a vector by a constant. Only the magnitude changes; the direction stays the same.",
+   "The magnitude of a vector in the rectangular coordinate system is"
+  ],
+  "de": "<ul><li>Der Ortsvektor beginnt im Ursprung.</li><li>Ein Vektor ist durch seine Länge (Betrag) und seine Richtung festgelegt.</li><li>Beim Addieren und Subtrahieren von Vektoren addiert oder subtrahiert man die zusammengehörigen Koordinaten.</li><li>Bei der Multiplikation mit einer Zahl ändert sich nur die Länge, die Richtung bleibt gleich.</li><li>Der Betrag eines Vektors ist $|\\vec{a}|=\\sqrt{a_1^2+a_2^2}$.</li></ul>"
+ },
+ {
+  "id": "kreuz",
+  "src": "calculus-volume-3/m53903",
+  "sec": "fs-id1163723342632",
+  "label": "Merke",
+  "en": [
+   "is a vector orthogonal to both",
+   "If vectors $u$ and $v$ form adjacent sides of a parallelogram, then the area of the parallelogram is given by"
+  ],
+  "de": "<p>Das Vektorprodukt $\\vec{a}\\times\\vec{b}$ ist ein Vektor, der auf $\\vec{a}$ und $\\vec{b}$ senkrecht steht. Seine Länge ist $|\\vec{a}\\times\\vec{b}|=|\\vec{a}|\\cdot|\\vec{b}|\\cdot\\sin\\varphi$, wobei $\\varphi$ der Winkel zwischen den Vektoren ist; die Richtung gibt die Rechte-Hand-Regel an. Spannen $\\vec{a}$ und $\\vec{b}$ ein Parallelogramm auf, so ist sein Flächeninhalt $|\\vec{a}\\times\\vec{b}|$.</p>"
+ },
+ {
+  "id": "gerade",
+  "src": "calculus-volume-3/m53870",
+  "sec": "fs-id1163723222153",
+  "label": "Merke",
+  "en": [
+   "In three dimensions, the direction of a line is described by a direction vector.",
+   "In three dimensions, two lines may be parallel but not equal, equal, intersecting, or skew.",
+   "The scalar equation of a plane containing point"
+  ],
+  "de": "<ul><li>Im Raum beschreibt ein Richtungsvektor die Richtung einer Geraden. Geht die Gerade durch den Punkt $A$ mit Ortsvektor $\\vec{A}$ und hat sie den Richtungsvektor $\\vec{u}$, so lautet ihre Gleichung $\\vec{X}=\\vec{A}+\\lambda\\cdot\\vec{u}$.</li><li>Zwei Geraden im Raum können parallel, identisch, sich schneidend oder windschief sein.</li><li>Eine Ebene durch den Punkt $A$ mit Normalenvektor $\\vec{n}=\\begin{pmatrix}n_1\\\\n_2\\\\n_3\\end{pmatrix}$ hat die Gleichung $n_1x_1+n_2x_2+n_3x_3+n_0=0$.</li></ul>"
+ },
+ {
+  "id": "abstand",
+  "src": "calculus-volume-3/m53870",
+  "sec": "fs-id1163723222153",
+  "label": "Merke",
+  "en": [
+   "The distance $D$ from point $(x_{0},y_{0},z_{0})$ to plane $ax+by+cz+d=0$ is given by"
+  ],
+  "de": "<p>Der Abstand $d$ des Punktes $P(p_1\\,|\\,p_2\\,|\\,p_3)$ von der Ebene $n_1x_1+n_2x_2+n_3x_3+n_0=0$ ist $d=\\frac{|n_1p_1+n_2p_2+n_3p_3+n_0|}{\\sqrt{n_1^2+n_2^2+n_3^2}}$.</p>"
+ },
+ {
+  "id": "kugelgl",
+  "src": "calculus-volume-3/m53897",
+  "sec": "fs-id1163723340561",
+  "label": "Merke",
+  "en": [
+   "The standard equation of a sphere with center $(a,b,c)$ and radius $r$ is"
+  ],
+  "de": "<p>Eine Kugel mit Mittelpunkt $M(m_1\\,|\\,m_2\\,|\\,m_3)$ und Radius $r$ hat die Gleichung $(x_1-m_1)^2+(x_2-m_2)^2+(x_3-m_3)^2=r^2$.</p>"
+ }
+]

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerspelling signs are looked up by name (HandPicture: getIdentifier("hand_dgs_a" …)), which the release build's
+     resource shrinker can't see: without this they are left out of release and beta APKs. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/hand_*" />

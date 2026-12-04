@@ -1,0 +1,2255 @@
+kind	code	text
+procedure	CQ	Call for unknown station(s) or general call to all stations.
+procedure	AA	“All after…” (used after the “Repeat signal” (RPT)) means “Repeat all after…”.
+procedure	AB	“All before…” (used after the “Repeat signal” (RPT)) means “Repeat all before…”.
+procedure	AR	Ending signal or End of Transmission or signal.
+procedure	AS	Waiting signal or period.
+procedure	BN	“All between… and…“(used after the “Repeat signal” (RPT)) means “Repeat all between… and…”.
+procedure	C	Affirmative—YES or “The significance of the previous group should be read in the affirmative”.
+procedure	CS	“What is the name or identity signal of your vessel (or station)?”.
+procedure	DE	“From…” (used to precede the name or identity signal of the calling station).
+procedure	K	“I wish to communicate with you” or “Invitation to transmit”.
+procedure	NO	Negative—NO or “The significance of the previous group should be read in the negative”. When used in voice transmission the pronunciation should be “NO”.
+procedure	OK	Acknowledging a correct repetition or “It is correct”.
+procedure	RQ	Interrogative, or, “The significance of the previous group should be read as a question”.
+procedure	R	“Received” or “I have received your last signal”.
+procedure	RPT	Repeat signal “I repeat” or “Repeat what you have sent” or “Repeat what you have received”.
+procedure	WA	“Word or group after…” (used after the “Repeat signal” (RPT)) means “Repeat word or group after…”.
+procedure	WB	“Word or group before…” (used after the “Repeat signal” (RPT)) means “Repeat word or group before…”.
+complement	A	A with three numerals: AZIMUTH or BEARING.
+complement	C	C with three numerals: COURSE.
+complement	D	D with two, four, or six numerals: DATE.
+complement	G	G with four or five numerals: LONGITUDE (the last two numerals denote minutes and the rest degrees).
+complement	K	K with one numeral: I wish to COMMUNICATE with you by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+complement	L	L with four numerals: LATITUDE (the first two denote degrees and the rest minutes).
+complement	R	R with one or more numerals: DISTANCE in nautical miles.
+complement	S	S with one or more numerals: SPEED in knots.
+complement	T	T with four numerals: LOCAL TIME (the first two denote hours and the rest minutes).
+complement	V	V with one or more numerals: SPEED in kilometers per hour.
+complement	Z	Z with four numerals: GMT (the first two denote hours and the rest minutes).
+complement	Z	Z with one numeral: To call or address shore visual stations (Numeral to be approved by local port authority).
+general	AA	Repeat all after…
+general	AB	Repeat all before…
+general	AC	I am abandoning my vessel.
+general	AD	I am abandoning my vessel which has suffered a nuclear accident and is a possible source of radiation danger.
+general	AE	I must abandon my vessel.
+general	AE1	I (or crew of vessel indicated) wish to abandon my (or their) vessel, but have not the means.
+general	AE2	I shall abandon my vessel unless you will remain by me, ready to assist.
+general	AF	I do not intend to abandon my vessel.
+general	AF1	Do you intend to abandon your vessel?
+general	AG	You should abandon your vessel as quickly as possible.
+general	AH	You should not abandon your vessel.
+general	AI	Vessel (indicated by position and/or name or identity signal if necessary) will have to be abandoned.
+general	AJ	I have had a serious nuclear accident and you should approach with caution.
+general	AK	I have had a nuclear accident on board.
+general	AL	I have a doctor on board.
+general	AM	Have you a doctor?
+general	AN	I need a doctor.
+general	AN1	I need a doctor; I have severe burns.
+general	AN2	I need a doctor; I have radiation casualties.
+general	AO	Number of injured and/or dead not yet known.
+general	AO1	How many injured?
+general	AO2	How many dead?
+general	AP	I have… (number) casualties.
+general	AQ	I have injured/sick person (or number of persons indicated) to be taken off urgently.
+general	AT	You should send injured/sick persons to me.
+general	AU	I am forced to alight near you (or in position indicated).
+general	AV	I am alighting (in position indicated if necessary) to pick up crew of vessel/aircraft
+general	AW	Aircraft should endeavor to alight where flag is waved or light is shown.
+general	AX	You should train your searchlight nearly vertical on a cloud, intermittently if possible, and, if my aircraft is seen, deflect the beam upwind and on the water to facilitate my landing.
+general	AX1	Shall I train my searchlight nearly vertical on a cloud, intermittently if possible, and, if your aircraft is seen, deflect the beam upwind and on the water to facilitate your landing?
+general	AY	I will alight on your deck; (you should steer course… speed… knots).
+general	AZ	I cannot alight but I can lift crew.
+general	AZ1	I cannot alight but I can lift injured/sick person.
+general	BA	You cannot alight on the deck.
+general	BA1	You cannot alight on the deck; can you lift crew?
+general	BA2	You cannot alight on the deck; can you lift injured/sick person?
+general	BB	You may alight on my deck.
+general	BB1	You may alight on my deck; I am ready to receive you forward.
+general	BB2	You may alight on my deck; I am ready to receive you amidship.
+general	BB3	You may alight on my deck; I am ready to receive you aft.
+general	BB4	You may alight on my deck but I am not yet ready to receive you.
+general	BC	I have established communications with the aircraft in distress on 2182 kHz.
+general	BC1	Can you communicate with the aircraft?
+general	BD	I have established communications with the aircraft in distress on… kHz.
+general	BE	I have established communications with the aircraft in distress on… MHz.
+general	BF	Aircraft is ditched in position indicated and requires immediate assistance.
+general	BG	Aircraft is still afloat.
+general	BH	I sighted an aircraft at time indicated in lat… long… flying on course…
+general	BH1	Aircraft was flying at high altitude.
+general	BH2	Aircraft was flying at low altitude.
+general	BI	I am flying to likely position of vessel in distress.
+general	BI1	I am flying at low altitude near the vessel.
+general	BJ	I am circling over the area of accident.
+general	BJ1	An aircraft is circling over the area of accident.
+general	BK	You are overhead.
+general	BK1	Am I overhead?
+general	BL	I am having engine trouble but am continuing flight.
+general	BM	You should parachute object to windward. Mark it by smoke or light signal.
+general	BM1	I am going to parachute object to windward, marking it by smoke or light signal.
+general	BM2	I am going to parachute equipment.
+general	BM3	Inflatable raft will be dropped to windward by parachute.
+general	BN	Repeat all between… and…
+general	BO	We are going to jump by parachute.
+general	BP	Aircraft is coming to participate in search. Expected to arrive over the area of accident at time indicated.
+general	BQ	The speed of my aircraft in relation to the surface of the earth is… (knots or kilometers per hour).
+general	BQ1	What is the speed of your aircraft in relation to the surface of the earth?
+general	BR	I require a helicopter urgently.
+general	BR1	I require a helicopter urgently to pick up persons.
+general	BR2	I require a helicopter urgently with a doctor.
+general	BR3	I require a helicopter urgently to pick up injured/sick person.
+general	BR4	I require a helicopter urgently with inflatable raft.
+general	BS	You should send a helicopter/boat with stretcher.
+general	BT	Helicopter is coming to you now (or at time indicated).
+general	BT1	Helicopter is coming to you now (or at time indicated) to pick up persons.
+general	BT2	Helicopter is coming to you now (or at time indicated) with a doctor.
+general	BT3	Helicopter is coming to you now (or at time indicated) to pick up injured/sick person.
+general	BT4	Helicopter is coming to you now (or at time indicated) with inflatable raft.
+general	BU	A helicopter/boat is coming to take injured/sick.
+general	BV	I cannot send a helicopter.
+general	BW	The magnetic course for you to steer towards me (or vessel or position indicated) is… (at time indicated).
+general	BX	The magnetic course for the helicopter to regain its base is…
+general	BY	Will you indicate the magnetic course for me to steer towards you (or vessel or position indicated)?
+general	BZ	Your magnetic bearing from me (or from vessel or position indicated) is… (at time indicated).
+general	CA	What is my magnetic bearing from you (or from vessel or position indicated)?
+general	CB	I require immediate assistance.
+general	CB1	I require immediate assistance; I have a dangerous list.
+general	CB2	I require immediate assistance; I have damaged steering gear.
+general	CB3	I require immediate assistance; I have a serious disturbance on board.
+general	CB4	I require immediate assistance; I am aground.
+general	CB5	I require immediate assistance; I am drifting.
+general	CB6	I require immediate assistance; I am on fire.
+general	CB7	I require immediate assistance; I have sprung a leak.
+general	CB8	I require immediate assistance; propeller shaft is broken.
+general	CC	I am (or vessel indicated is) in distress in lat… long… (or bearing… from place indicated, distance…) and require immediate assistance (Complements Table 2, Chapter 2, Section 10, Page 104 if required).
+general	CD	I require assistance in the nature of… (Complements Table 2, Chapter 2, Section 10, Page 104).
+general	CE	I will attempt to obtain for you the assistance required.
+general	CF	Signals from vessel/aircraft requesting assistance are coming from bearing…from me (lat… long… if necessary).
+general	CG	Stand by to assist me (or vessel indicated).
+general	CG1	I will stand by to assist you (or vessel indicated).
+general	CH	Vessel indicated is reported as requiring assistance in lat… long… (or bearing… from place indicated, distance…).
+general	CH1	Lightvessel (or lighthouse) indicated requires assistance.
+general	CH2	Space ship is down in lat… long… and requires immediate assistance.
+general	CI	Vessel aground in lat… long… requires assistance.
+general	CJ	Do you require assistance?
+general	CJ1	Do you require immediate assistance?
+general	CJ2	Do you require any further assistance?
+general	CJ3	What assistance do you require?
+general	CJ4	Can you proceed without assistance?
+general	CK	Assistance is not (or is no longer) required by me (or vessel indicated).
+general	CL	I offered assistance but it was declined.
+general	CM	One or more vessels are assisting the vessel in distress.
+general	CM1	Vessel/aircraft reported in distress is receiving assistance.
+general	CN	You should give all possible assistance.
+general	CN1	You should give immediate assistance to pick up survivors.
+general	CN2	You should send survival craft to assist vessel indicated.
+general	CO	Assistance cannot be given to you (or vessel/aircraft indicated).
+general	CO1	I cannot give the assistance required.
+general	CP	I am (or vessel indicated is) proceeding to your assistance.
+general	CP1	SAR aircraft is coming to your assistance.
+general	CQ	Call for unknown station(s) or general call to all stations.
+general	CR	I am proceeding to the assistance of vessel (lat… long…).
+general	CS	What is the name or identity signal of your vessel (or station)?
+general	CT	I (or vessel indicated) expect to reach you at time indicated.
+general	CU	Assistance will come at time indicated.
+general	CU1	I can assist you.
+general	CV	I am unable to give assistance.
+general	CV1	Will you go to the assistance of vessel indicated (in lat… long…)?
+general	CV2	May I assist you?
+general	CV3	Can you assist me (or vessel indicated)?
+general	CV4	Can you assist?
+general	CW	Boat/raft is on board.
+general	CW1	Boat/raft is safe.
+general	CW2	Boat/raft is in sight.
+general	CW3	Boat/raft is adrift.
+general	CW4	Boat/raft is aground.
+general	CW5	Boat/raft is alongside.
+general	CW6	Boat/raft is damaged.
+general	CW7	Boat/raft has sunk.
+general	CW8	Boat/raft has capsized.
+general	CX	Boats cannot be used.
+general	CX1	Boats cannot be used because of prevailing weather conditions.
+general	CX2	Boats cannot be used on the starboard side because of list.
+general	CX3	Boats cannot be used on the port side because of list.
+general	CX4	Boats cannot be used to disembark people.
+general	CX5	Boats cannot be used to get alongside.
+general	CX6	Boats cannot be used to reach you.
+general	CX7	I cannot send a boat.
+general	CY	Boat(s) is(are) coming to you.
+general	CY1	Boat/raft is making for the shore.
+general	CY2	Boat/raft has reached the shore.
+general	CZ	You should make a lee for the boat(s)/raft(s).
+general	CZ1	You should discharge oil to smooth sea.
+general	DA	Boat(s)/raft(s) should approach vessel as near as possible to take off persons.
+general	DB	Veer a boat or raft on a line.
+general	DC	Boat should endeavor to land where flag is waved or light is shown.
+general	DD	Boats are not allowed to come alongside.
+general	DD1	Boats are not allowed to land (after time indicated).
+general	DE	From…
+general	DF	I have… (number) serviceable boats.
+general	DG	I have a motor boat [or… (number) motor boats].
+general	DH	I have no boat/raft.
+general	DH1	I have no motor boat.
+general	DH2	Have you any boats with radiotelegraph installation or portable radio equipment?
+general	DH3	How many serviceable motor boats have you?
+general	DH4	How many serviceable boats have you?
+general	DI	I require boats for… (number) persons.
+general	DJ	Do you require a boat?
+general	DK	You should send all available boats/rafts.
+general	DK1	You should send back my boat.
+general	DK2	Can you send a boat?
+general	DL	I can send a boat.
+general	DL1	I am sending a boat.
+general	DM	You should search for the boat(s)/raft(s).
+general	DN	I have found the boat/raft.
+general	DN1	Have you seen or heard anything of the boat/raft?
+general	DO	Look out for boat/raft in bearing… distance… from me (or from position indicated).
+general	DP	There is a boat/raft in bearing… distance… from me (or from position indicated).
+general	DQ	An empty boat/raft has been sighted in lat… long… (or bearing… from place indicated, distance…).
+general	DR	Have you sighted disabled vessel/aircraft in approximate lat… long…?
+general	DS	I sighted disabled aircraft in lat… long… at time indicated.
+general	DT	I sighted disabled vessel in lat… long… at time indicated.
+general	DT1	I sighted disabled vessel in lat… long… at time indicated, apparently without a radio.
+general	DU	I am drifting at… (number) knots, towards… degrees.
+general	DV	I am drifting.
+general	DV1	I am adrift.
+general	DW	Vessel (name or identity signal) is drifting near lat… long….
+general	DX	I am sinking (lat… long… if necessary).
+general	DY	Vessel (name or identity signal) has sunk in lat… long…
+general	DY1	Did you see vessel sink?
+general	DY2	Where did vessel sink?
+general	DY3	Is it confirmed that vessel (name or identity signal) has sunk?
+general	DY4	What is the depth of water where vessel sunk?
+general	DZ	Vessel (or aircraft) indicated appears to be in distress.
+general	DZ1	Is vessel (or aircraft) indicated in distress?
+general	DZ2	What is the name (or identity signal) of vessel in distress?
+general	EA	Have you sighted or heard of a vessel in distress? (Approximate position lat… long… or bearing… from place indicated, distance…).
+general	EA1	Have you any news of vessel/aircraft reported missing or in distress in this area?
+general	EB	There is a vessel (or aircraft) in distress in lat… long… (or bearing… distance… from me, or Complements Table 3, Chapter 2, Section 10, Page 104).
+general	EC	A vessel which has suffered a nuclear accident is in distress in lat… long…
+general	ED	Your distress signals are understood.
+general	ED1	Your distress signals are understood; the nearest life-saving station is being informed.
+general	EF	SOS/MAYDAY has been cancelled.
+general	EF1	Has the SOS/MAYDAY been cancelled?
+general	EG	Did you hear SOS/MAYDAY given at time indicated?
+general	EG1	Will you listen on 2182 kHz for signals of emergency position-indicating radiobeacons?
+general	EG2	I am listening on 2182 kHz for signals of emergency position-indicating radiobeacons.
+general	EG3	Have you received the signal of an emergency position-indicating radiobeacon on 2182 kHz?
+general	EG4	I have received the signal of an emergency position-indicating radiobeacon on 2182 kHz.
+general	EG5	Will you listen on… MHz for signals of emergency position-indicating radiobeacons?
+general	EG6	I am listening on… MHz for signals of emergency position-indicating radiobeacons.
+general	EG7	Have you received the signal of an emergency position-indicating radiobeacon on… MHz?
+general	EG8	I have received the signal of an emergency position-indicating radiobeacon on… MHz.
+general	EJ	I have received distress signal transmitted by coast station indicated.
+general	EJ1	Have you received distress signal transmitted by coast station indicated?
+general	EK	I have sighted distress signal in lat… long…
+general	EK1	An explosion was seen or heard (position or direction and time to be indicated).
+general	EK2	Have you heard or seen distress signal from survival craft?
+general	EL	Repeat the distress position.
+general	EL1	What is the position of vessel in distress?
+general	EM	Are there other vessels/aircraft in the vicinity of vessel/aircraft in distress?
+general	EN	You should try to contact vessel/aircraft in distress.
+general	EO	I am unable to locate vessel/aircraft in distress because of poor visibility.
+general	EP	I have lost sight of you.
+general	EQ	I expect to be at the position of vessel/aircraft in distress at time indicated.
+general	EQ1	Indicate estimated time of your arrival at position of vessel/aircraft in distress.
+general	ER	You should indicate your position at time indicated.
+general	ET	My position at time indicated was lat… long…
+general	EU	My present position is lat… long… (or bearing… from place indicated, distance…).
+general	EU1	What is your present position?
+general	EV	My present position, course, and speed are lat… long… ,… , knots…
+general	EV1	What are your present position, course, and speed?
+general	EW	My position is ascertained by dead reckoning.
+general	EW1	My position is ascertained by visual bearings.
+general	EW2	My position is ascertained by astronomical observations.
+general	EW3	My position is ascertained by radiobeacons.
+general	EW4	My position is ascertained by radar.
+general	EW5	My position is ascertained by electronic position-fixing system.
+general	EX	My position is doubtful.
+general	EY	I am confident as to my position.
+general	EY1	Are you confident as to your position?
+general	EZ	Your position according to bearings taken by radio direction finder stations which I control is lat… long… (at time indicated).
+general	EZ1	Will you give me my position according to bearings taken by radio direction finder stations which you control?
+general	FA	Will you give me my position?
+general	FB	Will vessels in my immediate vicinity (or in the vicinity of lat… long…) please indicate position, course, and speed.
+general	FC	You should indicate your position by visual or sound signals.
+general	FC1	You should indicate your position by rockets or flares.
+general	FC2	You should indicate your position by visual signals.
+general	FC3	You should indicate your position by sound signals.
+general	FC4	You should indicate your position by searchlight.
+general	FC5	You should indicate your position by smoke signal.
+general	FD	My position is indicated by visual or sound signals.
+general	FD1	My position is indicated by rockets or flares.
+general	FD2	My position is indicated by visual signals.
+general	FD3	My position is indicated by sound signals.
+general	FD4	My position is indicated by searchlight.
+general	FD5	My position is indicated by smoke signal.
+general	FE	I am proceeding to the position of accident at full speed. Expect to arrive at time indicated.
+general	FE1	Are you proceeding to the position of accident? If so, when do you expect to arrive?
+general	FF	I have intercepted SOS/MAYDAY from vessel (name or identity signal) (or aircraft) in position lat… long… at time indicated.
+general	FF1	I have intercepted SOS/MAYDAY from vessel (name or identity signal) (or aircraft) in position lat… long… at time indicated; I have heard nothing since.
+general	FG	Position given with SOS/MAYDAY from vessel (or aircraft) was lat… long… (or bearing… from place indicated, distance…).
+general	FG1	What was position given with SOS/MAYDAY from vessel (or aircraft)?
+general	FH	Position given with SOS/MAYDAY is wrong. The correct position is lat… long…
+general	FI	Position given with SOS/MAYDAY by vessel is wrong. I have her bearing by radio direction finder and can exchange bearings with any other vessel.
+general	FJ	Position of accident (or survival craft) is marked.
+general	FJ1	Position of accident (or survival craft) is marked by flame or smoke float.
+general	FJ2	Position of accident (or survival craft) is marked by sea marker.
+general	FJ3	Position of accident (or survival craft) is marked by sea marker dye.
+general	FJ4	Position of accident (or survival craft) is marked by radiobeacon.
+general	FJ5	Position of accident (or survival craft) is marked by wreckage.
+general	FK	Is position of accident (or survival craft) marked?
+general	FL	You should steer course… (or follow me) to reach position of accident.
+general	FM	Visual contact with vessel is not continuous.
+general	FN	I have lost all contact with vessel.
+general	FO	I will keep close to you.
+general	FO1	I will keep close to you during the night.
+general	FP	Estimated set and drift of survival craft is… degrees and… knots.
+general	FP1	What is the estimated set and drift of survival craft?
+general	FQ	You should transmit your identification and series of long dashes or your carrier frequency to home vessel (or aircraft) to your position.
+general	FQ1	Shall I home vessel (or aircraft) to my position?
+general	FR	I am (or vessel indicated is) in charge of coordinating search.
+general	FR1	Carry out search pattern… starting at… hours. Initial course… search speed… knots.
+general	FR2	Carry out radar search, ships proceeding in loose line abreast at intervals between ships…miles. Initial course… search speed… knots.
+general	FR3	Vessel indicated (call sign or identity signal) is allocated track number…
+general	FR4	Vessel(s) indicated adjust interval between ships to… miles.
+general	FR5	Adjust track spacing to… miles.
+general	FR6	Search speed will now be… knots.
+general	FR7	Alter course as necessary to next leg of track now (or at time indicated).
+general	FS	Please take charge of search in sector stretching between bearings… and… from vessel in distress.
+general	FT	Please take charge of search in sector between lat… and… , and long… and…
+general	FU	The search area of the aircraft is between lat… and… , and long… and…
+general	FV	Search by aircraft/helicopter will be discontinued because of unfavorable conditions.
+general	FW	You should search in the vicinity of lat… long…
+general	FX	Shall I search in the vicinity of lat… long…?
+general	FY	I am in the search area.
+general	FY1	Are you in the search area?
+general	FZ	You should continue search according to instructions and until further notice.
+general	FZ1	I am continuing to search.
+general	FZ2	Are you continuing to search?
+general	FZ3	Do you want me to continue to search?
+general	GA	I cannot continue to search.
+general	GB	You should stop search and return to base or continue your voyage.
+general	GC	Report results of search.
+general	GC1	Results of search negative. I am continuing to search.
+general	GC2	I have searched area of accident but have found no trace of derelict or survivors.
+general	GC3	I have noted patches of oil at likely position of accident.
+general	GD	Vessel/aircraft missing or being looked for has not been heard of since.
+general	GD1	Have you anything to report on vessels/aircraft missing or being looked for?
+general	GD2	Have you seen wreckage (or derelict)?
+general	GE	Vessel/aircraft has been located at lat… long…
+general	GF	I have found vessel/aircraft in distress in lat… long…
+general	GG	Vessel/aircraft was last reported at time indicated in lat… long… steering course…
+general	GH	I have sighted survival craft in lat… long… (or bearing… distance… from me).
+general	GI	Survival craft are believed to be in the vicinity of lat… long…
+general	GJ	Wreckage is reported in lat… long…
+general	GJ1	Wreckage is reported in lat… long… No survivors appear to be in the vicinity.
+general	GK	Aircraft wreckage is found in lat… long…
+general	GL	I have located (or found) wreckage from the vessel/aircraft in distress (position to be indicated if necessary by lat… and long… or by bearing… from specified place and distance…).
+general	GM	I cannot save my vessel.
+general	GM1	I cannot save my vessel; keep as close as possible.
+general	GN	You should take off persons.
+general	GN1	I wish some persons taken off. Skeleton crew will remain on board.
+general	GN2	I will take off persons.
+general	GN3	Can you take off persons?
+general	GO	I cannot take off persons.
+general	GP	You should proceed to the rescue of vessel (or ditched aircraft) in lat… long…
+general	GQ	I cannot proceed to the rescue owing to weather. You should do all you can.
+general	GR	Vessel coming to your rescue (or to the rescue of vessel or aircraft indicated) is steering course… , speed… knots.
+general	GR1	You should indicate course and speed of vessel coming to my rescue (or to the rescue of vessel or aircraft indicated).
+general	GS	I will attempt rescue with whip and breeches buoy.
+general	GT	I will endeavor to connect with line throwing apparatus.
+general	GT1	Look out for rocket line.
+general	GU	It is not safe to fire a rocket.
+general	GV	You should endeavor to send me a line.
+general	GV1	Have you a line throwing apparatus?
+general	GV2	Can you connect with line throwing apparatus?
+general	GV3	I have not a line throwing apparatus.
+general	GW	Man overboard. Please take action to pick him up (position to be indicated if necessary).
+general	GX	Report results of rescue.
+general	GX1	What have you (or rescue vessel/aircraft) picked up?
+general	GY	I (or rescue vessel/aircraft) have picked up wreckage.
+general	GZ	All persons saved.
+general	GZ1	All persons lost.
+general	HA	I (or rescue vessel/aircraft) have rescued… (number) injured persons.
+general	HB	I (or rescue vessel/aircraft) have rescued… (number) survivors.
+general	HC	I (or rescue vessel/aircraft) have picked up… (number) bodies.
+general	HD	Can I transfer rescued persons to you?
+general	HF	I have located survivors in water, lat…long…(or bearing…from place indicated, distance…).
+general	HG	I have located survivors in survival craft lat… long… (or bearing… from place indicated, distance…).
+general	HJ	I have located survivors on drifting ice, lat… long…
+general	HK	I have located bodies in lat… long… (or bearing… from place indicated, distance…).
+general	HL	Survivors not yet located.
+general	HL1	I am still looking for survivors.
+general	HL2	Have you located survivors? If so, in what position?
+general	HM	Survivors are in bad condition. Medical assistance is urgently required.
+general	HM1	Survivors are in bad condition.
+general	HM2	Survivors are in good condition.
+general	HM3	Condition of survivors not ascertained.
+general	HM4	What is condition of survivors?
+general	HN	You should proceed to lat… long… to pick up survivors.
+general	HO	Pick up survivors from drifting ice, lat… long…
+general	HO1	Pick up survivors from sinking vessel/aircraft.
+general	HP	Survivors have not yet been picked up.
+general	HP1	Have survivors been picked up?
+general	HQ	Transfer survivors to my vessel (or vessel indicated).
+general	HQ1	Have you any survivors on board?
+general	HR	You should try to obtain from survivors all possible information.
+general	HT	You should indicate position of survivors by throwing pyrotechnic signals.
+general	HV	Have you been in collision?
+general	HW	I have (or vessel indicated has) collided with surface craft.
+general	HW1	I have (or vessel indicated has) collided with light vessel.
+general	HW2	I have (or vessel indicated has) collided with submarine.
+general	HW3	I have (or vessel indicated has) collided with unknown vessel.
+general	HW4	I have (or vessel indicated has) collided with underwater object.
+general	HW5	I have (or vessel indicated has) collided with navigation buoy.
+general	HW6	I have (or vessel indicated has) collided with iceberg.
+general	HW7	I have (or vessel indicated has) collided with floating ice.
+general	HX	Have you received any damage in collision?
+general	HX1	I have received serious damage above the waterline.
+general	HX2	I have received serious damage below the waterline.
+general	HX3	I have received minor damage above the waterline.
+general	HX4	I have received minor damage below the waterline.
+general	HY	The vessel (name or identity signal) with which I have been in collision has sunk.
+general	HY1	The vessel (name or identity signal) with which I have been in collision has resumed her voyage.
+general	HY2	I do not know what has happened to the vessel with which I collided.
+general	HY3	Has the vessel with which you have been in collision resumed her voyage?
+general	HY4	What is the name (or identity signal) of the vessel with which you collided?
+general	HY5	What is the name (or identity signal) of vessel which collided with me? My name (or identity signal) is…
+general	HY6	Where is the vessel with which you collided?
+general	HZ	There has been a collision between vessels indicated (names or identity signals).
+general	IA	I have received damage to stem.
+general	IA1	I have received damage to stern frame.
+general	IA2	I have received damage to side plate above water.
+general	IA3	I have received damage to side plate below water.
+general	IA4	I have received damage to bottom plate.
+general	IA5	I have received damage to boilerroom.
+general	IA6	I have received damage to engineroom.
+general	IA7	I have received damage to hatchways.
+general	IA8	I have received damage to steering gear.
+general	IA9	I have received damage to propellers.
+general	IB	What damage have you received?
+general	IB1	My vessel is seriously damaged.
+general	IB2	I have minor damage.
+general	IB3	I have not received any damage.
+general	IB4	The extent of the damage is still unknown.
+general	IC	Can damage be repaired at sea?
+general	IC1	Can damage be repaired at sea without assistance?
+general	IC2	How long will it take you to repair damage?
+general	ID	Damage can be repaired at sea.
+general	ID1	Damage can be repaired at sea without assistance.
+general	ID2	Damage has been repaired.
+general	IF	Damage cannot be repaired at sea.
+general	IF1	Damage cannot be repaired at sea without assistance.
+general	IG	Damage can be repaired in… (number) hours.
+general	IJ	I will try to proceed by my own means but I request you to keep in contact with me by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	IK	I can proceed at… (number) knots.
+general	IL	I can only proceed at slow speed.
+general	IL1	I can only proceed with one engine.
+general	IL2	I am unable to proceed under my own power.
+general	IL3	Are you in a condition to proceed?
+general	IM	I request to be escorted until further notice.
+general	IN	I require a diver.
+general	IN1	I require a diver to clear propeller.
+general	IN2	I require a diver to examine bottom.
+general	IN3	I require a diver to place collision mat.
+general	IN4	I require a diver to clear my anchor.
+general	IO	I have no diver.
+general	IP	A diver will be sent as soon as possible (or at time indicated).
+general	IQ	Diver has been attacked by diver’s disease and requires decompression chamber treatment.
+general	IR	I am engaged in submarine survey work (underwater operations). Keep clear of me and go slow.
+general	IT	I am on fire.
+general	IT2	Vessel (name or identity signal) is on fire.
+general	IT3	Are you on fire?
+general	IU	Vessel (name or identity signal) on fire is located at lat… long…
+general	IV	Where is the fire?
+general	IV1	I am on fire in the engineroom.
+general	IV2	I am on fire in the boilerroom.
+general	IV3	I am on fire in hold or cargo.
+general	IV4	I am on fire in passenger’s or crew’s quarters.
+general	IV5	Oil is on fire.
+general	IW	Fire is under control.
+general	IX	Fire is gaining.
+general	IX1	I cannot get the fire under control without assistance.
+general	IX2	Fire has not been extinguished.
+general	IY	I can get the fire under control without assistance.
+general	IY1	Can you get the fire under control without assistance?
+general	IZ	Fire has been extinguished.
+general	IZ1	I am flooding compartment to extinguish fire.
+general	IZ2	Is fire extinguished?
+general	JA	I require firefighting appliances.
+general	JA1	I require foam fire extinguishers.
+general	JA2	I require CO2 fire extinguishers.
+general	JA3	I require tetrachloride fire extinguishers.
+general	JA4	I require material for foam fire extinguishers.
+general	JA5	I require material for CO2 fire extinguishers.
+general	JA6	I require material for carbon tetrachloride fire extinguishers.
+general	JA7	I require water pumps.
+general	JB	There is danger of explosion.
+general	JC	There is no danger of explosion.
+general	JC1	Is there any danger of explosion?
+general	JD	Explosion has occurred in boiler.
+general	JD1	Explosion has occurred in tank.
+general	JD2	Explosion has occurred in cargo.
+general	JD3	Further explosions are possible.
+general	JD4	There is danger of toxic effects.
+general	JE	Have you any casualties owing to explosion?
+general	JF	I am (or vessel indicated is) aground in lat… long… (also the following complements, if necessary):\n0 On rocky bottom.\n1 On soft bottom.\n2 Forward.\n3 Amidship.\n4 Aft.\n5 At high water forward.\n6 At high water amidship.\n7 At high water aft.\n8 Full length of vessel.\n9 Full length of vessel at high water.
+general	JG	I am aground; I am in dangerous situation.
+general	JH	I am aground; I am not in danger.
+general	JI	Are you aground?
+general	JI1	What was your draft when you went aground?
+general	JI2	On what kind of ground have you gone aground?
+general	JI3	At what state of tide did you go aground?
+general	JI4	What part of your vessel is aground?
+general	JJ	My maximum draft when I went aground was… (number) feet or meters.
+general	JK	The tide was high water when the vessel went aground.
+general	JK1	The tide was half water when the vessel went aground.
+general	JK2	The tide was low water when the vessel went aground.
+general	JL	You are running the risk of going aground.
+general	JL1	You are running the risk of going aground; do not approach me from the starboard side.
+general	JL2	You are running the risk of going aground; do not approach me from the port side.
+general	JL3	You are running the risk of going aground; do not approach me from forward.
+general	JL4	You are running the risk of going aground; do not approach me from aft.
+general	JM	You are running the risk of going aground at low water.
+general	JN	You should beach the vessel in lat… long…
+general	JN1	You should beach the vessel where flag is waved or light is shown.
+general	JN2	I must beach the vessel.
+general	JO	I am afloat.
+general	JO1	I am afloat forward.
+general	JO2	I am afloat aft.
+general	JO3	I may be got afloat if prompt assistance is given.
+general	JO4	Are you (or vessel indicated) still afloat?
+general	JO5	When do you expect to be afloat?
+general	JP	I am jettisoning to refloat (the following complements should be used if required):\n1 Cargo.\n2 Bunkers.\n3 Everything movable forward.
+general	JQ	I cannot refloat without jettisoning (the following complements should be used if required):\n1 Cargo.\n2 Bunkers.\n3 Everything movable forward.\n4 Everything movable aft.
+general	JR	I expect (or vessel indicated expects) to refloat.
+general	JR1	I expect (or vessel indicated expects) to refloat at time indicated.
+general	JR2	I expect (or vessel indicated expects) to refloat in daylight.
+general	JR3	I expect (or vessel indicated expects) to refloat when tide rises.
+general	JR4	I expect (or vessel indicated expects) to refloat when visibility improves.
+general	JR5	I expect (or vessel indicated expects) to refloat when weather moderates.
+general	JR6	I expect (or vessel indicated expects) to refloat when draft is lightened.
+general	JR7	I expect (or vessel indicated expects) to refloat when tugs arrive.
+general	JS	Is it likely that you (or vessel indicated) will refloat?
+general	JS1	Is it likely that you (or vessel indicated) will refloat at time indicated?
+general	JS2	Is it likely that you (or vessel indicated) will refloat in daylight?
+general	JS3	Is it likely that you (or vessel indicated) will refloat when tide rises?
+general	JS4	Is it likely that you (or vessel indicated) will refloat when visibility improves?
+general	JS5	Is it likely that you (or vessel indicated) will refloat when weather moderates?
+general	JS6	Is it likely that you (or vessel indicated) will refloat when draft is lightened?
+general	JS7	Is it likely that you (or vessel indicated) will refloat when tugs arrive?
+general	JT	I can refloat if an anchor is laid out for me.
+general	JT1	I may refloat without assistance.
+general	JT2	Will you assist me to refloat?
+general	JU	I cannot be refloated by any means now available.
+general	JV	Will you escort me to lat… long… after refloating?
+general	JW	I have sprung a leak.
+general	JW1	Leak is dangerous.
+general	JW2	Leak is causing dangerous heel.
+general	JW3	Leak is beyond the capacity of my pumps.
+general	JX	Leak is gaining rapidly.
+general	JX1	I cannot stop the leak.
+general	JY	Leak can be controlled, if it does not get any worse.
+general	JY1	I require additional pumping facilities to control the leak.
+general	JY2	Leak is under control.
+general	JY3	Leak has been stopped.
+general	JZ	Have you sprung a leak?
+general	JZ1	Can you stop the leak?
+general	JZ2	Is the leak dangerous?
+general	KA	I urgently require a collision mat.
+general	KA1	I have placed the collision mat. I can proceed without assistance.
+general	KA2	Can you place the collision mat?
+general	KB	I have… (number) feet or meters of water in the hold.
+general	KC	My hold(s) is (are) flooded.
+general	KC1	How many compartments are flooded?
+general	KD	There are… (number) compartments flooded.
+general	KE	The watertight bulkheads are standing up well to the pressure of the water.
+general	KE1	I need timber to support bulkheads.
+general	KF	I require a tug (or… (number) tugs).
+general	KG	Do you require a tug(s)?
+general	KG1	I do not require tug(s).
+general	KH	Tug(s) is (are) coming to you. Expect to arrive at time indicated.
+general	KH1	Tug with pilot is coming to you.
+general	KH2	You should wait for tugs.
+general	KI	There are no tugs available.
+general	KI1	Tugs cannot proceed out.
+general	KJ	I am towing a submerged object.
+general	KJ1	I am towing a float.
+general	KJ2	I am towing a target.
+general	KK	Towing is impossible under present weather conditions.
+general	KK1	Towing is very difficult.
+general	KK2	I cannot connect at present but will attempt when conditions improve.
+general	KK3	I cannot connect tonight. I will try in daylight.
+general	KK4	Can you assist with your engines?
+general	KL	I am obliged to stop towing temporarily.
+general	KL1	You should stop towing temporarily.
+general	KM	I can take you (or vessel indicated) in tow.
+general	KM1	Shall I take you in tow?
+general	KN	I cannot take you (or vessel indicated) in tow.
+general	KN1	I cannot take you (or vessel indicated) in tow but I will report you and ask for immediate assistance.
+general	KN2	I cannot take you (or vessel indicated) in tow but can take off persons.
+general	KO	You should endeavor to take vessel (name or identity signal) in tow.
+general	KO1	You should report whether you have taken vessel (name or identity signal) in tow.
+general	KO2	Can you take me (or vessel indicated) in tow?
+general	KP	You should tow me to the nearest port or anchorage (or place indicated).
+general	KP1	I will tow you to the nearest port or anchorage (or place indicated).
+general	KP2	I must get shelter or anchorage as soon as possible.
+general	KQ	Prepare to be taken in tow.
+general	KQ1	I am ready to be taken in tow.
+general	KQ2	Prepare to tow me (or vessel indicated).
+general	KQ3	I am ready to tow you.
+general	KQ4	Prepare to resume towing.
+general	KQ5	I am ready to resume towing.
+general	KR	All is ready for towing.
+general	KR1	I am commencing to tow.
+general	KR2	You should commence towing.
+general	KR3	Is all ready for towing?
+general	KS	You should send a line over.
+general	KS1	I have taken the line.
+general	KT	You should send me a towing hawser.
+general	KT1	I am sending towing hawser.
+general	KU	I cannot send towing hawser.
+general	KU1	I have no, or no other, hawser.
+general	KU2	I have no wire hawser.
+general	KU3	Have you a hawser?
+general	KV	I intend to use my towing hawser/cable.
+general	KV1	I intend to use your towing hawser/cable.
+general	KW	You should have towing hawser/cable ready.
+general	KW1	Towing hawser/cable is ready.
+general	KW2	You should have another hawser ready.
+general	KW3	You should have spare towing hawser/cable ready.
+general	KW4	Spare towing hawser/cable is ready.
+general	KW5	You should have wire hawser ready.
+general	KW6	Wire hawser is ready.
+general	KX	You should be ready to receive the towing hawser.
+general	KX1	I am ready to receive the towing hawser.
+general	KX2	You should come closer to receive towing hawser.
+general	KX3	I am coming closer to receive towing hawser.
+general	KX4	I have received towing hawser.
+general	KY	Length of tow is… (number) fathoms.
+general	KZ	You should shorten the towing hawser (or shorten distance between vessels).
+general	KZ1	I am shortening towing hawser (or I am shortening distance between vessels).
+general	KZ2	You should haul in the hawser.
+general	KZ3	I am hauling in the hawser.
+general	KZ4	You should haul in the slack.
+general	KZ5	I am hauling in the slack.
+general	LA	Towing hawser/cable has parted.
+general	LA1	Towing hawser/cable is in danger of parting.
+general	LA2	Towing hawser/cable is damaged.
+general	LA3	You should reinforce the hawsers.
+general	LA4	I am reinforcing the hawsers.
+general	LB	You should make towing hawser fast to your chain cable.
+general	LB1	Towing hawser is fast to chain cable.
+general	LB2	You should make towing hawser fast to wire.
+general	LB3	Towing hawser is fast to wire.
+general	LB4	My towing hawser is fast.
+general	LB5	Is your towing hawser fast?
+general	LC	You should make fast astern and steer me.
+general	LD	You should veer your hawser/cable… (number) fathoms.
+general	LE	I am about to veer my hawser/cable.
+general	LE1	I am veering my hawser/cable.
+general	LE2	I have veered my hawser/cable.
+general	LE3	I shall veer cable attached to hawser.
+general	LE4	How much cable should I veer?
+general	LF	You should stop veering your hawser/cable.
+general	LF1	I cannot veer any more hawser/cable.
+general	LG	You should prepare to cast off towing hawser(s).
+general	LG1	I am preparing to cast off towing hawser(s).
+general	LG2	I am ready to cast off towing hawser(s).
+general	LG3	You should cast off starboard towing hawser.
+general	LG4	I have cast off starboard towing hawser.
+general	LG5	You should cast off port towing hawser.
+general	LG6	I have cast off port towing hawser.
+general	LG7	You should cast off hawser(s).
+general	LG8	I must cast off towing hawser(s).
+general	LH	Maximum speed in tow is… (number) knots.
+general	LI	I am increasing speed.
+general	LI1	Increase speed.
+general	LJ	I am reducing speed.
+general	LJ1	Reduce speed.
+general	LK	Buoy (or beacon) has been established in lat… long…
+general	LL	Buoy (or beacon) in lat… long… has been removed.
+general	LM	Radiobeacon indicated is out of action.
+general	LN	Light (name follows) has been extinguished.
+general	LN1	All lights are out along this coast (or the coast of…).
+general	LO	I am not in my correct position (to be used by a lightvessel).
+general	LO1	Lightvessel (name follows) is out of position.
+general	LO2	Lightvessel (name follows) has been removed from her station.
+general	LP	There is not less than… (number) feet or meters of water over the bar.
+general	LQ	There will be… (number) feet or meters of water over the bar at time indicated.
+general	LR	Bar is not dangerous.
+general	LR1	What is the depth of water over the bar?
+general	LR2	Can I cross the bar?
+general	LS	Bar is dangerous.
+general	LT	Your bearing from me [or from… (name or identity signal)] is… (at time indicated).
+general	LU	The bearing of… (name or identity signal) from… (name or identity signal) is… (at time indicated).
+general	LV	Let me know my bearings from you. I will flash searchlight.
+general	LV1	What is my bearing from you [or from… (name or identity signal)]?
+general	LV2	What is the bearing of… (name or identity signal) from… (name or identity signal)?
+general	LW	I receive your transmission on bearing…
+general	LW1	Can you take bearings from my radio signals?
+general	LX	The canal is clear.
+general	LX1	The canal will be clear at time indicated.
+general	LX2	You can enter the canal at time indicated.
+general	LX3	Is the canal clear?
+general	LX4	When can I enter the canal?
+general	LY	The canal is not clear.
+general	LZ	The channel/fairway is navigable.
+general	LZ1	I intend to pass through the channel/fairway.
+general	LZ2	Is the channel/fairway navigable?
+general	LZ3	What is the state of the channel/fairway?
+general	LZ4	What is the least depth of water in the channel/fairway?
+general	MA	The least depth of water in the channel/fairway is… (number feet or meters).
+general	MB	You should keep in the center of the channel/fairway.
+general	MB1	You should keep on the starboard side of the channel/fairway.
+general	MB2	You should keep on the port side of the channel/fairway.
+general	MB3	You should leave the channel/fairway free.
+general	MC	There is an uncharted obstruction in the channel/fairway. You should proceed with caution.
+general	MC1	The channel/fairway is not navigable.
+general	MC2	The (—) lane of the traffic separation scheme is not navigable. (The direction of the traffic flow is to be indicated.)
+general	MD	My course is.…
+general	MD1	What is your course?
+general	ME	The course to place (name follows) is…
+general	ME1	What is the course to place (name follows)?
+general	MF	Course to reach me is…
+general	MF1	What is the course to reach you?
+general	MG	You should steer course…
+general	MG1	What course should I steer?
+general	MH	You should alter course to… (at time indicated).
+general	MI	I am altering course to…
+general	MJ	Derelict dangerous to navigation reported in lat… long… (or Complements Table 3, Chapter 2, Section 10, Page 104).
+general	MK	I have seen derelict (in lat… long… at time indicated).
+general	MK1	Have you seen derelict (or wreckage)?
+general	ML	Derelict is drifting near lat… long… (or bearing… from place indicated, distance…).
+general	ML1	Hull of derelict is awash.
+general	ML2	Hull of derelict is well out of the water.
+general	MM	There is a wreck in lat… long…
+general	MM1	Wreck is buoyed.
+general	MM2	Wreck is awash.
+general	MN	Wreck (in lat… long…) is not buoyed.
+general	MO	I have struck a shoal or submerged object (lat… long…).
+general	MP	I am in shallow water. Please direct me how to navigate.
+general	MQ	There is risk of contamination due to excessive release of radioactive material in this area (or in area around lat… long… ). Keep radio watch. Relay the message to vessels in your vicinity.
+general	MQ1	The radioactive material is airborne.
+general	MQ2	The radioactive material is waterborne.
+general	MR	There is no, or no more, risk of contamination due to excessive release of radioactive material in this area (or in area around lat… long…).
+general	MR1	Is there risk of contamination due to excessive release of radioactive material in this area (or in area around lat… long…)?
+general	MS	My vessel is a dangerous source of radiation.
+general	MS1	My vessel is a dangerous source of radiation; you may approach from my starboard side.
+general	MS2	My vessel is a dangerous source of radiation; you may approach from my port side.
+general	MS3	My vessel is a dangerous source of radiation; you may approach from forward.
+general	MS4	My vessel is a dangerous source of radiation; you may approach from aft.
+general	MT	My vessel is a dangerous source of radiation. You may approach from… (Complements Table 3, Chapter 2, Section 10, Page 104).
+general	MU	My vessel is a dangerous source of radiation. Do not approach within… (number) cables.
+general	MV	My vessel is releasing radioactive material and presents a hazard.
+general	MW	My vessel is releasing radioactive material and presents a hazard. Do not approach within… (number) cables.
+general	MX	The radioactive material is airborne. Do not approach from leeward.
+general	MY	It is dangerous to stop.
+general	MY1	It is dangerous to remain in present position.
+general	MY2	It is dangerous to proceed on present course.
+general	MY3	It is dangerous to proceed until weather permits.
+general	MY4	It is dangerous to alter course to starboard.
+general	MY5	It is dangerous to alter course to port.
+general	MY6	It is dangerous to approach close to my vessel.
+general	MY7	It is dangerous to let go an anchor or use bottom trawl.
+general	MY8	It is dangerous to jettison inflammable oil.
+general	MZ	Navigation is dangerous in the area around lat… long…
+general	MZ1	I consider you are carrying out a dangerous navigational practice and I intend to report you.
+general	NA	Navigation is closed.
+general	NA1	Navigation is possible only with tug assistance.
+general	NA2	Navigation is possible only with pilot assistance.
+general	NA3	Navigation is prohibited within 500m of this platform.
+general	NA4	Navigation is prohibited within 500m of the platform bearing (—) from me.
+general	NA5	You have been detected navigating within a 500m Safety Zone (about the platform bearing (—) from me) and will be reported.
+general	NA6	Anchors with buoys extend up to one mile from this vessel/rig. You should keep clear.
+general	NB	There is fishing gear in the direction you are heading (or in direction indicated—Complements Table 3, Chapter 2, Section 10, Page 104).
+general	NC	I am in distress and require immediate assistance.
+general	ND	Tsunami (phenomenal wave) is expected. You should take appropriate precautions.
+general	NE	You should proceed with great caution.
+general	NE1	You should proceed with great caution; the coast is dangerous.
+general	NE2	You should proceed with great caution; submarines are exercising in this area.
+general	NE3	You should proceed with great caution; there is a boom across.
+general	NE4	You should proceed with great caution; keep clear of firing range.
+general	NE5	You should proceed with great caution; hostile vessel sighted (in lat… long…).
+general	NE6	You should proceed with great caution; hostile submarine sighted (in lat… long…).
+general	NE7	You should proceed with great caution; hostile aircraft sighted (in lat… long…).
+general	NF1	You are running into danger; there is a radiation hazard.
+general	NG	You are in a dangerous position.
+general	NG1	You are in a dangerous position; there is a radiation hazard.
+general	NH	You are clear of all danger.
+general	NH1	Are you clear of all danger?
+general	NI	I have (or vessel indicated has) a list of… (number) degrees to starboard.
+general	NJ	I have (or vessel indicated has) a list of… (number) degrees to port.
+general	NK	There is not sufficient depth of water.
+general	NL	There is sufficient depth of water.
+general	NL1	Is there sufficient depth of water?
+general	NM	You should report the depth around your vessel.
+general	NN	I am in… (number feet or meters) of water.
+general	NO	Negative—“No” or “The significance of the previous group should be read in the negative”.
+general	NP	The depth of water at the bow is… (number feet or meters).
+general	NQ	The depth of water at the stern is… (number feet or meters).
+general	NR	The depth of water along the starboard side is… (number feet or meters).
+general	NS	The depth of water along the port side is… (number feet or meters).
+general	NT	What is your draft?
+general	NT1	What is your light draft?
+general	NT2	What is your ballast draft?
+general	NT3	What is your loaded draft?
+general	NT4	What is your summer draft?
+general	NT5	What is your winter draft?
+general	NT6	What is your maximum draft?
+general	NT7	What is your least draft?
+general	NT8	What is your draft forward?
+general	NT9	What is your draft aft?
+general	NU	My draft is… (number feet or meters).
+general	NV	My light draft is… (number feet or meters).
+general	NW	My ballast draft is… (number feet or meters).
+general	NX	My loaded draft is… (number feet or meters).
+general	NY	My summer draft is… (number feet or meters).
+general	NZ	My winter draft is… (number feet or meters).
+general	OA	My maximum draft is… (number feet or meters).
+general	OB	My least draft is… (number feet or meters).
+general	OC	My draft forward is… (number feet or meters).
+general	OD	My draft aft is… (number feet or meters).
+general	OE	Your draft must not exceed… (number feet or meters).
+general	OF	I could lighten to… (number feet or meters) draft.
+general	OG	To what draft could you lighten?
+general	OH	You should switch on your radar and keep radar watch.
+general	OH1	The restrictions on the use of radar are lifted.
+general	OH2	Does my radar cause interference?
+general	OI	I have no radar.
+general	OI1	Are you equipped with radar?
+general	OI2	Is your radar in operation?
+general	OJ	I have located you on my radar bearing… , distance… miles.
+general	OJ1	I cannot locate you on my radar.
+general	OJ2	You should alter your course, if possible, appreciably to starboard to facilitate location by radar.
+general	OJ3	You should alter your course, if possible, appreciably to port to facilitate location by radar.
+general	OJ4	Can you locate me by radar?
+general	OK	Acknowledging a correct repetition or “It is correct”.
+general	OL	Is radar pilotage being effected in this port (or port indicated)?
+general	OM	Bearing and distance by radar of vessel (or object) indicated, is bearing… , distance… miles.
+general	OM1	What is the bearing and distance by radar of vessel (or object) indicated?
+general	ON	I have an echo on my radar on bearing… , distance… miles.
+general	OO	My radio direction finder is inoperative.
+general	OP	I have requested… (name or identity signal) to send two dashes of ten seconds each or the carrier of his transmitter followed by his call sign.
+general	OP1	Will you request… (name or identity signal) to send two dashes of ten seconds each or the carrier of his transmitter followed by his call sign?
+general	OP2	Will you send two dashes of ten seconds each, or the carrier of your transmitter, followed by your call sign?
+general	OQ	I am calibrating radio direction finder or adjusting compasses.
+general	OR	I have struck a mine.
+general	OS	There is danger from mines in this area (or area indicated).
+general	OS1	You should keep a lookout for mines.
+general	OS2	You are out of the dangerous zone.
+general	OS3	Am I out of the dangerous zone?
+general	OS4	Are you out of the dangerous zone?
+general	OS5	Is there any danger from mines in this area (or area indicated)?
+general	OT	Mine has been sighted in lat… long… (or in direction indicated—Complements Table 3, Chapter 2, Section 10, Page 104).
+general	OU	Mine(s) has (have) been reported in the vicinity (or in approximate position lat… , long…).
+general	OV	Mine(s) is (are) believed to be bearing… from me, distance… miles.
+general	OW	There is a minefield ahead of you. You should stop your vessel and wait for instructions.
+general	OW1	There is a minefield along the coast. You should not approach too close.
+general	OX	The approximate direction of the minefield is bearing… from me.
+general	OY	Port is mined.
+general	OY1	Entrance is mined.
+general	OY2	Fairway is mined.
+general	OY3	Are there mines in the port entrance or fairway?
+general	OZ	The width of the swept channel is… (number feet or meters).
+general	PA	I will indicate the swept channel. You should follow in my wake.
+general	PA1	You should keep carefully to the swept channel.
+general	PA2	The swept channel is marked by buoys.
+general	PA3	I do not see the buoys marking the swept channel.
+general	PA4	Do you know the swept channel?
+general	PB	You should keep clear of me; I am engaged in minesweeping operations.
+general	PB1	You should keep clear of me; I am exploding a floating mine.
+general	PC	I have destroyed the drifting mine(s).
+general	PC1	I cannot destroy the drifting mine(s).
+general	PD	Your navigation light(s) is (are) not visible.
+general	PD1	My navigation lights are not functioning.
+general	PE	You should extinguish all the lights except the navigation lights.
+general	PG	I do not see any light.
+general	PG1	You should hoist a light.
+general	PG2	I am dazzled by your searchlight. Extinguish it or lift it.
+general	PH	You should steer as indicated.
+general	PH1	You should steer towards me.
+general	PH2	I am steering towards you.
+general	PH3	You should steer more to starboard.
+general	PH4	I am steering more to starboard.
+general	PH5	You should steer more to port.
+general	PH6	I am steering more to port.
+general	PI	You should maintain your present course.
+general	PI1	I am maintaining my present course.
+general	PI2	Shall I maintain my present course?
+general	PJ	I cannot maintain my present course.
+general	PK	I cannot steer without assistance.
+general	PL	You should steer directly for the buoy (or object indicated).
+general	PL1	You should keep buoy (or object indicated) on your starboard side.
+general	PL2	You should keep buoy (or object indicated) on your port side.
+general	PL3	You can pass the buoy (or object indicated) on either side.
+general	PM	You should follow in my wake (or wake of vessel indicated).
+general	PM1	You should go ahead and lead the course.
+general	PN	You should keep to leeward of me (or vessel indicated).
+general	PN1	You should keep to windward of me (or vessel indicated).
+general	PN2	You should keep on my starboard side (or starboard side of vessel indicated).
+general	PN3	You should keep on my port side (or port side of vessel indicated).
+general	PO	You should pass ahead of me (or vessel indicated).
+general	PO1	I will pass ahead of you (or vessel indicated).
+general	PO2	You should pass astern of me (or vessel indicated).
+general	PO3	I will pass astern of you (or vessel indicated).
+general	PO4	You should pass to leeward of me (or vessel indicated).
+general	PO5	I will pass to leeward of you (or vessel indicated).
+general	PO6	You should pass to windward of me (or vessel indicated).
+general	PO7	I will pass to windward of you (or vessel indicated).
+general	PO8	You should come under my stern.
+general	PP	Keep well clear of me.
+general	PP1	Do not overtake me.
+general	PP2	Do not pass ahead of me.
+general	PP3	Do not pass astern of me.
+general	PP4	Do not pass on my starboard side.
+general	PP5	Do not pass on my port side.
+general	PP6	Do not pass too close to me.
+general	PP7	You should give way to me.
+general	PQ	You should keep closer in to the coast.
+general	PQ1	You should keep further away from the coast.
+general	PQ2	You should follow the coast at a safe distance.
+general	PQ3	How far out from the coast?
+general	PR	You should keep closer to me (or vessel indicated).
+general	PR1	You should come as near as possible.
+general	PR2	You should keep within visual signal distance from me (or vessel indicated).
+general	PR3	You should come within hailing distance from me (or vessel indicated).
+general	PS	You should not come any closer.
+general	PS1	You should keep away from me (or vessel indicated).
+general	PT	What is the state of the tide?
+general	PT1	The tide is rising.
+general	PT2	The tide is falling.
+general	PT3	The tide is slack.
+general	PU	The tide begins to rise at time indicated.
+general	PU1	When does the tide begin to rise?
+general	PV	The tide begins to fall at time indicated.
+general	PV1	When does the tide begin to fall?
+general	PW	What is the rise and fall of the tide?
+general	PW1	What is the set and drift of the tide?
+general	PW2	What is the depth at high and low water here (or in place indicated)?
+general	PX	The rise and fall of the tide is… (number feet or meters).
+general	PY	The set of the tide is… degrees.
+general	PZ	The drift of the tide is… knots.
+general	QA	The depth at high water here (or in place indicated) is… (number feet or meters).
+general	QB	The depth at low water here (or in place indicated) is… (number feet or meters).
+general	QC	You should wait until high water.
+general	QC1	You should wait until low water.
+general	QD	I am going ahead.
+general	QD1	My engines are going ahead.
+general	QD2	I will keep going ahead.
+general	QD3	I will go ahead.
+general	QD4	I will go ahead dead slow.
+general	QE	I have headway.
+general	QF	I cannot go ahead.
+general	QG	You should go ahead.
+general	QG1	You should go slow ahead.
+general	QG2	You should go full speed ahead.
+general	QG3	You should keep going ahead.
+general	QG4	You should keep your engines going ahead.
+general	QH	You should not go ahead any more.
+general	QI	I am going astern.
+general	QI2	I will keep going astern.
+general	QI3	I will go astern.
+general	QI4	I will go astern dead slow.
+general	QJ	I have sternway.
+general	QK	I cannot go astern.
+general	QL	You should go astern.
+general	QL1	You should go slow astern.
+general	QL2	You should go full speed astern.
+general	QL3	You should keep going astern.
+general	QL4	You should keep your engines going astern.
+general	QM	You should not go astern any more.
+general	QN	You should come alongside my starboard side.
+general	QN1	You should come alongside my port side.
+general	QN2	You should drop an anchor before coming alongside.
+general	QO	You should not come alongside.
+general	QP	I will come alongside.
+general	QP1	I will try to come alongside.
+general	QQ	I require health clearance. (See Pratique Messages in Chapter 2, Section 9, Page 103.)
+general	QR	I cannot come alongside.
+general	QR1	Can I come alongside?
+general	QS	You should anchor at time indicated.
+general	QS1	You should anchor (position to be indicated if necessary).
+general	QS2	You should anchor to await tug.
+general	QS3	You should anchor with both anchors.
+general	QS4	You should anchor as convenient.
+general	QS5	Are you going to anchor?
+general	QT	You should not anchor. You are going to foul my anchor.
+general	QU	Anchoring is prohibited.
+general	QV	I am anchoring in position indicated.
+general	QV1	I have anchored with both anchors.
+general	QW	I shall not anchor.
+general	QW1	I cannot anchor.
+general	QX	I request permission to anchor.
+general	QX1	You have permission to anchor.
+general	QY	I wish to anchor at once.
+general	QY1	Where shall I anchor?
+general	QZ	You should have your anchors ready for letting go.
+general	QZ1	You should let go another anchor.
+general	RA	My anchor is foul.
+general	RA1	I have picked up telegraph cable with my anchor.
+general	RB1	You appear to be dragging your anchor.
+general	RB2	Where you have anchored (or intend to anchor) you are likely to drag.
+general	RC	I am (or vessel indicated is) breaking adrift.
+general	RC1	I have broken adrift.
+general	RD	You should weigh (cut or slip) anchor immediately.
+general	RD1	You should weigh anchor at time indicated.
+general	RD2	I am unable to weigh my anchor.
+general	RE	You should change your anchorage/berth. It is not safe.
+general	RF	Will you lead me into a safe anchorage?
+general	RG	You should send a boat to where I am to anchor or moor.
+general	RG1	At what time shall I come into anchorage?
+general	RH	There is no good holding ground in my area (or around lat… long…).
+general	RI	There is good holding ground in my area (or around lat… long…).
+general	RI1	Is there good holding ground in your area (or around lat… long…)?
+general	RJ	You should keep your engines ready.
+general	RJ1	You should have your engines ready as quickly as possible.
+general	RJ2	You should report when your engines are ready.
+general	RJ3	You should leave when your engines are ready.
+general	RJ4	At what time will your engines be ready?
+general	RK	My engines will be ready at time indicated.
+general	RK1	My engines are ready.
+general	RL	You should stop your engines immediately.
+general	RL1	You should stop your engines.
+general	RM	My engines are stopped.
+general	RM1	I am stopping my engines.
+general	RM2	I am obliged to stop my engines.
+general	RN	My engines are out of action.
+general	RO	Propeller shaft is broken.
+general	RO1	My propeller is fouled by hawser or rope.
+general	RO2	I have lost my propeller.
+general	RP	Landing here is highly dangerous.
+general	RP1	Landing here is highly dangerous. A more favorable location for landing is at position indicated.
+general	RR	This is the best place to land.
+general	RR1	Lights will be shown or flag waved at the best landing place.
+general	RS	No one is allowed on board.
+general	RT1	What maneuvers do you intend to carry out?
+general	RU1	I am carrying out maneuvering trials.
+general	RV	You should proceed (to place indicated if necessary).
+general	RV1	You should proceed to destination.
+general	RV2	You should proceed into port.
+general	RV3	You should proceed to sea.
+general	RW	You should proceed to anchorage in position indicated (lat… long…).
+general	RX	You should proceed at time indicated.
+general	RY	You should proceed at slow speed when passing me (or vessels making this signal).
+general	RZ	You should not proceed (to place indicated if necessary).
+general	RZ1	You should not proceed out of harbor/anchorage.
+general	SA	I can proceed at time indicated.
+general	SB	I am proceeding to the position of accident.
+general	SC	I am underway.
+general	SC1	I am ready to get underway.
+general	SC2	I shall get underway as soon as the weather permits.
+general	SD	I am not ready to get underway.
+general	SF	Are you (or vessel indicated) underway?
+general	SF1	Are you ready to get underway?
+general	SF2	At what time will you be underway?
+general	SG	My present speed is… (number) knots.
+general	SJ	My maximum speed is… (number) knots.
+general	SL	What is your present speed?
+general	SL1	What is your maximum speed?
+general	SM	I am undergoing speed trials.
+general	SN	You should stop immediately. Do not scuttle. Do not lower boats. Do not use the wireless. If you disobey I shall open fire on you.
+general	SO1	You should stop. Head offshore.
+general	SO2	You should remain where you are.
+general	SP	Take the way off your vessel.
+general	SQ	You should stop or heave to.
+general	SQ1	You should stop or heave to, otherwise I shall open fire on you.
+general	SQ2	You should stop or heave to; I am going to send a boat.
+general	SQ3	You should stop or heave to; I am going to board you.
+general	ST	What is your cargo?
+general	SU	My cargo is agricultural products.
+general	SU1	My cargo is coal.
+general	SU2	My cargo is dairy products.
+general	SU3	My cargo is fruit products.
+general	SU4	My cargo is heavy equipment/machinery.
+general	SU5	My cargo is livestock.
+general	SU6	My cargo is lumber.
+general	SU7	My cargo is oil/petroleum products.
+general	SU8	I have a general cargo.
+general	SV	I am not seaworthy due to shifting of cargo or ballast.
+general	SX	You should not discharge oil or oily mixture.
+general	SY	The discharge of oil or oily mixture in this area is prohibited within… (number) miles from the nearest land.
+general	SZ	Total number of persons on board is…
+general	TA	I have left… (number) men on board.
+general	TB	… (number) persons have died.
+general	TC	… (number) persons are sick.
+general	TD	I am a fish catch carrier boat.
+general	TD1	I am a mother ship for fishing vessel(s).
+general	TD2	Are you a fishing vessel?
+general	TE	I am bottom trawling.
+general	TE1	I am trawling with a floating trawl.
+general	TE2	I am long-line fishing.
+general	TE3	I am fishing with towing lines.
+general	TE4	I am engaged in two-boat fishing operation.
+general	TE5	I am drifting on my nets.
+general	TE6	In what type of fishing are you engaged?
+general	TF	I am shooting purse seine.
+general	TF1	I am shooting drift nets.
+general	TF2	I am shooting seine net.
+general	TF3	I am shooting trawl.
+general	TF4	I am shooting long lines.
+general	TG	I am hauling purse seine.
+general	TG1	I am hauling drift nets.
+general	TG2	I am hauling seine net.
+general	TG3	I am hauling trawl.
+general	TG4	I am hauling long lines.
+general	TH	You should navigate with caution. Small fishing boats are within… (number) miles of me.
+general	TI	You should navigate with caution. You are drifting towards my set of nets.
+general	TJ	You should navigate with caution. There are nets with a buoy in this area.
+general	TK	Is there fishing gear set up on my course?
+general	TL	My gear is close to the surface in a direction… (Complements Table 3, Chapter 2, Section 10, Page 104) for a distance of… miles.
+general	TM	My gear is well below the surface in a direction… (Complements Table 3, Chapter 2, Section 10, Page 104) for a distance of… miles.
+general	TN	In what direction, distance, and depth does your fishing gear extend?
+general	TO	I have a mine in my sweep (or net).
+general	TP	Fishing gear has fouled my propeller.
+general	TQ	You have caught my fishing gear.
+general	TQ1	It is necessary to haul in fishing gear for disentangling.
+general	TQ2	I am clearing the fishing gear.
+general	TQ3	You should take measures to recover the fishing gear.
+general	TS	You should take the following action with your warps:
+general	TS1	Veer the port (stern) warp.
+general	TS2	Veer the starboard (fore) warp.
+general	TS3	Veer both warps.
+general	TS4	Stop veering.
+general	TS5	Haul the port (stern) warp.
+general	TS6	Haul the starboard (fore) warp.
+general	TS7	Haul both warps.
+general	TS8	Stop hauling.
+general	TS9	You may haul your warps; the trawl is clear.
+general	TU	I have to cut the warps. The trawls are entangled.
+general	TU1	Give me your warp. I shall transfer your fishing gear on it.
+general	TU2	Your warps are under mine.
+general	TU3	Both my warps have parted.
+general	TU4	My starboard (fore) warp has parted.
+general	TU5	My port (stern) warp has parted.
+general	TV	Fishing in this area is prohibited.
+general	TV1	Trawling in this area is dangerous because there is an obstruction.
+general	TW	Attention. You are in the vicinity of prohibited fishery limits.
+general	TX	A fishery protection (or fishery assistance) vessel is in lat… long…
+general	TY	I request assistance from fishery protection (or fishery assistance) vessel.
+general	TZ	Can you offer assistance? (Complements Table 2, Chapter 2, Section 10, Page 104).
+general	UA	Pilot will arrive at time indicated.
+general	UB	You should heave to or anchor until pilot arrives.
+general	UC	Is a pilot available in this place (or place indicated)?
+general	UE	Where can I get a pilot (for destination indicated if necessary)?
+general	UF	You should follow pilot boat (or vessel indicated).
+general	UG	You should steer in my wake.
+general	UH	Can you lead me into port?
+general	UI	Sea is too rough; pilot boat cannot get off to you.
+general	UJ	Make a starboard lee for the pilot boat.
+general	UJ1	Make a port lee for the pilot boat.
+general	UK	Pilot boat is most likely on bearing… from you.
+general	UK1	Have you seen the pilot boat?
+general	UL	All vessels should proceed to sea as soon as possible owing to danger in port.
+general	UM	The harbor (or port indicated) is closed to traffic.
+general	UN	You may enter the harbor immediately (or at time indicated).
+general	UN1	May I enter harbor?
+general	UN2	May I leave harbor?
+general	UO	You must not enter harbor.
+general	UP	Permission to enter harbor is urgently requested. I have an emergency case.
+general	UQ	You should wait outside the harbor (or river mouth).
+general	UQ1	You should wait outside the harbor until daylight.
+general	UR	My estimated time of arrival (at place indicated) is (time indicated).
+general	UR1	What is your estimated time of arrival (at place indicated)?
+general	US	Nothing can be done until time indicated.
+general	US1	Nothing can be done until daylight.
+general	US2	Nothing can be done until tide has risen.
+general	US3	Nothing can be done until visibility improves.
+general	US4	Nothing can be done until weather moderates.
+general	US5	Nothing can be done until draft is lightened.
+general	US6	Nothing can be done until tugs have arrived.
+general	UT	Where are you bound for?
+general	UT1	Where are you coming from?
+general	UU	I am bound for…
+general	UV	I am coming from…
+general	UV1	I am conducting innocent passage in the territorial sea.
+general	UV2	Your course leads into an area of the territorial sea in which the right of innocent passage is temporarily suspended.
+general	UV3	You should leave the area of the territorial sea in which the right of innocent passage is temporarily suspended.
+general	UV4	You are violating the conditions of innocent passage through the territorial sea (as indicated in the table of complements below). Request you comply with the conditions of innocent passage through the territorial sea.
+general	UV5	I am not violating the conditions of innocent passage through the territorial sea (as indicated in the table of complements below).
+general	UV6	I have ceased violating the conditions of innocent passage through the territorial sea (as indicated in the table of complements below).
+general	UV7	Having disregarded our request for compliance with the conditions of innocent passage through the territorial sea, you are required to leave the territorial sea immediately.
+general	UV8	I am conducting transit passage through an international Strait.
+general	UV9	I am exercising freedom of navigation.
+general	UW	I wish you a pleasant voyage.
+general	UW1	Thank you very much for your cooperation. I wish you a pleasant voyage.
+general	UW2	Welcome!
+general	UW3	Welcome Home!
+general	UX	No information available.
+general	UY	I am carrying out exercises. Please keep clear of me.
+general	UZ	I have bunkers for… (number) hours.
+general	VB	Have you sufficient bunkers to reach port?
+general	VC	Where is the nearest place at which fuel oil is available?
+general	VC1	Where is the nearest place at which diesel oil is available?
+general	VC2	Where is the nearest place at which coal is available?
+general	VD	Bunkers are available at place indicated (or lat… long…).
+general	VE	I am fumigating my vessel.
+general	VF	You should hoist your identity signal.
+general	VG	The coverage of low clouds is… (number of octants or eighths of sky covered).
+general	VH	The estimated height of base of low clouds in hundreds of meters is…
+general	VI	What is the coverage of low clouds in octants (eighths of sky covered)?
+general	VI1	What is the estimated height of base of low clouds in hundreds of meters?
+general	VJ	Gale (wind force Beaufort 8-9) is expected from direction indicated (Complements Table 3, Chapter 2, Section 10, Page 104).
+general	VK	Storm (wind force Beaufort 10 or above) is expected from direction indicated (Complements Table 3, Chapter 2, Section 10, Page 104).
+general	VL	Tropical storm (cyclone, hurricane, typhoon) is approaching. You should take appropriate precautions.
+general	VM	Tropical storm is centered at… (time indicated) in lat… long… on course… , speed… knots.
+general	VN	Have you latest information of the tropical storm (near lat… long… if necessary)?
+general	VO	Have you encountered ice?
+general	VP	What is the character of ice, its development, and the effects on navigation?
+general	VQ	Character of ice:
+general	VQ0	No ice.
+general	VQ1	New ice (ice crystals, slush or sludge, pancake ice or ice rind).
+general	VQ2	Young fast ice (5-15 cms thick or rotten fast ice).
+general	VQ3	Open drift ice (not more than 5/8 of the water surface is covered by ice floes).
+general	VQ4	A compressed accumulation of sludge (a compressed mass of sludge or pancake ice, the ice cannot spread).
+general	VQ5	Winter fast ice (more than 15 cms in thickness).
+general	VQ6	Close drift ice (the area is covered by ice floes to a greater extent than 5/8).
+general	VQ7	Very close drift ice on open sea.
+general	VQ8	Pressure ice or big, vast, heavy ice floes.
+general	VQ9	Shore lead along the coast.
+general	VR	Ice development:
+general	VR0	No change.
+general	VR1	Ice situation has improved.
+general	VR2	Ice situation has deteriorated.
+general	VR3	Ice has been broken up.
+general	VR4	Ice has opened or drifted away.
+general	VR5	New ice has been formed and/or the thickness of the ice has increased.
+general	VR6	Ice has been frozen together.
+general	VR7	Ice has drifted into the area or has been squeezed together.
+general	VR8	Warning of pressure ridges.
+general	VR9	Warning of hummocking or ice screwing.
+general	VS	Effects of the ice on navigation:
+general	VS0	Unobstructed.
+general	VS1	Unobstructed for power-driven vessels built of iron or steel, dangerous for wooden vessels without ice protection.
+general	VS2	Difficult for low-powered vessels without the assistance of an icebreaker, dangerous for vessels of weak construction.
+general	VS3	Possible without icebreaker only for high-powered vessels of strong construction.
+general	VS4	Icebreaker assistance available in case of need.
+general	VS5	Proceed in channel without the assistance of icebreaker.
+general	VS6	Possible only with the assistance of an icebreaker.
+general	VS7	Icebreaker can give assistance only to ships strengthened for navigation in ice.
+general	VS8	Temporarily closed for navigation.
+general	VS9	Navigation has ceased.
+general	VT	Danger of ice accretion on superstructure (for example, black frost).
+general	VT1	I am experiencing heavy icing on superstructure.
+general	VU	I have seen icefield in lat… long…
+general	VV	Ice patrol ship is not on station.
+general	VV1	Ice patrol ship is on station.
+general	VW	I have seen icebergs in lat… long…
+general	VX	I have encountered one or more icebergs or growlers (with or without position and time).
+general	VY	One or more icebergs or growlers have been reported (with or without position and time).
+general	VZ	Navigation is dangerous in the area around lat… long… owing to iceberg(s).
+general	VZ1	Navigation is dangerous in the area around lat… long… owing to floating ice.
+general	VZ2	Navigation is dangerous in the area around lat… long… owing to pack ice.
+general	WA	Repeat word or group after…
+general	WB	Repeat word or group before…
+general	WC	I am (or vessel indicated is) fast on ice and require(s) icebreaker assistance.
+general	WC1	Icebreaker is being sent to your assistance.
+general	WD	Icebreaker is not available.
+general	WD1	Icebreaker cannot render assistance at present.
+general	WE	Navigation channel is being kept open by icebreaker.
+general	WF	I can give icebreaker support only up to lat… long…
+general	WG	Open channel or open area is in the direction in which aircraft is flying.
+general	WH	I can only assist if you will make all efforts to follow.
+general	WI	At what time will you follow at full speed?
+general	WJ	The convoy will start at time indicated from here (or from lat… long…).
+general	WK	You (or vessel indicated) will be number… in convoy.
+general	WL	Icebreaker is stopping work during darkness.
+general	WM	Icebreaker support is now commencing. Use special icebreaker support signals and keep continuous watch for sound, visual, or radiotelephony signals.
+general	WN	Icebreaker is stopping work for… (number) hours or until more favorable conditions arise.
+general	WO	Icebreaker support is finished. Proceed to your destination.
+general	WP	Barometer is steady.
+general	WP1	Barometer is falling rapidly.
+general	WP2	Barometer is rising rapidly.
+general	WQ	The barometer has fallen… (number) millibars during the past three hours.
+general	WR	The barometer has risen… (number) millibars during the past three hours.
+general	WS	Corrected atmospheric pressure at sea level is… (number) millibars.
+general	WS1	State corrected atmospheric pressure at sea level in millibars.
+general	WT	Very deep depression is approaching from direction indicated (Complements Table 3, Chapter 2, Section 10, Page 104).
+general	WU	There are indications of an intense depression forming in lat… long…
+general	WV	The air temperature is sub-zero (centigrade).
+general	WV1	The air temperature is expected to be sub-zero (centigrade).
+general	WW	What are the sea conditions in your area (or around lat… long…)?
+general	WX	The true direction of the sea in tens of degrees is… (number following indicates tens of degrees).
+general	WY	The state of the sea is… (Complements 0-9 corresponding to the following table which measures wave height):\n0 Calm (glassy) 0m 0 ft\n1 Calm (rippled) 0-0.1m 0-1/3 ft\n2 Smooth (wavelets) 0.1-0.5m 1/3-1 2/3 ft\n3 Slight 0.5-1.2 m 1 2/3-4 ft\n4 Moderate 1.25-2.5m 4-8 ft\n5 Rough 2.5-4m 8-13 ft\n6 Very rough 4-6m 13-20 ft\n7 High 6-9m 20-30 ft\n8 Very high 9-14m 30-45 ft\n9 Phenomenal over 14m over 45 ft
+general	WZ	What are the forecast sea conditions in my area (or area around lat… long…)?
+general	XA	The true direction of the sea in tens of degrees is expected to be… (number following indicates tens of degrees).
+general	XB	The state of the sea is expected to be… (Complements 0-9 as in the table above).
+general	XC	What are the swell conditions in your area (or area around lat… long…)?
+general	XD	The true direction of the swell in tens of degrees is… (number following indicates tens of degrees).
+general	XE	The state of the swell is… (Complements 0-9 corresponding to the following table):\n0 No swell\n1 short or middle weak—approximate height <2 m (6 ft.)\n2 Long\n3 Short\n4 Middle moderate—approximate height 2-4 m (6-12 ft.)\n5 Long\n6 Short\n7 Middle high—approximate height > 4 m (12 ft.)\n8 Long\n9 Confused
+general	XF	What are the forecast swell conditions in my area (or area around lat… long…)?
+general	XG	The true direction of the swell in tens of degrees is expected to be… (number following indicates tens of degrees).
+general	XH	The state of the swell is expected to be… (Complements 0-9 as in the table above).
+general	XI	Indicate visibility.
+general	XJ	Visibility is… (number) tenths of nautical miles.
+general	XK	Visibility is variable between… and… (maximum and minimum in tenths of nautical miles).
+general	XL	Visibility is decreasing.
+general	XL1	Visibility is increasing.
+general	XL2	Visibility is variable.
+general	XM	What is the forecast visibility in my area (or area around lat… long…)?
+general	XN	Visibility is expected to be… (number) tenths of nautical miles.
+general	XO	Visibility is expected to decrease.
+general	XO1	Visibility is expected to increase.
+general	XO2	Visibility is expected to be variable.
+general	XP	I am (or vessel indicated is) stopped in thick fog.
+general	XP1	I am entering zone of restricted visibility.
+general	XQ	What weather are you experiencing?
+general	XR	Weather is good.
+general	XR1	Weather is bad.
+general	XR2	Weather is moderating.
+general	XR3	Weather is deteriorating.
+general	XS	Weather report is not available.
+general	XT	Weather expected is bad.
+general	XT1	Weather expected is good.
+general	XT2	No change is expected in the weather.
+general	XT3	What weather is expected?
+general	XU	You should wait until the weather moderates.
+general	XU1	I will wait until the weather moderates.
+general	XV	Please give weather forecast for my area (or area around lat… long…) in *MAFOR Code.
+general	XW	What is the true direction and force of wind in your area (or area around lat… long…)?
+general	XX	True direction of wind is… (Complements Table 3, Chapter 2, Section 10, Page 104).
+general	XY	Wind force is Beaufort Scale… (numerals 0-12).
+general	XZ	What is the wind doing?
+general	XZ1	The wind is backing.
+general	XZ2	The wind is veering.
+general	XZ3	The wind is increasing.
+general	XZ4	The wind is squally.
+general	XZ5	The wind is steady in force.
+general	XZ6	The wind is moderating.
+general	YA	What wind direction and force is expected in my area (or area around lat… long…)?
+general	YB	True direction of wind is expected to be… (Complements Table 3, Chapter 2, Section 10, Page 104).
+general	YC	Wind force expected is Beaufort Scale… (numerals 0-12).
+general	YD	What is the wind expected to do?
+general	YD1	The wind is expected to back.
+general	YD2	The wind is expected to veer.
+general	YD3	The wind is expected to increase.
+general	YD4	The wind is expected to become squally.
+general	YD5	The wind is expected to remain steady in force.
+general	YD6	The wind is expected to moderate.
+general	YG	You appear not to be complying with the traffic separation scheme.
+general	YH	I have received the following from… (name or identity signal of vessel or station).
+general	YI	I have received the safety signal sent by… (name or identity signal).
+general	YJ	Have you received the safety signal sent by… (name or identity signal)?
+general	YK	I am unable to answer your question.
+general	YL	I will call you again at… hours (on… kHz or MHz).
+general	YM	Who is calling me?
+general	YN	Cancel my last signal/message.
+general	YO	I am going to communicate by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	YP	I wish to communicate with vessel or coast station (identity signal) by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	YQ	I wish to communicate by… (Complements Table 1, Chapter 2, Section 10, Page 104) with vessel bearing… from me.
+general	YR	Can you communicate by… (Complements Table 1, Chapter 2, Section 10, Page 104)?
+general	YS	I am unable to communicate… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	YT	I cannot read your… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	YV1	The groups which follow are from the local code.
+general	YW	I wish to communicate by radiotelegraphy on frequency indicated.
+general	YX	I wish to communicate by radiotelephony on frequency indicated.
+general	YY	I wish to communicate by VHF radiotelephony on channel indicated.
+general	YZ	The words which follow are in plain language.
+general	ZA	I wish to communicate with you in… (language indicated by following complements).
+general	ZA0	Dutch
+general	ZA1	English
+general	ZA2	French
+general	ZA3	German
+general	ZA4	Greek
+general	ZA5	Italian
+general	ZA6	Japanese
+general	ZA7	Norwegian
+general	ZA8	Russian
+general	ZA9	Spanish
+general	ZB	I can communicate with you in language indicated (complements as above).
+general	ZC	Can you communicate with me in language indicated (complements as above)?
+general	ZD	Please communicate the following to all shipping in the vicinity.
+general	ZD1	Please report me to Coast Guard New York.
+general	ZD2	Please report me to Lloyd’s London.
+general	ZD3	Please report me to Minmorflot Moscow.
+general	ZD4	Please report me to MSA Tokyo.
+general	ZE	You should come within visual signal distance.
+general	ZF	I wish to exercise signals with you by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	ZG	It is not convenient to exercise signals.
+general	ZH	Exercise had been completed.
+general	ZI	I can receive but not transmit by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	ZJ	I can transmit but not receive by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	ZK	I cannot distinguish your signal. Please repeat it by… (Complements Table 1, Chapter 2, Section 10, Page 104).
+general	ZL	Your signal has been received but not understood.
+general	ZM	You should send (or speak) more slowly.
+general	ZM1	Shall I send (or speak) more slowly?
+general	ZN	You should send each word or group twice.
+general	ZO	You should stop sending.
+general	ZO1	Shall I stop sending?
+general	ZP	My last signal was incorrect. I will repeat it correctly.
+general	ZQ	Your signal appears incorrectly coded. You should check and repeat the whole.
+general	ZR	Repeat the signal now being made to me by vessel (or coast station)… (name or identity signal).
+general	ZT	My Maritime Declaration of Health has negative answers to the six Health Questions.
+general	ZU	My Maritime Declaration of Health has a positive answer to Health Question(s)… (Health Questions are indicated by complements 1-6).
+general	ZV	I believe I have been in an infected area during the last thirty days.
+general	ZW	I require Port Medical Officer.
+general	ZW1	Port Medical Officer will be available at (time indicated).
+general	ZX	You should make the appropriate pratique signal.
+general	ZY	You have pratique.
+general	ZZ	You should proceed to anchorage for health clearance (at place indicated).
+general	ZZ1	Where is the anchorage for health clearance?
+medical	MAA	I request urgent medical advice.
+medical	MAB	I request you to make rendezvous in position indicated.
+medical	MAC	I request you to arrange hospital admission.
+medical	MAD	I am… (indicate number) hours from the nearest port.
+medical	MAE	I am converging on nearest port.
+medical	MAF	I am moving away from nearest port.
+medical	MAJ	I have a male aged… (number) years.
+medical	MAK	I have a female aged… (number) years.
+medical	MAL	I have a female… (number) months pregnant.
+medical	MAM	Patient has been ill for… (number) days.
+medical	MAN	Patient has been ill for… (number) hours.
+medical	MAO	General condition of the patient is good.
+medical	MAP	General condition of the patient is serious.
+medical	MAQ	General condition of the patient is unchanged.
+medical	MAR	General condition of the patient has worsened.
+medical	MAS	Patient has been given… (Table M-3 in Chapter 3, Section 4, Pages 134 and 135) with effect.
+medical	MAT	Patient has been given… (Table M-3 in Chapter 3, Section 4, Pages 134 and 135) without effect.
+medical	MAU	Patient has received treatment by medicaments in last… (indicate number) hours.
+medical	MBA	Patient has suffered from… (Table M-2 in Chapter 3, Section 4, Page 133).
+medical	MBB	Patient has had previous operation… (Table M-2 in Chapter 3, Section 4, Page 133).
+medical	MBC	Patient has had no serious previous illness.
+medical	MBD	Patient has had no relevant previous injury.
+medical	MBE	The whole body is affected.
+medical	MBF	The part of the body affected is… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MBG	The part of the body affected is right… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MBH	The part of the body affected is left… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MBP	Onset was sudden.
+medical	MBQ	Onset was gradual.
+medical	MBR	Temperature taken in mouth is… (number).
+medical	MBS	Temperature taken in rectum is… (number).
+medical	MBT	Temperature in the morning is… (number).
+medical	MBU	Temperature in the evening is… (number).
+medical	MBV	Temperature is rising.
+medical	MBW	Temperature is falling.
+medical	MBX	The pulse rate per minute is… (number).
+medical	MBY	The pulse rate is irregular.
+medical	MBZ	The pulse rate is rising.
+medical	MCA	The pulse rate is falling.
+medical	MCB	The pulse is weak.
+medical	MCC	The pulse is too weak to count.
+medical	MCD	The pulse is too rapid to count.
+medical	MCE	The rate of breathing per minute is… (number) (in and out being counted as one breath).
+medical	MCF	The breathing is weak.
+medical	MCG	The breathing is wheezing.
+medical	MCH	The breathing is regular.
+medical	MCI	The breathing is irregular.
+medical	MCJ	The breathing is strenuous (noisy).
+medical	MCL	Patient is sweating.
+medical	MCM	Patient has fits of shivering (chills).
+medical	MCN	Patient has night sweats.
+medical	MCO	Patient’s skin is hot and dry.
+medical	MCP	Patient is cold and clammy.
+medical	MCR	Patient is conscious.
+medical	MCT	Patient is semiconscious but can be roused.
+medical	MCU	Patient is unconscious.
+medical	MCV	Patient found unconscious.
+medical	MCW	Patient appears to be in a state of shock.
+medical	MCX	Patient is delirious.
+medical	MCY	Patient has mental symptoms.
+medical	MCZ	Patient is paralyzed… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MDC	Patient is restless.
+medical	MDD	Patient is unable to sleep.
+medical	MDF	Patient is in pain… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MDG	Pain is a dull ache.
+medical	MDJ	Pain is slight.
+medical	MDL	Pain is severe.
+medical	MDM	Pain is intermittent.
+medical	MDN	Pain is continuous.
+medical	MDO	Pain is increased by hand pressure.
+medical	MDP	Pain radiates to… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MDQ	Pain is increased on breathing.
+medical	MDR	Pain is increased by action of bowels.
+medical	MDT	Pain is increased on passing water.
+medical	MDU	Pain occurs after taking food.
+medical	MDV	Pain is relieved by taking food.
+medical	MDW	Pain has no relation to taking food.
+medical	MDX	Pain is relieved by heat.
+medical	MDY	Pain has ceased.
+medical	MED	Cough is present.
+medical	MEF	Cough is absent.
+medical	MEG	Bowels are regular.
+medical	MEJ	Patient is constipated and bowels last opened… (indicate number of days).
+medical	MEL	Patient has diarrhea… (indicate number of times daily).
+medical	MEM	Vomiting is present.
+medical	MEN	Vomiting is absent.
+medical	MEO	Patient has nausea.
+medical	MEP	Urinary functions normal.
+medical	MEQ	Urinary functions abnormal.
+medical	MER	Bleeding is present… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MET	Bleeding is absent.
+medical	MEU	A rash is present… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MEV	A rash is absent.
+medical	MEW	Patient has a swelling… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MEX	Swelling is hard.
+medical	MEY	Swelling is soft.
+medical	MEZ	Swelling is hot and red.
+medical	MFA	Swelling is painful on hand pressure.
+medical	MFB	Swelling is discharging.
+medical	MFC	Patient has an abscess… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFD	Patient has a carbuncle… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFE	Bleeding is severe.
+medical	MFF	Bleeding is slight.
+medical	MFG	Bleeding has been stopped by pad(s) and bandaging.
+medical	MFH	Bleeding has been stopped by tourniquet.
+medical	MFI	Bleeding has stopped.
+medical	MFJ	Bleeding cannot be stopped.
+medical	MFK	Patient has a superficial wound… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFL	Patient has a deep wound… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFM	Patient has penetrating wound… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFN	Patient has a clean-cut wound… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFO	Patient has a wound with ragged edges… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFP	Patient has a discharging wound… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFQ	Patient has contusion (bruising)… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFR	Wound is due to blow.
+medical	MFS	Wound is due to crushing.
+medical	MFT	Wound is due to explosion.
+medical	MFU	Wound is due to fall.
+medical	MFV	Wound is due to gunshot.
+medical	MFW	Patient has a foreign body in wound.
+medical	MFX	Patient is suffering from concussion.
+medical	MFY	Patient cannot move the arm… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MFZ	Patient cannot move the leg… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGA	Patient has dislocation… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGB	Patient has simple fracture… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGC	Patient has compound fracture… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGD	Patient has comminuted fracture… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGE	Patient has attempted suicide.
+medical	MGF	Patient has cut throat.
+medical	MGG	Patient has superficial burn… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGH	Patient has severe burn… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGI	Patient is suffering from noncorrosive poisoning (no staining and burning of mouth and lips).
+medical	MGJ	Patient has swallowed corrosive (staining and burning of mouth and lips).
+medical	MGK	Patient has swallowed unknown poison.
+medical	MGL	Patient has swallowed a foreign body.
+medical	MGM	Emetic has been given with good results.
+medical	MGN	Emetic has been given without good results.
+medical	MGO	No emetic has been given.
+medical	MGP	Patient has had corrosive thrown on him… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGQ	Patient has inhaled poisonous gases, vapors, dust.
+medical	MGR	Patient is suffering from animal bite… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGS	Patient is suffering from snake bite… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGT	Patient is suffering from gangrene… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MGU	Patient has nasal discharge.
+medical	MGV	Patient has foreign body in nose.
+medical	MHA	Lips are swollen.
+medical	MHB	Tongue is dry.
+medical	MHC	Tongue is coated.
+medical	MHD	Tongue is glazed and red.
+medical	MHF	Tongue is swollen.
+medical	MHG	Patient has ulcer on tongue.
+medical	MHJ	Patient has ulcer in mouth.
+medical	MHK	Gums are sore and bleeding.
+medical	MHL	Throat is sore and red.
+medical	MHM	Throat has pinpoint white spots on tonsils.
+medical	MHN	Throat has gray white patches on tonsils.
+medical	MHO	Throat hurts and is swollen on one side.
+medical	MHP	Throat hurts and is swollen on both sides.
+medical	MHQ	Swallowing is painful.
+medical	MHR	Patient cannot swallow.
+medical	MHT	Patient has hoarseness of voice.
+medical	MHV	Patient has severe toothache.
+medical	MHY	Patient has pain in chest on breathing… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MHZ	Breathing is deep.
+medical	MIA	Patient has severe shortness of breath.
+medical	MIB	Patient has asthmatical attack.
+medical	MIC	Patient has severe cough.
+medical	MID	Cough is longstanding.
+medical	MIF	Patient is coughing up blood.
+medical	MIG	Patient has no sputum.
+medical	MIJ	Patient has abundant sputum.
+medical	MIK	Sputum is offensive.
+medical	MIL	Patient has bloodstained sputum.
+medical	MIM	Patient has blueness of face.
+medical	MIN	Patient has tarry stool.
+medical	MIO	Patient has clay-colored stool.
+medical	MIP	Patient has diarrhea with frequent stools like rice water.
+medical	MIQ	Patient is passing blood with stools.
+medical	MIR	Patient is passing mucus with stools.
+medical	MIT	Patient has persistent hiccough.
+medical	MIU	Patient has cramp pains and vomiting.
+medical	MIV	Vomiting has stopped.
+medical	MIW	Vomiting is persistent.
+medical	MIX	Vomit is streaked with blood.
+medical	MIY	Patient vomiting much blood.
+medical	MIZ	Vomit is dark (like coffee grounds).
+medical	MJA	Patient vomits any food and liquid given.
+medical	MJB	Amount of vomit is… (indicate in deciliters: 1 deciliter equals one-sixth of a pint).
+medical	MJC	Frequency of vomiting is… (indicate number) daily.
+medical	MJD	Patient has flatulence.
+medical	MJE	Wind has not been passed per anus for… (indicate number of hours).
+medical	MJF	Wind is being passed per anus.
+medical	MJG	Abdomen is distended.
+medical	MJH	Abdominal wall is soft (normal).
+medical	MJI	Abdominal wall is hard and rigid.
+medical	MJJ	Abdominal wall is tender… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MJK	Hernia is present.
+medical	MJM	Hernia cannot be replaced.
+medical	MJN	Hernia is painful and tender.
+medical	MJO	Patient has bleeding hemorrhoids.
+medical	MJP	Hemorrhoids cannot be reduced (put back in place).
+medical	MJS	Patient has pain on passing water.
+medical	MJT	Patient has pain in penis at end of passing water.
+medical	MJU	Patient has pain spreading from abdomen to penis, testicles, or thigh.
+medical	MJV	Patient is unable to hold urine (incontinent).
+medical	MJW	Patient is unable to pass urine.
+medical	MJX	Patient is passing small quantities of urine frequently.
+medical	MJY	Amount of urine passed in 24 hours… (indicate number in deciliters: 1 deciliter equals onesixth of a pint).
+medical	MKA	Urine contains albumen.
+medical	MKB	Urine contains sugar.
+medical	MKC	Urine contains blood.
+medical	MKD	Urine is very dark brown.
+medical	MKE	Urine is offensive and may contain pus.
+medical	MKF	Penis is swollen.
+medical	MKH	Foreskin will not go back to normal position.
+medical	MKI	Patient has swelling of testicles.
+medical	MKJ	Shall I pass a catheter?
+medical	MKK	I have passed a catheter.
+medical	MKL	I am unable to pass a catheter.
+medical	MKP	Patient has headache… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MKQ	Headache is throbbing.
+medical	MKR	Headache is very severe.
+medical	MKS	Head cannot be moved forwards to touch chest.
+medical	MKT	Patient cannot feel pinprick… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MKU	Patient is unable to speak properly.
+medical	MKV	Giddiness (vertigo) is present.
+medical	MKW	Pupils are equal in size.
+medical	MKX	Pupils are unequal in size.
+medical	MKY	Pupils do not contract in a bright light.
+medical	MKZ	Patient has no control over his bowels.
+medical	MLA	Patient has fits associated with rigidity of muscles and jerking of limbs—indicate number of fits per 24 hours.
+medical	MLB	Patient has delusions.
+medical	MLC	Patient is depressed.
+medical	MLD	Patient is uncontrollable.
+medical	MLE	Patient has had much alcohol.
+medical	MLF	Patient has delirium tremens.
+medical	MLG	Patient has bedsores… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MLH	Pain has been present for… (indicate number of minutes).
+medical	MLI	Pain in chest is constricting in character.
+medical	MLJ	Pain is behind the breastbone.
+medical	MLK	Patient has pallor.
+medical	MLL	Breathing is difficult when lying down.
+medical	MLM	Swelling of legs that pits on pressure.
+medical	MLN	Patient has varicose ulcer.
+medical	MLR	Rash has been present for… (indicate number of hours).
+medical	MLS	Rash first appeared on… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MLT	Rash is spreading to… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MLU	Rash is fading.
+medical	MLV	Rash is itchy.
+medical	MLW	Rash is not itchy.
+medical	MLX	Rash looks like general redness.
+medical	MLY	Rash looks like blotches.
+medical	MLZ	Rash looks like small blisters containing clear fluid.
+medical	MMA	Rash looks like larger blisters containing pus.
+medical	MMB	Rash is weeping (oozing).
+medical	MMC	Rash looks like weals.
+medical	MMD	Rash consists of rose-colored spots that do not blench on pressure.
+medical	MME	Skin is yellow.
+medical	MMF	Patient has buboes… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MMJ	Patient has been isolated.
+medical	MMK	Should patient be isolated?
+medical	MML	I have had (indicate number) similar cases.
+medical	MMP	Patient has discharge from penis.
+medical	MMQ	Patient has previous history of gonorrhea.
+medical	MMR	Patient has single hard sore on penis.
+medical	MMS	Patient has multiple sores on penis.
+medical	MMT	Patient has swollen glands in the groin.
+medical	MMU	End of penis is inflamed and swollen.
+medical	MMW	Patient has boil in ear(s).
+medical	MMX	Patient has discharge of blood from ear(s).
+medical	MMY	Patient has discharge of clear fluid from ear(s).
+medical	MMZ	Patient has discharge of pus from ear(s).
+medical	MNA	Patient has hearing impaired.
+medical	MNB	Patient has foreign body in ear.
+medical	MNC	Patient has constant noises in ear(s).
+medical	MNG	Patient has inflammation of eye(s).
+medical	MNH	Patient has discharge from eye(s).
+medical	MNI	Patient has foreign body embedded in the pupil area of the eye.
+medical	MNJ	Eyelids are swollen.
+medical	MNK	Patient cannot open eyes (raise eyelids).
+medical	MNL	Patient has foreign body embedded in the white of the eye.
+medical	MNM	Patient has double vision when looking at objects with both eyes open.
+medical	MNN	Patient has sudden blindness in one eye.
+medical	MNO	Patient has sudden blindness in both eyes.
+medical	MNP	Eyeball is yellow in color.
+medical	MNT	Patient has pain in muscles of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MNU	Patient has pain in joint(s)… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MNV	Patient has redness and swelling of joint(s)… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MNW	There is history of recent injury.
+medical	MNX	There is no history of injury.
+medical	MOA	Patient is suffering from heat exhaustion.
+medical	MOB	Patient is suffering from heat stroke.
+medical	MOC	Patient is suffering from seasickness.
+medical	MOD	Patient is suffering from exposure in lifeboat—indicate length of exposure (number) hours.
+medical	MOE	Patient is suffering from frostbite… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MOF	Patient has been exposed to radioactive hazard.
+medical	MOK	I have a patient in childbirth aged… (number years).
+medical	MOL	Patient states she has had… (number) children.
+medical	MOM	Patient states child is due in… (number) weeks.
+medical	MON	Pains began… (number) hours ago.
+medical	MOO	Pains are feeble and produce no effect.
+medical	MOP	Pains are strong and effective.
+medical	MOQ	Pains are occurring every… (number) minutes.
+medical	MOR	The bag of membranes broke… (number) hours ago.
+medical	MOS	There is severe bleeding from the womb.
+medical	MOT	The head is coming first.
+medical	MOU	The buttocks are coming first.
+medical	MOV	A foot has appeared first.
+medical	MOW	An arm has appeared first.
+medical	MOX	The child has been born.
+medical	MOY	The child will not breathe.
+medical	MOZ	The placenta has been passed.
+medical	MPA	The placenta has not been passed.
+medical	MPB	I have a nonpregnant woman who is bleeding from the womb.
+medical	MPE	I am carrying out prescribed instructions.
+medical	MPF	Patient is improving.
+medical	MPG	Patient is not improving.
+medical	MPH	Patient is relieved of pain.
+medical	MPI	Patient still has pain.
+medical	MPJ	Patient is restless.
+medical	MPK	Patient is calm.
+medical	MPL	Symptoms have cleared.
+medical	MPM	Symptoms have not cleared.
+medical	MPN	Symptoms have increased.
+medical	MPO	Symptoms have decreased.
+medical	MPP	Treatment has been effective.
+medical	MPQ	Treatment has been ineffective.
+medical	MPR	Patient has died.
+medical	MQB	I cannot understand your signal; please use standard method of case description.
+medical	MQC	Please answer the following question(s).
+medical	MQE	My probable diagnosis is… (Table M-2 in Chapter 3, Section 4, Page 133).
+medical	MQF	My alternative diagnosis is… (Table M-2 in Chapter 3, Section 4, Page 133).
+medical	MQG	My probable diagnosis is infection or inflammation… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQH	My probable diagnosis is perforation of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQI	My probable diagnosis is tumor of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQJ	My probable diagnosis is obstruction of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQK	My probable diagnosis is hemorrhage of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQL	My probable diagnosis is foreign body in… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQM	My probable diagnosis is fracture of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQN	My probable diagnosis is dislocation of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQO	My probable diagnosis is sprain of… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MQP	I cannot make a diagnosis.
+medical	MQT	Your diagnosis is probably right.
+medical	MQU	I am not sure about your diagnosis.
+medical	MRI	You should refer to your International Ship’s Medical Guide if available or its equivalent.
+medical	MRJ	You should follow treatment in your own medical guide.
+medical	MRK	You should follow the instructions for this procedure outlined in your own medical guide.
+medical	MRL	Commence artificial respiration immediately.
+medical	MRM	Pass catheter into bladder.
+medical	MRN	Pass catheter again after… (number) hours.
+medical	MRO	Pass catheter and retain it in bladder.
+medical	MRP	Apply ice-cold compress and renew every… (number) hours.
+medical	MRQ	Apply hot compress and renew every… (number) hours.
+medical	MRR	Apply hot-water bottle to… (Table M-1 in Chapter 3, Section 4, Page 130).
+medical	MRS	Insert ear drops… (number) times daily.
+medical	MRT	Insert antiseptic eye drops… (number) times daily.
+medical	MRU	Insert anesthetic eye drops… (number) times daily.
+medical	MRV	Bathe eye frequently with hot water.
+medical	MRW	Give frequent gargles one teaspoonful of salt in a tumblerful of water.
+medical	MRX	Give enema.
+medical	MRY	Do not give enema or laxative.
+medical	MRZ	Was the result of the enema satisfactory?
+medical	MSA	Give rectal saline slowly to replace fluid loss.
+medical	MSB	Give subcutaneous saline to replace fluid loss.
+medical	MSC	Apply well-padded splint(s) to immobilize limb. Watch circulation by inspection of color of fingers or toes.
+medical	MSD	Apply cotton wool to armpit and bandage arm to side.
+medical	MSF	Apply a sling and/or rest the part.
+medical	MSG	Give light movements and massage daily.
+medical	MSJ	Place patient in hot bath.
+medical	MSK	To induce sleep give two sedative tablets.
+medical	MSL	Reduce temperature of patient as indicated in general nursing chapter of Medical Guide.
+medical	MSM	The swelling should be incised and drained.
+medical	MSN	Dress wound with sterile gauze, cotton wool, and bandage.
+medical	MSO	Dress wound with sterile gauze, cotton wool, and apply well-padded splint.
+medical	MSP	Apply burn and wound dressing and bandage lightly.
+medical	MSQ	Dress wound and bring edges together with adhesive plaster.
+medical	MSR	The wound should be stitched.
+medical	MST	The wound should not be stitched.
+medical	MSU	Stop bleeding by applying more cotton wool, firm bandaging, and elevation of the limb.
+medical	MSV	Stop bleeding by manual pressure.
+medical	MSW	Apply tourniquet for not more than fifteen minutes.
+medical	MSX	Induce vomiting by giving an emetic.
+medical	MSY	You should pass a stomach tube.
+medical	MSZ	Do not try to empty stomach by any method.
+medical	MTD	You should give… (Table M-3 in Chapter 3, Section 4, Page 134 and 135).
+medical	MTE	You must not give… (Table M-3 in Chapter 3, Section 4, Page 134 and 135).
+medical	MTF	You should give one tablespoon (15 ml or 1/2 oz.).
+medical	MTG	You should give one dessertspoonful (7.5 ml or 1/4 oz.).
+medical	MTH	You should give one teaspoonful (4 ml or 1 drachm).
+medical	MTI	You should give by mouth… (number) tablets/capsules.
+medical	MTJ	You should give a tumblerful of water with each dose.
+medical	MTK	You should give by intramuscular injection… (number) milligrams.
+medical	MTL	You should give by subcutaneous injection… (number) milligrams.
+medical	MTM	You should give by intramuscular injection… (number) ampoule(s).
+medical	MTN	You should give by subcutaneous injection… (number) ampoule(s).
+medical	MTO	You should give once only.
+medical	MTP	You should repeat after… (number) hours.
+medical	MTQ	You should repeat every… (number) hours.
+medical	MTR	You should continue for… (number) hours.
+medical	MTT	You should apply once only.
+medical	MTU	You should apply every… (number) hours.
+medical	MTV	You should cease to apply.
+medical	MTW	You should apply for… (number) minutes.
+medical	MUA	Give nothing by mouth.
+medical	MUB	Give water very freely.
+medical	MUC	Give water only in small quantities.
+medical	MUD	Give water only as much as possible without causing the patient to vomit.
+medical	MUE	Give ice to suck.
+medical	MUF	Give fluid diet, milk, fruit, juices, tea, mineral water.
+medical	MUG	Give light diet such as vegetable soup, steamed fish, stewed fruit, milk puddings, or equivalent.
+medical	MUH	Give normal diet as tolerated.
+medical	MUI	Has she had previous children?
+medical	MUJ	How many months pregnant is she?
+medical	MUK	When did labor pains start?
+medical	MUL	Encourage her to rest between pains.
+medical	MUM	Encourage her to strain down during pains.
+medical	MUN	What is the frequency of pains (indicate in minutes).
+medical	MUO	Patient should strain down and you exert steady but gentle pressure on lower part of the abdomen but not on the womb to help expulsion of the placenta.
+medical	MUP	You should apply tight wide binder around lower part of abdomen and hips.
+medical	MUQ	You should apply artificial respiration gently by mouth technique on infant.
+medical	MUR	Has the patient been successfully vaccinated?
+medical	MUS	Has the patient been vaccinated during the past three years?
+medical	MUT	Patient has never been successfully vaccinated against smallpox.
+medical	MUU	Patient was last vaccinated… (indicate date).
+medical	MUV	Patient has vaccination marks.
+medical	MVA	I consider the case serious and urgent.
+medical	MVB	I do not consider the case serious or urgent.
+medical	MVC	Put patient to bed lying down at absolute rest.
+medical	MVD	Put patient to bed sitting up.
+medical	MVE	Raise head of bed.
+medical	MVF	Raise foot of bed.
+medical	MVG	Keep patient warm.
+medical	MVH	Keep patient cool.
+medical	MVI	You should continue your local treatment.
+medical	MVJ	You should continue your special treatment.
+medical	MVK	You should continue giving… (Table M-3 in Chapter 3, Section 4, Pages 134 and 135).
+medical	MVL	You should suspend your local treatment.
+medical	MVM	You should suspend your special treatment.
+medical	MVN	You should cease giving… (Table M-3 in Chapter 3, Section 4, Pages 134 and 135).
+medical	MVO	You should isolate the patient and disinfect his cabin.
+medical	MVP	You should land your patient at the earliest opportunity.
+medical	MVQ	Patient should be seen by a doctor when next in port.
+medical	MVR	I will arrange for hospital admission.
+medical	MVS	I think I should come on board and examine the case.
+medical	MVT	No treatment advised.
+medical	MVU	Refer back to me in… (number) hours or before if patient worsens.
+table	1:1	Morse signaling by hand flags or arms
+table	1:2	Loud hailer (megaphone)
+table	1:3	Morse signaling lamp
+table	1:4	Sound signals
+table	2:0	Water
+table	2:1	Provisions
+table	2:2	Fuel
+table	2:3	Pumping equipment
+table	2:4	Firefighting appliances
+table	2:5	Medical assistance
+table	2:6	Towing
+table	2:7	Survival craft
+table	2:8	Vessel to stand by
+table	2:9	Icebreaker
+table	3:0	Direction unknown (or calm)
+table	3:1	Northeast
+table	3:2	East
+table	3:3	Southeast
+table	3:4	South
+table	3:5	Southwest
+table	3:6	West
+table	3:7	Northwest
+table	3:8	North
+table	3:9	All directions (or confused or variable)
+table	M-1:1	Frontal region of head
+table	M-1:2	Side of head
+table	M-1:3	Top of head
+table	M-1:4	Face
+table	M-1:5	Jaw
+table	M-1:6	Neck front
+table	M-1:7	Shoulder
+table	M-1:8	Clavicle
+table	M-1:9	Chest
+table	M-1:10	Chest, mid
+table	M-1:11	Heart
+table	M-1:12	Armpit
+table	M-1:13	Arm upper
+table	M-1:14	Forearm
+table	M-1:15	Wrist
+table	M-1:16	Palm of hand
+table	M-1:17	Fingers
+table	M-1:18	Thumb
+table	M-1:19	Central upper abdomen
+table	M-1:20	Central lower abdomen
+table	M-1:21	Upper abdomen
+table	M-1:22	Lower abdomen
+table	M-1:23	Lateral abdomen
+table	M-1:24	Groin
+table	M-1:25	Scrotum
+table	M-1:26	Testicles
+table	M-1:27	Penis
+table	M-1:28	Upper thigh
+table	M-1:29	Middle thigh
+table	M-1:30	Lower thigh
+table	M-1:31	Knee
+table	M-1:32	Patella
+table	M-1:33	Front of leg
+table	M-1:34	Ankle
+table	M-1:35	Foot
+table	M-1:36	Toes
+table	M-1:37	Back of head
+table	M-1:38	Back of neck
+table	M-1:39	Back of shoulder
+table	M-1:40	Scapula region
+table	M-1:41	Elbow
+table	M-1:42	Back upper arm
+table	M-1:43	Back lower arm
+table	M-1:44	Back of hand
+table	M-1:45	Lower chest region
+table	M-1:46	Spinal column upper
+table	M-1:47	Spinal column middle
+table	M-1:48	Spinal column lower
+table	M-1:49	Lumbar (kidney) region
+table	M-1:50	Sacral region
+table	M-1:51	Buttock
+table	M-1:52	Anus
+table	M-1:53	Back of thigh
+table	M-1:54	Back of knee
+table	M-1:55	Calf
+table	M-1:56	Heel
+table	M-1:57	Artery
+table	M-1:58	Bladder
+table	M-1:59	Brain
+table	M-1:60	Breast
+table	M-1:61	Ear(s)
+table	M-1:62	Eye(s)
+table	M-1:63	Eyelid(s)
+table	M-1:64	Gall bladder
+table	M-1:65	Gullet (esophagus)
+table	M-1:66	Gums
+table	M-1:67	Intestine
+table	M-1:68	Kidney
+table	M-1:69	Lip, lower
+table	M-1:70	Lip, upper
+table	M-1:71	Liver
+table	M-1:72	Lungs
+table	M-1:73	Mouth
+table	M-1:74	Nose
+table	M-1:75	Pancreas
+table	M-1:76	Prostate
+table	M-1:77	Rib(s)
+table	M-1:78	Spleen
+table	M-1:79	Stomach
+table	M-1:80	Throat
+table	M-1:81	Tongue
+table	M-1:82	Tonsils
+table	M-1:83	Tooth, teeth
+table	M-1:84	Urethra
+table	M-1:85	Uterus, womb
+table	M-1:86	Vein
+table	M-1:87	Voice box (larynx)
+table	M-1:88	Whole abdomen
+table	M-1:89	Whole arm
+table	M-1:90	Whole back
+table	M-1:91	Whole chest
+table	M-1:92	Whole leg
+table	M-2:1	Abscess
+table	M-2:2	Alcoholism
+table	M-2:3	Allergic reaction
+table	M-2:4	Amoebic dysentery
+table	M-2:5	Angina pectoris
+table	M-2:6	Anthrax
+table	M-2:7	Apoplexy (stroke)
+table	M-2:8	Appendicitis
+table	M-2:9	Asthma
+table	M-2:10	Bacillary dysentery
+table	M-2:11	Boils
+table	M-2:12	Bronchitis (acute)
+table	M-2:13	Bronchitis (chronic)
+table	M-2:14	Brucellosis
+table	M-2:15	Carbuncle
+table	M-2:16	Cellulitis
+table	M-2:17	Chancroid
+table	M-2:18	Chicken pox
+table	M-2:19	Cholera
+table	M-2:20	Cirrhosis of the liver
+table	M-2:21	Concussion
+table	M-2:22	Compression of brain
+table	M-2:23	Congestive heart failure
+table	M-2:24	Constipation
+table	M-2:25	Coronary thrombosis
+table	M-2:26	Cystitis (bladder
+table	M-2:27	Dengue
+table	M-2:28	Diabetes
+table	M-2:29	Diabetic coma
+table	M-2:30	Diptheria
+table	M-2:31	Drug reaction
+table	M-2:32	Duodenal ulcer
+table	M-2:33	Eczema
+table	M-2:34	Erysipelas
+table	M-2:35	Fits
+table	M-2:36	Gangrene
+table	M-2:37	Gastric ulcer
+table	M-2:38	Gastroenteritis
+table	M-2:39	Gonorrhea
+table	M-2:40	Gout
+table	M-2:41	Heat cramps
+table	M-2:42	Heat exhaustion
+table	M-2:43	Heat stroke
+table	M-2:44	Hepatitis disc (slipped disc)
+table	M-2:45	Hernia
+table	M-2:46	Hernia (irreducible)
+table	M-2:47	Hernia (strangulated)
+table	M-2:48	Immersion foot
+table	M-2:49	Impetigo
+table	M-2:50	Insulin overdose
+table	M-2:51	Indigestion
+table	M-2:52	Influenza
+table	M-2:53	Intestinal obstruction
+table	M-2:54	Kidney stone (renal colic)
+table	M-2:55	Laryngitis
+table	M-2:56	Malaria
+table	M-2:57	Measles
+table	M-2:58	Meningitis
+table	M-2:59	Mental illness
+table	M-2:60	Migraine
+table	M-2:61	Mumps
+table	M-2:62	Orchitis
+table	M-2:63	Peritonitis
+table	M-2:64	Phlebitis
+table	M-2:65	Piles
+table	M-2:66	Plague
+table	M-2:67	Pleurisy
+table	M-2:68	Pneumonia
+table	M-2:69	Poisoning (corrosive)
+table	M-2:70	Poisoning (noncorrosive)
+table	M-2:71	Poisoning (barbiturates)
+table	M-2:72	Poisoning (methyl alcohol)
+table	M-2:73	Poisoning (gases)
+table	M-2:74	Poliomyelitis
+table	M-2:75	Prolapsed intervertebral
+table	M-2:76	Pulmonary tuberculosis
+table	M-2:77	Quinsy
+table	M-2:78	Rheumatism
+table	M-2:79	Rheumatic fever
+table	M-2:80	Scarlet fever
+table	M-2:81	Sciatica
+table	M-2:82	Shingles (herpes zoster)
+table	M-2:83	Sinusitis
+table	M-2:84	Shock
+table	M-2:85	Smallpox
+table	M-2:86	Syphilis
+table	M-2:87	Tetanus
+table	M-2:88	Tonsillitis
+table	M-2:89	Typhoid
+table	M-2:90	Typhus
+table	M-2:91	Urethritis
+table	M-2:92	Urticaria (nettle rash)
+table	M-2:93	Whooping cough
+table	M-2:94	Yellow fever
+table	M-3:1	Auristillae Glyceris\nGlycerin ear drops\nEAR DROPS
+table	M-3:2	Guttae Sulfacetamidi\nSulfacetamide eye drops\nANTISEPTIC EYE DROPS
+table	M-3:3	Guttae Tetracainae\nTetracaine eye drops\nANAESTHETIC EYE DROPS
+table	M-3:4	Linimentum Methylis Salicylatis\nMethyl salicylate liniment\nSALICYLATE LINIMENT
+table	M-3:5	Lotio Calaminae\nCalamine Lotion\nCALAMINE LOTION
+table	M-3:6	Lotio Cetrimidi\nCetrimide lotion\nANTISEPTIC LOTION
+table	M-3:7	Naristillae Ephedrine\nNorephedrine hydrochloride drops\nNASAL DROPS
+table	M-3:8	Paraffinum Molle Flavum\nYellow soft paraffin\nSOFT PARAFFIN
+table	M-3:9	Paraffinum Molle Flavum Carbasi Absorbentis\nTulle gras dressing (Paraffin gauze)\nBURN/WOUND DRESSING
+table	M-3:10	Unguentum Bacitracini\nBacitracin ointment\nANTIBIOTIC OINTMENT
+table	M-3:11	Unguentum Benzocaini Compositum\nCompund benzocaine ointment\nPILE OINTMENT
+table	M-3:12	Unguentum Xylocaini Hydrochloridi\nMylocaine ointment\nLOCAL ANAESTHETIC OINTMENT
+table	M-3:13	Compressi Promethazini Hydrochloridi\nPromethazine hydrochloride tablets\nANTIHISTAMINE TABLETS\n(25 mg per tablet)
+table	M-3:14	Injectic Adrenalini\nAdrenaline injection\nADRENALINE (1 mg in “Ampins”)\nCAUTION: THIS INJECTION NO. 14 TO BE USED ONLY ON MEDICAL ADVICE BY RADIO EXCEPT IN CASE OF ANAPHYLACTIC SHOCK DUE TO PENICILLIN INJECTION.
+table	M-3:15	Capsulae Tetracyclini Hydrochloridi\nTetracycline hydrochloride capsules\nTETRACYCLINE CAPSULES\n(250 mg per capsule)
+table	M-3:16	Compressi Phenoxymethylpenicillini\nPhenoxymethylpenicillin\nPENICILLIN TABLETS\n(125 mg per tablet)
+table	M-3:17	Compressi Sulfadimidini\nSulfadimidine tablets\nSULFONAMIDE TABLETS\n(500 mg per tablet)
+table	M-3:18	Injectio Benzylpenicillini\nProcaine penicillin G\nPENICILLIN INJECTION\n(600,000 units per ampoule)
+table	M-3:19	Injectio Streptomycini Sulfatis\nStreptomycin sulfate injection\nSTREPTOMYCIN INJECTION\n(1,000 mg per ampoule)
+table	M-3:20	Injectio Tetracyclini hydrochloridi\nTetracycline hydrochloride\nTETRACYCLINE INJECTION\n(100 mg per ampoule)
+table	M-3:21	Compressi Aminophyllini\nAminophylline tablets\nASTHMA RELIEF TABLETS\n(300 mg per tablet)\nCAUTION: THIS TABLET NO. 21 TO BE USED ONLY ON MEDICAL ADVICE BY RADIO.
+table	M-3:22	Compressi Ephedrini Hydrochloridi\nEphedrine Hydrochloride tablets\nEPHEDRINE TABLETS\n(30 mg per tablet)
+table	M-3:23	Tinctura Benzoini Composita\nTincture of benzoin compound\nINHALATION MIXTURE
+table	M-3:24	Compressi Codeini Phosphatis\nCodein phosphate tablets\nCODEIN TABLETS\n(15 mg per tablet)
+table	M-3:25	Linctus Scillae Opiata\nLinctus of squill, opiate\nCOUGH LINCTUS
+table	M-3:26	Mistura Kaolini et Morphinae\nKaolin and morphine mixture\nDIARRHEA MIXTURE
+table	M-3:27	Compressi Glycerylis Trinitratis\nGlycerin Trinitrate tablets\nHEART TABLETS\n(0.5 mg per tablet)\nNOTE: For congestive heart failure the following preparations are available on board ship, but they should be used only on medical advice transmitted in plain language and not by Code:\nCompressi Chlorothiazidi (Chlorothiazide) or equivalent (500 mg per tablet)\nCompressi Digoxin (Digoxin tablets) or equivalent\n(0.25 mg per tablet)
+table	M-3:28	Compressi Magnesii Trisilicas\nMagnesium trisilicate\nSTOMACH TABLETS
+table	M-3:29	Compressi Colocynthidis et Jalapae Compositae\nCounpound Colocynth and Jalap tablets\nVEGETABLE LAXATIVE TABLETS
+table	M-3:30	Magnesii Hydroxidum\nMagnesium hydroxide mixture\nLIQUID LAXATIVE—"Milk of Magnesia"
+table	M-3:31	Compressi Chloroquini Sulfatis\nChloroquine sulfate tablets\nMALARIA TABLETS\n(200 mg per tablet)
+table	M-3:32	Compressi Acidi Acetylasalicylici\nAcetylsalicylic acid tablets\nASPIRIN TABLETS\n(300 mg per tablet)
+table	M-3:33	Injectio Morphini\nMorphine sulfate injection\nMORPHINE INJECTION\n(15 mg per ampoule)
+table	M-3:34	Compressi Butobarbitali\nButobarbitone tablets\nSEDATIVE TABLETS\n(100 mg per tablet)
+table	M-3:35	Compressi Phenobarbitali\nPhenobarbitone tablets\nPHENOBARBITONE TABLETS\n(30 mg per tablet)
+table	M-3:36	Compressi Chlorpromazini Hydrochloridi\nChlorpromazine hydrochloride tablets\nTRANQUILLIZER TABLETS (LARGACTIL)\n(50 mg per tablet)\nCAUTION: THIS TABLET NO. 36 TO BE USED ONLY ON MEDICAL ADVICE BY RADIO.
+table	M-3:37	Compressi Natrii Chloridi Solv\nSodium chloride tablets\nSALT TABLETS\n(500 mg per tablet)
+table	M-3:38	Compressi Hyoscini Hydrobromidi\nHysocine Hydrobromide tablets\nSEASICKNESS TABLETS\n(0.3 mg per tablet)
+table	UV:0	By threatening or using force against our/your sovereignty, territorial integrity, or political independence.
+table	UV:1	By exercising or practicing with weapons.
+table	UV:2	By engaging in acts aimed at collecting information to the prejudice of our/your defense or security.
+table	UV:3	By engaging in acts of propaganda aimed at affecting our/your defense or security.
+table	UV:4	By engaging in the launching, landing or taking on board of aircraft or a military device.
+table	UV:5	By engaging in the loading or unloading of a commodity, currency or person contrary to the customs, fiscal, immigration or sanitary laws or regulations of our/your country.
+table	UV:6	By engaging in willful and serious pollution.
+table	UV:7	By engaging in fishing activities.
+table	UV:8	By engaging in research or survey activities.
+table	UV:9	By engaging in acts aimed at interfering with our/your systems of communication or other facilities or installations.
+distress		(PRESCRIBED BY THE INTERNATIONAL REGULATIONS FOR PREVENTING COLLISIONS AT SEA 1972) To be used or displayed, either together or separately, by a vessel (or seaplane on the water) in distress requiring assistance from other vessels or from the shore.
+distress	1	A gun or other explosive signal fire at intervals of about a minute.
+distress	2	A continuous sounding with any fog-signaling apparatus.
+distress	3	Rockets or shells, throwing red stars fired one at a time at short intervals.
+distress	4	A signal made by radiotelegraphy or by any other signaling method consisting of the group • • • – – – • • • SOS in the Morse Code.
+distress	5	A signal sent by radiotelephony consisting of the spoken word “MAYDAY”.
+distress	6	The International Code Signal of distress indicated by NC.
+distress	7	A signal consisting of a square flag having above or below it a ball or anything resembling a ball.
+distress	8	Flames on the vessel (as from a burning tar barrel, oil barrel, etc.).
+distress	9	A rocket parachute flare or a hand flare showing a red light.
+distress	10	A smoke signal giving off a volume of orange-colored smoke.
+distress	11	Slowly and repeatedly raising and lowering arms outstretched to each side.
+distress	12	The radiotelegraph alarm signal.*
+distress	13	The radiotelephone alarm signal.**
+distress	14	Signals transmitted by emergency position-indicating beacons.***
+distress	(a)	Vessels in distress may use the radiotelegraph alarm signal or the radiotelephone alarm signal to secure attention to distress calls and messages. The radiotelegraph alarm signal, which is designed to actuate the radiotelegraph auto alarms of vessels so fitted, consists of a series of twelve dashes, sent in 1 minute, the duration of each dash being 4 seconds and the duration of the interval between 2 consecutive dashes being 1 second. The radiotelephone alarm signal consists of 2 tones transmitted alternately over periods of from 30 seconds to 1 minute.
+distress	(b)	The use of any of the foregoing signals, except for the purpose of indicating that a vessel or seaplane is in distress, and the use of any signals which may be confused with any of the above signals is prohibited.
+distress	(c)	Attention is drawn to the relevant sections of the Merchant Ship Search and Rescue Manual and the following signals:\n(i.) a piece of orange-colored canvas with either a black square and circle or other appropriate symbol (for identification from the air);\n(ii.) a dye marker.
+distress	*	A series of twelve four second dashes at intervals of one second.
+distress	**	Two audio tones transmitted alternately at frequency of 2200 Hz and 1300 Hz for a duration of 30 seconds to one minute.
+distress	***	Either the signal described in ** above or a series of single tones at a frequency of 1300 Hz.
+radio	#	RECEPTION OF SAFETY MESSAGES
+radio		Any message which you hear prefixed by one of the following words concerns SAFETY:
+radio	MAYDAY (Distress)	Indicates that a ship, aircraft, or other vehicle is threatened by grave and imminent danger and requests immediate assistance.
+radio	PAN (Urgency)	Indicates that the calling station has a very urgent message to transmit concerning the safety of a ship, aircraft, or other vehicle, or the safety of a person.
+radio	SECURITE (Safety)	Indicates that the station is about to transmit a message concerning the safety of navigation or giving important meteorological warnings.
+radio		If you hear these words, pay particular attention to the message and call the master or the officer on watch.
+radio	#	DISTRESS TRANSMITTING PROCEDURES
+radio		To be used only if IMMEDIATE ASSISTANCE is required:
+radio		USE PLAIN LANGUAGE WHENEVER POSSIBLE. If language difficulties are likely to arise use Tables 2 and 3 on Page 149, sending the word INTERCO to indicate that the message will be in the International Code of Signals.
+radio		Call out letters as in Table 1 on Page 148. Call out numbers figure by figure as in Table 1.
+radio		To indicate DISTRESS:
+radio		1. If possible transmit the ALARM SIGNAL (i.e., two-tone signal) for 30 seconds to one minute, but do not delay the message if there is insufficient time in which to transmit the Alarm Signal.
+radio		2. Send the following DISTRESS CALL:
+radio		Mayday Mayday Mayday. This is… (name or call sign of ship spoken three times).
+radio		3. Then send the DISTRESS MESSAGE composed of:
+radio		Mayday followed by the name or call sign of ship;
+radio		Position of ship;
+radio		Nature of distress;
+radio		And, if necessary, transmit the nature of the aid required and any other information which will help the rescue.
+radio	#	EXAMPLES OF DISTRESS PROCEDURE
+radio		1. Where possible, transmit ALARM SIGNAL followed by spoken words Mayday Mayday Mayday. This is… (name of ship spoken three times, or call sign of ship spelled three times using TABLE 1, on Page 148) Mayday… (name or call sign of ship) Position 54 25 North 016 33 West I am on fire and require immediate assistance.
+radio		2. Where possible, transmit ALARM SIGNAL followed by spoken words Mayday Mayday Mayday… (name of ship spoken three times, or call sign of ship spelled three times using TABLE 1) Mayday… (name or call sign of ship) Interco Alfa Nadazero Unaone Pantafive Ushant Romeo Kartefour Nadazero Delta X-ray. “(Ship) in Distress Position 015 Degrees Ushant 40 miles I am sinking.”
+radio		3. Where possible, transmit ALARM SIGNAL followed by spoken words Mayday Mayday Mayday… (name of ship spoken three times, or call sign of ship spelled three times using TABLE 1) Mayday… (name or call sign of ship) Interco Lima Pantafive Kartefour Bissotwo Pantafive November Golf Nadazero Unaone Soxisix Terrathree Terrathree Whiskey Charlie Bravo Soxisix. “(Ship) in Distress Position Latitude 54 25 North Longitude 016 33 West I require immediate assistance I am on fire.”
+radio	#	TABLE 2 — Position in Code
+radio		(1) By Bearing and Distance from a Landmark
+radio		Code letter A (Alfa) followed by a three-figure group for ship’s TRUE bearing from landmark;
+radio		Name of landmark:
+radio		Code letter R (Romeo) followed by one or more figures for distance in nautical miles.
+radio		or
+radio		(2) By Latitude and Longitude
+radio		Latitude
+radio		Code letter L (Lima) followed by a four-figure group; (2 figures for Degrees, 2 figures for Minutes) and either—N (November) for Latitude North, or S (Sierra) for Latitude South.
+radio		Longitude
+radio		Code letter G (Golf) followed by a five-figure group; (3 figures for Degrees, 2 figures for Minutes) and either—E (Echo) for Longitude East, or W (Whiskey) for Longitude West.
+radio	#	TABLE 3 — Nature of Distress in Code
+radio	AE	Alfa Echo · I must abandon my vessel.
+radio	BF	Bravo Foxtrot · Aircraft is ditched in position indicated and requires immediate assistance.
+radio	CB	Charlie Bravo · I require immediate assistance.
+radio	CB6	Charlie Bravo Soxisix · I require immediate assistance, I am on fire.
+radio	DX	Delta X-ray · I am sinking.
+radio	HW	Hotel Whiskey · I have collided with surface craft.
+radio	#	Answer to Ship in Distress
+radio	CP	Charlie Papa · I am proceeding to your assistance.
+radio	ED	Echo Delta · Your distress signals are understood.
+radio	EL	Echo Lima · Repeat the distress position.
+radio		NOTE: A more comprehensive list of signals may be found in Chapter 2.
+spelling	A	Alfa · AL FAH
+spelling	B	Bravo · BRAH VOH
+spelling	C	Charlie · CHAR LEE or SHAR LEE
+spelling	D	Delta · DELL TAH
+spelling	E	Echo · ECK OH
+spelling	F	Foxtrot · FOKS TROT
+spelling	G	Golf · GOLF
+spelling	H	Hotel · HOH TELL
+spelling	I	India · IN DEE AH
+spelling	J	Juliett · JEW LEE ETT
+spelling	K	Kilo · KEY LOH
+spelling	L	Lima · LEE MAH
+spelling	M	Mike · MIKE
+spelling	N	November · NO VEM BER
+spelling	O	Oscar · OSS CAH
+spelling	P	Papa · PAH PAH
+spelling	Q	Quebec · KEH BECK
+spelling	R	Romeo · ROW ME OH
+spelling	S	Sierra · SEE AIR RAH
+spelling	T	Tango · TANG GO
+spelling	U	Uniform · YOU NEE FORM or OO NEE FORM
+spelling	V	Victor · VIK TAH
+spelling	W	Whiskey · WISS KEY
+spelling	X	X-ray · ECKS RAY
+spelling	Y	Yankee · YANG KEY
+spelling	Z	Zulu · ZOO LOO
+spelling	0	NADAZERO · NAH-DAH-ZAY-ROH
+spelling	1	UNAONE · OO-NAH-WUN
+spelling	2	BISSOTWO · BEES-SOH-TOO
+spelling	3	TERRATHREE · TAY-RAH-TREE
+spelling	4	KARTEFOUR · KAR-TAY-FOWER
+spelling	5	PANTAFIVE · PAN-TAH-FIVE
+spelling	6	SOXISIX · SOK-SEE-SIX
+spelling	7	SETTESEVEN · SAY-TAY-SEVEN
+spelling	8	OKTOEIGHT · OK-TOH-AIT
+spelling	9	NOVENINE · NO-VAY-NINER
+spelling	Decimal point	DECIMAL · DAY-SEE-MAL
+spelling	Full stop	STOP · STOP
+spelling		NOTE: Each syllable should be equally emphasized.
+appendix	IR1	I am engaged in oceanographic operations.
+appendix	IR2	I am streaming/towing hydrographic survey equipment… meters astern.
+appendix	IR3	I am recovering hydrographic survey equipment.
+appendix	IR4	I am conducting salvage operations.
+appendix	JH1	I am attempting to retract a grounded vessel.
+appendix	MH1	Request you not to cross my course ahead of me.
+appendix	NB1	I have my unattached hydrographic survey equipment bearing in a direction from me as indicated… (Table 3 of ICS).
+appendix	PJ1	I am unable to alter course to my starboard.
+appendix	PJ2	I am unable to alter course to my port.
+appendix	PJ3	Caution, I have a steering casualty.
+appendix	PP8	Dangerous operations in progress. Request you remain clear of the hazard which is in the direction from me as indicated… (Table 3 of ICS).
+appendix	QF1	Caution, I have stopped engines.
+appendix	QS6	I am proceeding to anchorage on course…
+appendix	QV2	I am in a fixed multiple leg moor using two or more anchors or buoys fore and aft. Request you remain clear.
+appendix	QV3	I am anchored in deep water with hydrographic survey equipment streamed.
+appendix	RT2	I intend to pass you on your port side.
+appendix	RT3	I intend to pass you on your starboard side.
+appendix	RT4	I will overtake you on your port side.
+appendix	RT5	I will overtake you on your starboard side.
+appendix	RT6	I am/Formation is maneuvering. Request you remain clear of the hazard which is in the direction from me as indicated… (Table 3 of ICS).
+appendix	RT7	I shall approach your ship on starboard side to a distance of… 100’s of meters (yards).
+appendix	RT8	I shall approach your ship on port side to a distance of… 100’s of meters (yards).
+appendix	RT9	I shall cross astern at a distance of… 100’s of meters (yards).
+appendix	RU2	I am beginning a port turn in approximately… minutes.
+appendix	RU3	I am beginning a starboard turn in approximately… minutes.
+appendix	RU4	The formation is preparing to alter course to port.
+appendix	RU5	The formation is preparing to alter course to starboard.
+appendix	RU6	I am engaged in maneuvering exercises. It is dangerous to be inside the formation.
+appendix	RU7	I am preparing to submerge.
+appendix	RU8	A submarine will surface within two miles of me within 30 minutes. Request you remain clear.
+appendix	TX1	I am engaged in fisheries patrol.
+appendix	SL2	Request your course, speed, and passing intention.
+appendix	UY1	I am preparing to launch/recover aircraft on course…
+appendix	UY2	I am preparing to conduct missile exercises. Request you remain clear of the hazard which is in the direction from me as indicated… (Table 3 of ICS).
+appendix	UY3	I am preparing to conduct gunnery exercises. Request you remain clear of the hazard which is in the direction from me as indicated… (Table 3 of ICS).
+appendix	UY4	I am preparing to conduct/am conducting operations employing explosive charges.
+appendix	UY5	I am maneuvering in preparation for torpedo launching exercises. Request you remain clear of the hazard which is in the direction from me as indicated… (Table 3 of ICS).
+appendix	UY6	I am preparing to conduct/am conducting underway replenishment on course… Request you remain clear.
+appendix	UY7	I am preparing to conduct extensive small boat and ship to shore amphibious training operations.
+appendix	UY8	I am maneuvering to launch/recover landing craft/boats.
+appendix	UY9	I am preparing to conduct/am conducting helicopter operations over my stern.
+appendix	UY10	I am testing my gun systems.
+appendix	UY11	I am testing my missile systems.
+appendix	UY12	I am preparing to conduct/am conducting gunnery/bombing exercises from aircraft on a towed target. Request you remain clear of the hazard which is in the direction from me as indicated…(Table 3 of ICS).
+appendix	ZL1	I have received and understood you message.
+appendix	ZL2	Do you understand? Request acknowledgment.
+appendix		Special Warning Signals.—The following signals are used by Russian naval vessels to warn foreign vessels that they have violated Regulations for entry, navigating and stopping in Russian Territorial Waters (Territorial Sea) or Russian Inland Waters:
+appendix	SNG	You have violated the Russian borders. I demand that you leave Russian waters immediately.
+appendix	SNO	I demand that you leave Russian waters immediately. Unless you do so, a force of arms will be used against you.
+appendix	SNP	You are violating the regulations for navigating and remaining in Russian waters. I demand that you cease violations.
+appendix	SNR	Despite warnings, you continue to violate the regulations for navigating and remaining in Russian waters. You are to leave them immediately.
+appendix		By day these signals will be made by flags of the International Code of Signals. By night they will be in Morse Code by signal lamp. In addition, the signals may be transmitted by RT in plain language on 500 kHz, 2182 kHz and 156.8 MHz, as well as by voice using megaphone or any other amplifying device.
+appendix	#	Warning signals to foreign submarines which are submerged:
+appendix		The signal of two series of explosions with three explosions in each series (where the interval between the explosions in a series is one minute and the interval between the series is three minutes), means: You are in Russian waters. I demand that you surface immediately. Unless you comply with this order within 10 minutes, a force of arms will be used against you.
+appendix		An acoustic signal by sonar may be given simultaneously, with the same meaning as described above. The signal will consist of five dashes, each dash three seconds long, interval between dashes, three seconds.

@@ -1,0 +1,32 @@
+Signal flags and semaphore
+
+Names and English single-flag meanings: National Geospatial-Intelligence Agency,
+International Code of Signals, U.S. Pub. 102, 1969 edition revised 2003.
+https://msi.nga.mil/Publications/ICOS
+Public domain (United States government work). The build script pins the PDF SHA-256.
+
+German single-flag meanings: Wikipedia contributors, "Flaggenalphabet",
+revision 268373663 (2026-07-01).
+https://de.wikipedia.org/w/index.php?oldid=268373663
+Creative Commons Attribution-ShareAlike 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+The app shows only the article's Einflaggensignal column, not racing signals.
+
+Semaphore positions and signal names: Wikipedia contributors, "Flag semaphore",
+revision 1356721739 (2026-05-29), and the linked Wikimedia Commons figures.
+https://en.wikipedia.org/w/index.php?oldid=1356721739
+Creative Commons Attribution-ShareAlike 4.0 for article text. The 26 positions
+are extracted from Michi83's "International Code of Signals.svg", revision
+2026-04-05, SHA-1 923a003d4f07650eaef4c6bec6a8ce23e9b8c8db, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:International_Code_of_Signals.svg
+The drawings in the app are original Compose geometry, not copies of the SVG files.
+
+Flag blazons checked against Wikipedia contributors, "International maritime
+signal flags", revision 1374387135 (2026-09-11).
+https://en.wikipedia.org/w/index.php?oldid=1374387135
+Creative Commons Attribution-ShareAlike 4.0.
+
+The linked Commons ICS and Semaphore SVGs were inspected as design references.
+Their individual licences (public domain, CC BY-SA 3.0, or GPL) and SHA-1 hashes
+are recorded in data/lookup/flags_reference_sources.tsv. None is packaged or
+used as source code.

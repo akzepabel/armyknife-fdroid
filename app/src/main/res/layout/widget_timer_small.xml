@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="horizontal"
+    android:padding="10dp">
+    <Chronometer
+        android:id="@+id/timer_clock"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_bg_preset_tint"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:textColor="@color/widget_timer_ink"
+        android:textSize="26sp" />
+    <TextView
+        android:id="@+id/preset0"
+        android:text="3 min"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_bg_preset_tint"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:singleLine="true"
+        android:textColor="@color/widget_timer_ink"
+        android:textSize="16sp" />
+    <TextView
+        android:id="@+id/preset1"
+        android:text="10 min"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_bg_preset_tint"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:singleLine="true"
+        android:textColor="@color/widget_timer_ink"
+        android:textSize="16sp" />
+</LinearLayout>

@@ -1,0 +1,89 @@
+[
+ {
+  "id": "stoffumsatz",
+  "src": "chemistry-2e/m68713",
+  "sec": "fs-idp102563712",
+  "label": "Merke",
+  "en": [
+   "A balanced chemical equation may be used to describe a reaction’s stoichiometry (the relationships between amounts of reactants and products). Coefficients from the equation are used to derive stoichiometric factors that subsequently may be used for computations relating reactant and product masses, molar amounts, and other quantitative properties."
+  ],
+  "de": "<p>Eine ausgeglichene Reaktionsgleichung beschreibt die Stöchiometrie einer Reaktion, also die Mengenverhältnisse zwischen Edukten und Produkten. Aus ihren Koeffizienten erhält man stöchiometrische Faktoren, mit denen man Massen, Stoffmengen und andere Größen von Edukten und Produkten ineinander umrechnet.</p>"
+ },
+ {
+  "id": "konz",
+  "src": "chemistry-2e/m68703",
+  "sec": "fs-idm102255792",
+  "label": "Merke",
+  "en": [
+   "The concentration of a solution is a measure of the relative amount of solute in a given amount of solution.",
+   "with one very useful unit being molarity, defined as the number of moles of solute per liter of solution.",
+   "The solute concentration of a solution may be decreased by adding solvent, a process referred to as dilution."
+  ],
+  "de": "<p>Die Konzentration einer Lösung gibt an, wie viel gelöster Stoff in einer bestimmten Menge Lösung enthalten ist. Eine sehr nützliche Angabe ist die Stoffmengenkonzentration: die Stoffmenge des gelösten Stoffes pro Liter Lösung. Gibt man Lösungsmittel hinzu, sinkt die Konzentration; das nennt man Verdünnen.</p>"
+ },
+ {
+  "id": "pks",
+  "src": "chemistry-2e/m68805",
+  "sec": "fs-idm223365360",
+  "label": "Merke",
+  "en": [
+   "The relative strengths of acids and bases are reflected in the magnitudes of their ionization constants; the stronger the acid or base, the larger its ionization constant.",
+   "A reciprocal relation exists between the strengths of a conjugate acid-base pair: the stronger the acid, the weaker its conjugate base."
+  ],
+  "de": "<p>Wie stark eine Säure oder Base ist, zeigt die Größe ihrer Säure- bzw. Basenkonstante: Je stärker die Säure oder Base, desto größer die Konstante. Innerhalb eines korrespondierenden Säure-Base-Paares gilt: Je stärker die Säure, desto schwächer ihre korrespondierende Base.</p>"
+ },
+ {
+  "id": "puffer",
+  "src": "chemistry-2e/m68808",
+  "sec": "fs-idm104045184",
+  "label": "Merke",
+  "en": [
+   "Solutions that contain appreciable amounts of a weak conjugate acid-base pair are called buffers. A buffered solution will experience only slight changes in pH when small amounts of acid or base are added. Addition of large amounts of acid or base can exceed the buffer capacity, consuming most of one conjugate partner and preventing further buffering action."
+  ],
+  "de": "<p>Lösungen, die nennenswerte Mengen eines schwachen korrespondierenden Säure-Base-Paares enthalten, heißen Puffer. Gibt man wenig Säure oder Base hinzu, ändert sich der pH-Wert einer gepufferten Lösung nur wenig. Große Mengen Säure oder Base können die Pufferkapazität übersteigen: Dann ist ein Partner des Paares fast verbraucht, und der Puffer wirkt nicht mehr.</p>"
+ },
+ {
+  "id": "enthalpie",
+  "src": "chemistry-2e/m68727",
+  "sec": "fs-idp165565104",
+  "label": "Merke",
+  "en": [
+   "The value of ΔH for a reaction in one direction is equal in magnitude, but opposite in sign, to ΔH for the reaction in the opposite direction",
+   "is the enthalpy change accompanying the formation of 1 mole of a substance from the elements in their most stable states at 1 bar and 298.15 K.",
+   "If a process can be written as the sum of several stepwise processes, the enthalpy change of the total process equals the sum of the enthalpy changes of the various steps."
+  ],
+  "de": "<ul><li>$\\Delta H$ einer Reaktion in die eine Richtung hat denselben Betrag wie $\\Delta H$ der Rückreaktion, aber das umgekehrte Vorzeichen.</li><li>Die Standardbildungsenthalpie $\\Delta_fH^\\circ$ ist die Enthalpieänderung, wenn 1 mol eines Stoffes bei 1 bar und 298,15 K aus den Elementen in ihrer stabilsten Form entsteht.</li><li>Satz von Hess: Lässt sich ein Vorgang als Summe mehrerer Teilschritte schreiben, ist die Enthalpieänderung des Gesamtvorgangs gleich der Summe der Enthalpieänderungen der Teilschritte.</li></ul>"
+ },
+ {
+  "id": "gibbs",
+  "src": "chemistry-2e/m68819",
+  "sec": "fs-idm220227936",
+  "label": "Merke",
+  "en": [
+   "may be used to predict the spontaneity of a process. A negative value for ΔG indicates a spontaneous process; a positive ΔG indicates a nonspontaneous process; and a ΔG of zero indicates that the system is at equilibrium."
+  ],
+  "de": "<p>Mit der freien Enthalpie $G$ kann man vorhersagen, ob ein Vorgang von selbst abläuft: $\\Delta G<0$ bedeutet, er läuft freiwillig ab; $\\Delta G>0$ bedeutet, er läuft nicht freiwillig ab; $\\Delta G=0$ bedeutet, das System ist im Gleichgewicht.</p>"
+ },
+ {
+  "id": "nernst",
+  "src": "chemistry-2e/m68824",
+  "sec": "fs-idp160224496",
+  "label": "Merke",
+  "en": [
+   "Potential is a thermodynamic quantity reflecting the intrinsic driving force of a redox process",
+   "Finally, the potential of a redox process varies with the composition of the reaction mixture, being related to the reactions standard potential and the value of its reaction quotient, Q, as described by the Nernst equation."
+  ],
+  "de": "<p>Das Potential ist ein Maß für die Triebkraft einer Redoxreaktion. Es hängt von der Zusammensetzung des Reaktionsgemisches ab: Es ergibt sich aus dem Standardpotential der Reaktion und ihrem Reaktionsquotienten $Q$, wie es die Nernst-Gleichung beschreibt.</p>"
+ },
+ {
+  "id": "faraday",
+  "src": "chemistry-2e/m68827",
+  "sec": "fs-idp28955808",
+  "label": "Merke",
+  "en": [
+   "Nonspontaneous redox processes may be forced to occur in electrochemical cells by the application of an appropriate potential using an external power source—a process known as electrolysis.",
+   "Measurement of the current flow during electrolysis permits stoichiometric calculations."
+  ],
+  "de": "<p>Redoxreaktionen, die nicht freiwillig ablaufen, kann man in einer elektrochemischen Zelle erzwingen, indem man von außen eine passende Spannung anlegt; das ist die Elektrolyse. Misst man dabei den Strom, kann man die umgesetzten Stoffmengen berechnen.</p>"
+ }
+]

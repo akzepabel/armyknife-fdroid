@@ -1,0 +1,28 @@
+Army Knife vereint die kleinen Werkzeuge, die man jeden Tag braucht, mit Nachschlagetabellen für unterwegs, den Haushalt, die Schule und draußen. Auf Deutsch und Englisch, ohne Werbung und Tracking. Die App funktioniert offline: nur Wechselkurse (Europäische Zentralbank), Karten und Adressen (OpenStreetMap) und, wenn du sie in den Einstellungen anforderst, eine Schrift für seltene Zeichen (GNU Unifont) kommen aus dem Internet.
+
+Werkzeuge
+• Taschenlampe, mit Bildschirmlicht und einem Schild, das einen Text riesig über den Bildschirm zeigt
+• Timer, Eieruhr und Pomodoro; Stoppuhr
+• Rechner, der exakt rechnet: √2 × √2 ist genau 2
+• Umrechner für Einheiten und Zahlensysteme
+• Geld: Grundpreise, Wechselkurse und Trinkgeld
+• Kompass, Wasserwaage, Lineal, Lupe und Spiegel
+• Zähler, und Entscheiden: Münze, Würfel, Zufallszahl, Listen zum Ziehen und Fingerwahl
+• Weltuhr, und Datum: Tag und Kalenderwoche, Rechnen mit Daten, Feiertage und Schulferien
+• Sonne: Auf- und Untergang, Mond und Planeten, Finsternisse und Sternschnuppen
+• Ort merken: einen Ort speichern und den Weg zurück finden
+• Schallpegel
+• Farben: Farben wählen, eingeben und aufnehmen, mit RAL-, CSS- und xkcd-Namen
+• QR-Codes: Codes und Strichcodes scannen, den Verlauf behalten, eigene erstellen
+• Küche: Portionen, Backformen, Cups in Gramm, Ofen- und Kerntemperaturen
+• Notfall: dein Standort für den Notruf, die Notrufnummern daheim und im Ausland und was du am Telefon sagst
+
+Nachschlagen
+• Unterwegs: Länder, Kennzeichen, Luftfahrt, Gefahrzeichen, Draußen (Knoten, Wolken, Beaufort, Unterkunft, Wasser, Feuer) und Schifffahrt (Signalflaggen, Schifffahrtszeichen und Tonnen, Lichter und Schallzeichen, Schiffskennungen, UKW-Kanäle)
+• Sprache: Buchstabiertafeln, Morsen, Geheimschriften, Alphabete und Blindenschrift, Fingeralphabet (DGS, ASL), Lautschrift, Unicode
+• Haushalt: Pflegesymbole, Kleider- und Papiergrößen, Batterien, E-Nummern, Banken und IBAN, ISBN, PLZ und Vorwahlen
+• Formelsammlung: Mathe, Physik und Chemie für die Schule, zu manchen Themen mit Lösungsweg, und das Periodensystem
+
+Die Suche auf dem Startbildschirm findet jedes Werkzeug und jeden Tabelleneintrag und antwortet gleich: 5 ft in cm, 12×3,5, die Uhrzeit in Tokio. Widgets für den Startbildschirm zeigen Timer, Weltuhr, Sonne, das heutige Datum und einen gemerkten Ort; Text aus einer anderen App teilen oder markieren, um ihn in Army Knife nachzuschlagen.
+
+Manche Tabellen gelten nur für Deutschland, etwa Schulferien, PLZ und die Regeln auf Binnenschifffahrtsstraßen.

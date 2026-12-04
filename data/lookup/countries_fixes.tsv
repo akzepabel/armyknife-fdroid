@@ -1,0 +1,4 @@
+# iso	column	value: cells build_almanac.py takes from here instead of Wikidata
+# Wikidata lists the territories' languages for the US; English is the official language by Executive Order 14224 (2025)
+US	lang_en	English
+US	lang_de	Englisch

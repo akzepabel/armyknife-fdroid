@@ -1,0 +1,620 @@
+{
+ "vorzeichen": {
+  "src": "prealgebra-2e/m81278",
+  "sec": "fs-id2630167",
+  "items": [
+   "Multiplication of Signed Numbers\n\nTo determine the sign of the product of two signed numbers:Same Signs\nProduct\nTwo positives\nTwo negatives\nPositive\nPositive\nDifferent Signs\nProduct\nPositive • negative\nNegative • positive\nNegative\nNegative",
+   "Multiplication by $−1$\nMultiplying a number by $−1$ gives its opposite: $−1a=−a$"
+  ]
+ },
+ "rechengesetze": {
+  "src": "prealgebra-2e/m81317",
+  "sec": "fs-id1166488300003",
+  "items": [
+   "Distributive Property:If $a,b,c$ are real numbers then$a(b+c)=ab+ac$\n\n$(b+c)a=ba+ca$\n\n$a(b-c)=ab-ac$"
+  ]
+ },
+ "vorrang": {
+  "src": "prealgebra-2e/m81268",
+  "sec": "fs-id2327335",
+  "items": [
+   "Order of Operations When simplifying mathematical expressions perform the operations in the following order:\nParentheses and other Grouping Symbols: Simplify all expressions inside the parentheses or other grouping symbols, working on the innermost parentheses first.\nExponents: Simplify all expressions with exponents.\nMultiplication and Division: Perform all multiplication and division in order from left to right. These operations have equal priority.\nAddition and Subtraction: Perform all addition and subtraction in order from left to right. These operations have equal priority."
+  ]
+ },
+ "teilbarkeit": {
+  "src": "prealgebra-2e/m81272",
+  "sec": "fs-id2382506",
+  "items": [
+   "Factors If $a⋅b=m$ , then $a$ and $b$ are factors of $m$ , and $m$ is the product of $a$ and $b$ .",
+   "Find all the factors of a counting number.\nDivide the number by each of the counting numbers, in order, until the quotient is smaller than the divisor.\nIf the quotient is a counting number, the divisor and quotient are a pair of factors.\nIf the quotient is not a counting number, the divisor is not a factor.\nList all the factor pairs.\nWrite all the factors in order from smallest to largest.",
+   "Determine if a number is prime.\nTest each of the primes, in order, to see if it is a factor of the number.\nStart with 2 and stop when the quotient is smaller than the divisor or when a prime factor is found.\nIf the number has a prime factor, then it is a composite number. If it has no prime factors, then the number is prime."
+  ]
+ },
+ "ggtkgv": {
+  "src": "prealgebra-2e/m81273",
+  "sec": "fs-id3399573",
+  "items": [
+   "Find the LCM by listing multiples.\nList the first several multiples of each number.\nLook for multiples common to both lists. If there are no common multiples in the lists, write out additional multiples for each number.\nLook for the smallest number that is common to both lists.\nThis number is the LCM."
+  ]
+ },
+ "kuerzen": {
+  "src": "prealgebra-2e/m81285",
+  "sec": "fs-id2926854",
+  "items": [
+   "Equivalent Fractions PropertyIf $a, b,$ and $c$ are numbers where $b≠0$ , $c≠0$ , then $\\frac{a}{b}=\\frac{a⋅c}{b⋅c}$ ."
+  ]
+ },
+ "bruch": {
+  "src": "prealgebra-2e/m81289",
+  "sec": "fs-id1935579",
+  "items": [
+   "Find the least common denominator (LCD) of two fractions.Factor each denominator into its primes.\nList the primes, matching primes in columns when possible.\nBring down the columns.\nMultiply the factors. The product is the LCM of the denominators.\nThe LCM of the denominators is the LCD of the fractions.",
+   "Add or subtract fractions with different denominators.Find the LCD.\nConvert each fraction to an equivalent form with the LCD as the denominator.\nAdd or subtract the fractions.\nWrite the result in simplified form."
+  ]
+ },
+ "bruchmal": {
+  "src": "prealgebra-2e/m81286",
+  "sec": "fs-id1790063",
+  "items": [
+   "Simplify a fraction.Rewrite the numerator and denominator to show the common factors. If needed, factor the numerator and denominator into prime numbers.\nSimplify, using the equivalent fractions property, by removing common factors.\nMultiply any remaining factors.",
+   "ReciprocalA number and its reciprocal have a product of $1$ . $\\frac{a}{b}⋅\\frac{b}{a}=1$\nOpposite\nAbsolute Value\nReciprocal\n\nhas opposite sign\nis never negative\nhas same sign, fraction inverts",
+   "Fraction DivisionIf $a,b,c,$ and $d$ are numbers where $b≠0$ , $c≠0$ and $d≠0$ , then\n\n$\\frac{a}{b}÷\\frac{c}{d}=\\frac{a}{b}⋅\\frac{d}{c}$\nTo divide fractions, multiply the first fraction by the reciprocal of the second."
+  ]
+ },
+ "gemischt": {
+  "src": "prealgebra-2e/m81285",
+  "sec": "fs-id2926854",
+  "items": [
+   "Mixed NumbersA mixed number consists of a whole number $a$ and a fraction $\\frac{b}{c}$ where $c≠0$ .\nIt is written as follows: $a\\frac{b}{c} c≠0$",
+   "Proper and Improper FractionsThe fraction $\\frac{a}{b}$ is a proper fraction if $a<b$ and an improper fraction if $a≥b$ .",
+   "Convert an improper fraction to a mixed number.Divide the denominator into the numerator.\nIdentify the quotient, remainder, and divisor.\nWrite the mixed number as quotient $\\frac{remainder}{divisor}$ .",
+   "Convert a mixed number to an improper fraction.Multiply the whole number by the denominator.Add the numerator to the product found in Step 1.Write the final sum over the original denominator."
+  ]
+ },
+ "dezimal": {
+  "src": "prealgebra-2e/m81298",
+  "sec": "fs-id1389226",
+  "items": [
+   "Convert a Fraction to a Decimal To convert a fraction to a decimal, divide the numerator of the fraction by the denominator of the fraction."
+  ]
+ },
+ "potenz": {
+  "src": "prealgebra-2e/m81335",
+  "sec": "fs-id1915572",
+  "items": [
+   "This is read $a$ to the $m^{th}$ power.",
+   "Product Property of Exponents\n\nIf $a$ is a real number and $m,n$ are counting numbers, then\n\n$a^{m}·a^{n}=a^{m+n}$\nTo multiply with like bases, add the exponents.",
+   "Power Property for Exponents\nIf $a$ is a real number and $m,n$ are counting numbers, then $(a^{m})^{n}=a^{m⋅n}$",
+   "Product to a Power Property for Exponents\nIf $a$ and $b$ are real numbers and $m$ is a whole number, then$(ab)^{m}=a^{m}b^{m}$"
+  ]
+ },
+ "prozent": {
+  "src": "prealgebra-2e/m81311",
+  "sec": "fs-id1166491411110",
+  "items": [
+   "Percent Proportion\nThe amount is to the base as the percent is to 100. $\\frac{amount}{base}=\\frac{percent}{100}$"
+  ]
+ },
+ "binom": {
+  "src": "elementary-algebra-2e/m82508",
+  "sec": "fs-id1169596457031",
+  "items": [
+   "To square a binomial: square the first term, square the last term, double their product.",
+   "The product is called a difference of squares."
+  ]
+ },
+ "ausmult": {
+  "src": "prealgebra-2e/m81336",
+  "sec": "fs-id1172494913975",
+  "items": [
+   "Multiplying Two Binomials: To multiply binomials, use the:\nDistributive Property\nFOIL Method\nVertical Method",
+   "Multiplying a Trinomial by a Binomial: To multiply a trinomial by a binomial, use the:\nDistributive Property\nVertical Method"
+  ]
+ },
+ "lingl": {
+  "src": "elementary-algebra-2e/m82467",
+  "sec": "fs-id1166503508276",
+  "items": [
+   "General Strategy for Solving Linear Equations\nSimplify each side of the equation as much as possible.\n\nUse the Distributive Property to remove any parentheses.\n\nCombine like terms.\nCollect all the variable terms on one side of the equation.\n\nUse the Addition or Subtraction Property of Equality.\nCollect all the constant terms on the other side of the equation.\n\nUse the Addition or Subtraction Property of Equality.\nMake the coefficient of the variable term to equal to 1.\n\nUse the Multiplication or Division Property of Equality.\n\nState the solution to the equation.\nCheck the solution.\n\nSubstitute the solution into the original equation."
+  ]
+ },
+ "umstellen": {
+  "src": "prealgebra-2e/m81329",
+  "sec": "fs-id1169912206864",
+  "items": [
+   "Distance, Rate, and Time\n $d=rt$"
+  ]
+ },
+ "quadrat": {
+  "src": "elementary-algebra-2e/m82557",
+  "sec": "fs-id1166502082670",
+  "items": [
+   "Quadratic Formula The solutions to a quadratic equation of the form $ax^{2}+bx+c=0,$ $a≠0$ are given by the formula:\n\n$x=\\frac{−b±\\sqrt{b^{2}−4ac}}{2a}$",
+   "Solve a Quadratic Equation Using the Quadratic Formula\n\nTo solve a quadratic equation using the Quadratic Formula.\nWrite the quadratic formula in standard form. Identify the $a,b,c$ values.\nWrite the quadratic formula. Then substitute in the values of $a,b,c.$\nSimplify.\nCheck the solutions.",
+   "Using the Discriminant, $b^{2}−4ac$ , to Determine the Number of Solutions of a Quadratic Equation\n\nFor a quadratic equation of the form $ax^{2}+bx+c=0,$ $a≠0,$ \nif $b^{2}−4ac>0$ , the equation has 2 solutions.\nif $b^{2}−4ac=0$ , the equation has 1 solution.\nif $b^{2}−4ac<0$ , the equation has no real solutions.",
+   "To identify the most appropriate method to solve a quadratic equation:\nTry Factoring first. If the quadratic factors easily this method is very quick.\nTry the Square Root Property next. If the equation fits the form $ax^{2}=k$ or $a(x−h)^{2}=k$ , it can easily be solved by using the Square Root Property.\nUse the Quadratic Formula. Any other quadratic equation is best solved by using the Quadratic Formula."
+  ]
+ },
+ "linfkt": {
+  "src": "elementary-algebra-2e/m82485",
+  "sec": "fs-id1169594137947",
+  "items": [
+   "The slope–intercept form of an equation of a line with slope $m$ and y-intercept, $(0,b)$ is, $y=mx+b$ .",
+   "Graph a Line Using its Slope and y-Intercept\nFind the slope-intercept form of the equation of the line.\nIdentify the slope and y-intercept.\nPlot the y-intercept.\nUse the slope formula $m=\\frac{rise}{run}$ to identify the rise and the run.\nStarting at the y-intercept, count out the rise and run to mark the second point.\nConnect the points with a line.",
+   "Strategy for Choosing the Most Convenient Method to Graph a Line: Consider the form of the equation.\nIf it only has one variable, it is a vertical or horizontal line.\n $x=a$ is a vertical line passing through the x-axis at $a$ .\n $y=b$ is a horizontal line passing through the y-axis at $b$ .\nIf $y$ is isolated on one side of the equation, in the form $y=mx+b$ , graph by using the slope and y-intercept.\n\nIdentify the slope and y-intercept and then graph.\nIf the equation is of the form $Ax+By=C$ , find the intercepts.\n\nFind the x- and y-intercepts, a third point, and then graph.",
+   "Parallel lines are lines in the same plane that do not intersect.\nParallel lines have the same slope and different y-intercepts.\nIf m1 and m2 are the slopes of two parallel lines then $m_{1}=m_{2}.$\nParallel vertical lines have different x-intercepts."
+  ]
+ },
+ "nullst": {
+  "src": "algebra-and-trigonometry-2e/m51252",
+  "sec": "fs-id2721419",
+  "items": [
+   "Finding the x-and y-intercepts can define the graph of a line. These are the points where the graph crosses the axes.."
+  ]
+ },
+ "quadfkt": {
+  "src": "intermediate-algebra-2e/m81404",
+  "sec": "fs-id1169147982432",
+  "items": [
+   "Parabola Orientation\nFor the graph of the quadratic function $f(x)=ax^{2}+bx+c,$ if\na > 0, the parabola opens upward.\na < 0, the parabola opens downward.",
+   "Axis of Symmetry and Vertex of a Parabola The graph of the function $f(x)=ax^{2}+bx+c$ is a parabola where:\nthe axis of symmetry is the vertical line $x=−\\frac{b}{2a}.$\nthe vertex is a point on the axis of symmetry, so its x-coordinate is $−\\frac{b}{2a}.$\nthe y-coordinate of the vertex is found by substituting $x=−\\frac{b}{2a}$ into the quadratic equation.",
+   "How to graph a quadratic function using properties.\nDetermine whether the parabola opens upward or downward.\nFind the equation of the axis of symmetry.\nFind the vertex.\nFind the y-intercept. Find the point symmetric to the y-intercept across the axis of symmetry.\nFind the x-intercepts. Find additional points if needed.\nGraph the parabola.",
+   "Minimum or Maximum Values of a Quadratic Equation\nThe y-coordinate of the vertex of the graph of a quadratic equation is the\nminimum value of the quadratic equation if the parabola opens upward.\nmaximum value of the quadratic equation if the parabola opens downward."
+  ]
+ },
+ "potfkt": {
+  "src": "precalculus-2e/m49346",
+  "sec": "fs-id1165137731646",
+  "items": [
+   "A power function is a variable base raised to a number power..",
+   "The end behavior depends on whether the power is even or odd..",
+   "A polynomial function is the sum of terms, each of which consists of a transformed power function with positive whole number power..",
+   "The degree of a polynomial function is the highest power of the variable that occurs in a polynomial. The term containing the highest power of the variable is called the leading term. The coefficient of the leading term is called the leading coefficient.."
+  ]
+ },
+ "umkehr": {
+  "src": "intermediate-algebra-2e/m81408",
+  "sec": "fs-id1167829906171",
+  "items": [
+   "Horizontal Line Test: If every horizontal line, intersects the graph of a function in at most one point, it is a one-to-one function.",
+   "Inverse of a Function Defined by Ordered Pairs: If $f(x)$ is a one-to-one function whose ordered pairs are of the form $(x,y),$ then its inverse function $f^{−1}(x)$ is the set of ordered pairs $(y,x).$",
+   "Inverse Functions: For every $x$ in the domain of one-to-one function $f$ and $f^{−1},$ \n\n$f^{−1}(f(x)) & = & x \\\\ f(f^{−1}(x)) & = & x$",
+   "How to Find the Inverse of a One-to-One Function:\nSubstitute y for $f(x).$\nInterchange the variables x and y.\nSolve for y.\nSubstitute $f^{−1}(x)$ for $y.$\nVerify that the functions are inverses."
+  ]
+ },
+ "elnfkt": {
+  "src": "calculus-volume-1/m53586",
+  "sec": "fs-id1169738233608",
+  "items": [
+   "On the basis of the assumption that the exponential function $y=b^{x},b>0$ is continuous everywhere and differentiable at 0, this function is differentiable everywhere and there is a formula for its derivative.",
+   "We can use a formula to find the derivative of $y=ln x,$ and the relationship $log_{b}x=\\frac{ln x}{ln b}$ allows us to extend our differentiation formulas to include logarithms with arbitrary bases.",
+   "Logarithmic differentiation allows us to differentiate functions of the form $y=g(x)^{f(x)}$ or very complex functions by taking the natural logarithm of both sides and exploiting the properties of logarithms before differentiating."
+  ]
+ },
+ "rechteck": {
+  "src": "prealgebra-2e/m81332",
+  "sec": "fs-id2024672",
+  "items": [
+   "Properties of Rectangles\n Rectangles have four sides and four right (90°) angles.\n The lengths of opposite sides are equal.\n The perimeter, $P$ , of a rectangle is the sum of twice the length and twice the width.\n $P=2L+2W$\n The area, $A$ , of a rectangle is the length times the width.\n $A=L⋅W$"
+  ]
+ },
+ "quader": {
+  "src": "prealgebra-2e/m81328",
+  "sec": "fs-id1609891",
+  "items": [
+   "Volume and Surface Area of a Rectangular Solid\n $V=LWH$\n\n$S=2LH+2LW+2WH$",
+   "Volume and Surface Area of a Cube\n $V=s^{3}$\n\n$S=6s^{2}$"
+  ]
+ },
+ "prisma": {
+  "src": "prealgebra-2e/m81328",
+  "sec": "fs-id1609891",
+  "items": [
+   "Volume and Surface Area of a Cylinder\n $V=πr^{2}h$\n\n$S=2πr^{2}+2πrh$"
+  ]
+ },
+ "pyramide": {
+  "src": "prealgebra-2e/m81328",
+  "sec": "fs-id1609891",
+  "items": []
+ },
+ "kugel": {
+  "src": "prealgebra-2e/m81328",
+  "sec": "fs-id1609891",
+  "items": [
+   "Volume and Surface Area of a Sphere\n $V=\\frac{4}{3}πr^{3}$\n\n$S=4πr^{2}$"
+  ]
+ },
+ "haeufig": {
+  "src": "introductory-statistics-2e/m46882",
+  "sec": "fs-idm13164064",
+  "items": [
+   "When organizing data, it is important to know how many times a value appears. How many statistics students study five hours or more for an exam? What percent of families on our block own two pets? Frequency, relative frequency, and cumulative relative frequency are measures that answer questions like these."
+  ]
+ },
+ "mittel": {
+  "src": "introductory-statistics-2e/m46928",
+  "sec": "fs-idm7033248",
+  "items": [
+   "The mean and the median can be calculated to help you find the \"center\" of a data set. The mean is the best estimate for the actual data set, but the median is the best measurement when a data set contains several outliers or extreme values. The mode will tell you the most frequently occurring datum (or data) in your data set. The mean, median, and mode are extremely helpful when you need to analyze your data, but if your data set consists of ranges which lack specific values, the mean may seem impossible to calculate. However, the mean can be approximated if you add the lower boundary with the upper boundary and divide by two to find the midpoint of each interval. Multiply each midpoint by the number of values found in the corresponding range. Divide the sum of these values by the total number of data values in the set."
+  ]
+ },
+ "vierfeld": {
+  "src": "introductory-statistics-2e/m46935",
+  "sec": "fs-idm68934880",
+  "items": [
+   "There are several tools you can use to help organize and sort data when calculating probabilities. Contingency tables help display data and are particularly useful when calculating probabilites that have multiple dependent variables."
+  ]
+ },
+ "unabh": {
+  "src": "introductory-statistics-2e/m46948",
+  "sec": "fs-idm1912144",
+  "items": [
+   "Two events A and B are independent if the knowledge that one occurred does not affect the chance the other occurs. If two events are not independent, then we say that they are dependent.",
+   "In sampling with replacement, each member of a population is replaced after it is picked, so that member has the possibility of being chosen more than once, and the events are considered to be independent. In sampling without replacement, each member of a population may be chosen only once, and the events are considered not to be independent. When events do not share outcomes, they are mutually exclusive of each other."
+  ]
+ },
+ "kombi": {
+  "src": "precalculus-2e/m49448",
+  "sec": "fs-id1165137772409",
+  "items": []
+ },
+ "diffq": {
+  "src": "calculus-volume-1/m53573",
+  "sec": "fs-id1169737935217",
+  "items": [
+   "The derivative of a function $f(x)$ is the function whose value at $x$ is $f^{′}(x).$",
+   "The graph of a derivative of a function $f(x)$ is related to the graph of $f(x).$ Where $f(x)$ has a tangent line with positive slope, $f^{′}(x)>0.$ Where $f(x)$ has a tangent line with negative slope, $f^{′}(x)<0.$ Where $f(x)$ has a horizontal tangent line, $f^{′}(x)=0.$",
+   "Higher-order derivatives are derivatives of derivatives, from the second derivative to the $nth$ derivative."
+  ]
+ },
+ "ableitregeln": {
+  "src": "calculus-volume-1/m53575",
+  "sec": "fs-id1169736659062",
+  "items": [
+   "The derivative of a constant function is zero.",
+   "The derivative of a power function is a function in which the power on $x$ becomes the coefficient of the term and the power on $x$ in the derivative decreases by 1.",
+   "The derivative of a constant c multiplied by a function f is the same as the constant multiplied by the derivative.",
+   "The derivative of the sum of a function f and a function g is the same as the sum of the derivative of f and the derivative of g."
+  ]
+ },
+ "produktregel": {
+  "src": "calculus-volume-1/m53581",
+  "sec": "fs-id1169736594101",
+  "items": [
+   "The chain rule allows us to differentiate compositions of two or more functions. It states that for $h(x)=f(g(x)),$ \n\n$h^{′}(x)=f^{′}(g(x))g^{′}(x).$\n\nIn Leibniz’s notation this rule takes the form\n\n$\\frac{dy}{dx}=\\frac{dy}{du}·\\frac{du}{dx}.$",
+   "We can use the chain rule with other rules that we have learned, and we can derive formulas for some of them.",
+   "The chain rule combines with the power rule to form a new rule:\n\n$If h(x)=(g(x))^{n},then h^{′}(x)=n(g(x))^{n−1}g^{′}(x).$",
+   "When applied to the composition of three functions, the chain rule can be expressed as follows: If $h(x)=f(g(k(x))),$ then $h^{′}(x)=f^{′}(g(k(x))g^{′}(k(x))k^{′}(x).$"
+  ]
+ },
+ "kurven": {
+  "src": "calculus-volume-1/m53613",
+  "sec": "fs-id1165042606819",
+  "items": [
+   "If $c$ is a critical point of $f$ and $f^{′}(x)>0$ for $x<c$ and $f^{′}(x)<0$ for $x>c,$ then $f$ has a local maximum at $c.$",
+   "If $c$ is a critical point of $f$ and $f^{′}(x)<0$ for $x<c$ and $f^{′}(x)>0$ for $x>c,$ then $f$ has a local minimum at $c.$",
+   "If $f^{′}(c)=0$ and $f^{″}(c)>0,$ then $f$ has a local minimum at $c.$",
+   "If $f^{′}(c)=0$ and $f^{″}(c)<0,$ then $f$ has a local maximum at $c.$"
+  ]
+ },
+ "stamm": {
+  "src": "calculus-volume-1/m53621",
+  "sec": "fs-id1165043396312",
+  "items": [
+   "If $F$ is an antiderivative of $f,$ then every antiderivative of $f$ is of the form $F(x)+C$ for some constant $C.$",
+   "Solving the initial-value problem\n\n$\\frac{dy}{dx}=f(x),y(x_{0})=y_{0}$\n\nrequires us first to find the set of antiderivatives of $f$ and then to look for the particular antiderivative that also satisfies the initial condition."
+  ]
+ },
+ "skalar": {
+  "src": "calculus-volume-3/m53902",
+  "sec": "fs-id1163723268353",
+  "items": [
+   "The dot product, or scalar product, of two vectors $u=〈u_{1},u_{2},u_{3}〉$ and $v=〈v_{1},v_{2},v_{3}〉$ is $u·v=u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}.$",
+   "The dot product satisfies the following properties:\n$u·v=v·u$\n$u·(v+w)=u·v+u·w$\n$c(u·v)=(cu)·v=u·(cv)$\n$v·v=‖v‖^{2}$",
+   "The dot product of two vectors can be expressed, alternatively, as $u·v=‖u‖‖v‖cos θ.$ This form of the dot product is useful for finding the measure of the angle formed by two vectors.",
+   "The angles formed by a nonzero vector and the coordinate axes are called the direction angles for the vector. The cosines of these angles are known as the direction cosines."
+  ]
+ },
+ "geschw": {
+  "src": "physics/m54104",
+  "sec": "fs-id1167066058151",
+  "items": [
+   "Average speed is a scalar quantity that describes distance traveled divided by the time during which the motion occurs.",
+   "Velocity is a vector quantity that describes the speed and direction of an object.",
+   "Average velocity is displacement over the time period during which the displacement occurs. If the velocity is constant, then average velocity and instantaneous velocity are the same."
+  ]
+ },
+ "beschl": {
+  "src": "physics/m54123",
+  "sec": "fs-idm9378240",
+  "items": [
+   "Acceleration is the rate of change of velocity. Its magnitude is expressed in units of m/s2.",
+   "The components of acceleration may be positive or negative."
+  ]
+ },
+ "dichte": {
+  "src": "college-physics-2e/m42187",
+  "sec": "fs-id1198403",
+  "items": [
+   "Density is the mass per unit volume of a substance or object. In equation form, density is defined as\n $ρ=\\frac{m}{V}.$",
+   "The SI unit of density is $kg/m^{3}$ ."
+  ]
+ },
+ "hooke": {
+  "src": "physics/m54154",
+  "sec": "fs-id1167066810839",
+  "items": [
+   "The simplest type of oscillations are related to systems that can be described by Hooke’s law."
+  ]
+ },
+ "impuls": {
+  "src": "physics/m54202",
+  "sec": "fs-id1167066770062",
+  "items": [
+   "The law of conservation of momentum is written ptot = constant or ptot = p′tot (isolated system), where ptot is the initial total momentum and p′tot is the total momentum some time later.",
+   "Conservation of momentum applies only when the net external force is zero, within the defined system."
+  ]
+ },
+ "gravitation": {
+  "src": "college-physics-2e/m42143",
+  "sec": "fs-id3081284",
+  "items": [
+   "Newton’s universal law of gravitation: Every particle in the universe attracts every other particle with a force along a line joining them. The force is directly proportional to the product of their masses and inversely proportional to the square of the distance between them. In equation form, this is\n $F=G\\frac{mM}{r^{2}},$where F is the magnitude of the gravitational force. $G$ is the gravitational constant, given by $G=6.674×10^{–11} N⋅m^{2}/kg^{2}$ .",
+   "Newton’s law of gravitation applies universally."
+  ]
+ },
+ "energie": {
+  "src": "college-physics-2e/m42148",
+  "sec": "fs-id1683344",
+  "items": [
+   "Work done against gravity in lifting an object becomes potential energy of the object-Earth system.",
+   "The change in gravitational potential energy, $ΔPE_{g}$ , is $ΔPE_{g}=mgh$ , with $h$ being the increase in height and $g$ the acceleration due to gravity.",
+   "The gravitational potential energy of an object near Earth’s surface is due to its position in the mass-Earth system. Only differences in gravitational potential energy, $ΔPE_{g}$ , have physical significance.",
+   "As an object descends without friction, its gravitational potential energy changes into kinetic energy corresponding to increasing speed, so that $ΔKE= −ΔPE_{g}$ ."
+  ]
+ },
+ "strom": {
+  "src": "college-physics-2e/m42341",
+  "sec": "fs-id2206674",
+  "items": [
+   "Electric current $I$ is the rate at which charge flows, given by\n\n$I=\\frac{ΔQ}{Δt},$\n\n where $ΔQ$ is the amount of charge passing through an area in time $Δt$ .",
+   "The SI unit for current is the ampere (A), where $1 A=1 C/s.$",
+   "Electrical signals travel at speeds about $10^{12}$ times greater than the drift velocity of free electrons."
+  ]
+ },
+ "ohm": {
+  "src": "college-physics-2e/m42344",
+  "sec": "fs-id1427157",
+  "items": [
+   "A simple circuit is one in which there is a single voltage source and a single resistance.",
+   "One statement of Ohm’s law gives the relationship between current\n $I$ ,\nvoltage\n $V$ ,\nand resistance\n $R$ \nin a simple circuit to be\n $I=\\frac{V}{R}.$",
+   "Resistance has units of ohms ( $Ω$ ), related to volts and amperes by $1 Ω=1 V/A$ ."
+  ]
+ },
+ "schaltung": {
+  "src": "college-physics-2e/m42356",
+  "sec": "fs-id2663783",
+  "items": [
+   "The total resistance of an electrical circuit with resistors wired in a series is the sum of the individual resistances: $R_{s}=R_{1}+R_{2}+R_{3}+....$",
+   "Each resistor in a series circuit has the same amount of current flowing through it.",
+   "The voltage drop, or power dissipation, across each individual resistor in a series is different, and their combined total adds up to the power source input.",
+   "The total resistance of an electrical circuit with resistors wired in parallel is less than the lowest resistance of any of the components and can be determined using the formula:\n $\\frac{1}{R_{p}}=\\frac{1}{R_{1}}+\\frac{1}{R_{2}}+\\frac{1}{R_{3}}+....$"
+  ]
+ },
+ "efeld": {
+  "src": "college-physics-2e/m42312",
+  "sec": "fs-id2401527",
+  "items": [
+   "Drawings of electric field lines are useful visual tools. The properties of electric field lines for any charge distribution are that:",
+   "Field lines must begin on positive charges and terminate on negative charges, or at infinity in the hypothetical case of isolated charges.",
+   "The number of field lines leaving a positive charge or entering a negative charge is proportional to the magnitude of the charge.",
+   "The strength of the field is proportional to the closeness of the field lines—more precisely, it is proportional to the number of lines per unit area perpendicular to the lines."
+  ]
+ },
+ "coulomb": {
+  "src": "college-physics-2e/m42308",
+  "sec": "fs-id3122801",
+  "items": [
+   "Frenchman Charles Coulomb was the first to publish the mathematical equation that describes the electrostatic force between two objects.",
+   "Coulomb’s law gives the magnitude of the force between point charges. It is\n $F=k\\frac{|q_{1}q_{2}|}{r^{2}},$where $q_{1}$ and $q_{2}$ are two point charges separated by a distance $r$ , and\n $k≈8.99×10^{9} N·m^{2}/C^{2}$",
+   "This Coulomb force is extremely basic, since most charges are due to point-like particles. It is responsible for all electrostatic effects and underlies most macroscopic forces.",
+   "The Coulomb force is extraordinarily strong compared with the gravitational force, another basic force—but unlike gravitational force it can cancel, since it can be either attractive or repulsive."
+  ]
+ },
+ "kondensator": {
+  "src": "college-physics-2e/m42333",
+  "sec": "fs-id1309916",
+  "items": [
+   "The capacitance $C$ is the amount of charge stored per volt, or\n $C=\\frac{Q}{V}.$",
+   "The capacitance of a parallel plate capacitor is $C=ε_{0} \\frac{A}{d}$ , when the plates are separated by air or free space. $ε_{0} $ is called the permittivity of free space.",
+   "A parallel plate capacitor with a dielectric between its plates has a capacitance given by\n\n$C=κε_{0} \\frac{A}{d},$\n\nwhere $κ$ is the dielectric constant of the material."
+  ]
+ },
+ "bfeld": {
+  "src": "college-physics-2e/m42372",
+  "sec": "fs-id1907447",
+  "items": [
+   "Magnetic fields exert a force on a moving charge q, the magnitude of which is\n $F=qvB sin θ,$\nwhere $θ$ is the angle between the directions of $v$ and $B$ .",
+   "The SI unit for magnetic field strength $B$ is the tesla (T), which is related to other units by\n $1 T=\\frac{1 N}{C⋅m/s}=\\frac{1 N}{A⋅m}.$",
+   "The direction of the force on a moving charge is given by right hand rule 1 (RHR-1): Point the thumb of the right hand in the direction of $v$ , the fingers in the direction of $B$ , and a perpendicular to the palm points in the direction of $F$ .",
+   "The force is perpendicular to the plane formed by $v$ and $B$ . Since the force is zero if $v$ is parallel to $B$ , charged particles often follow magnetic field lines rather than cross them."
+  ]
+ },
+ "induktion": {
+  "src": "college-physics-2e/m42392",
+  "sec": "fs-id1169738257666",
+  "items": [
+   "Faraday’s law of induction states that the emfinduced by a change in magnetic flux is\n $emf=−N\\frac{ΔΦ}{Δt}$when flux changes by $ΔΦ$ in a time $Δt$ .",
+   "If emf is induced in a coil, $N$ is its number of turns.",
+   "The minus sign means that the emf creates a current $I$ and magnetic field $B$ that oppose the change in flux $ΔΦ$ —this opposition is known as Lenz’s law."
+  ]
+ },
+ "spule": {
+  "src": "college-physics-2e/m42420",
+  "sec": "fs-id1169738089025",
+  "items": [
+   "Inductance is the property of a device that tells how effectively it induces an emf in another device."
+  ]
+ },
+ "rcglied": {
+  "src": "college-physics-2e/m42363",
+  "sec": "fs-id1570905",
+  "items": [
+   "An $RC$ circuit is one that has both a resistor and a capacitor.",
+   "The time constant $τ$ for an $RC$ circuit is $τ=RC$ .",
+   "When an initially uncharged ( $V_{0}=0$ at $t=0$ ) capacitor in series with a resistor is charged by a DC voltage source, the voltage rises, asymptotically approaching the emf of the voltage source; as a function of time,\n $V=emf(1−e^{−t/RC})(charging).$",
+   "Within the span of each time constant $τ$ , the voltage rises by 0.632 of the remaining value, approaching the final voltage asymptotically."
+  ]
+ },
+ "brechung": {
+  "src": "physics/m54365",
+  "sec": "fs-id1167065746620",
+  "items": [
+   "The index of refraction for a material is given by the speed of light in a vacuum divided by the speed of light in that material.",
+   "Snell’s law states the relationship between indices of refraction, the incident angle, and the angle of refraction.",
+   "The critical angle, $θ_{c}$ , determines whether total internal refraction can take place, and can be calculated according to $θ_{c}=sin^{−1}(\\frac{n_{2}}{n_{1}})$ ."
+  ]
+ },
+ "schwingung": {
+  "src": "physics/m54154",
+  "sec": "fs-id1167066810839",
+  "items": [
+   "An oscillation is a back and forth motion of an object between two points of deformation.",
+   "The simplest type of oscillations are related to systems that can be described by Hooke’s law.",
+   "Periodic motion is a repetitious oscillation.",
+   "The time for one oscillation is the period T."
+  ]
+ },
+ "interferenz": {
+  "src": "college-physics-2e/m42508",
+  "sec": "fs-id1169735585040",
+  "items": [
+   "Young’s double slit experiment gave definitive proof of the wave character of light."
+  ]
+ },
+ "bragg": {
+  "src": "college-physics-2e/m42599",
+  "sec": "fs-id2991474",
+  "items": []
+ },
+ "kern": {
+  "src": "physics/m54580",
+  "sec": "fs-id1167061216890",
+  "items": [
+   "The structure of the nucleus is defined by its two nucleons, the neutron and proton.",
+   "Atomic numbers and mass numbers are used to differentiate between various atoms and isotopes. Those numbers can be combined into an easily recognizable form called a nuclide.",
+   "The size and stability of the nucleus is based upon two forces: the electromagnetic force and strong nuclear force.",
+   "Radioactive decay is the alteration of the nucleus through the emission of particles or energy."
+  ]
+ },
+ "zerfall": {
+  "src": "college-physics-2e/m42636",
+  "sec": "fs-id2384443",
+  "items": [
+   "Half-life $t_{1/2}$ is the time in which there is a 50% chance that a nucleus will decay. The number of nuclei $N$ as a function of time is$N=N_{0}e^{−λt},$\n\nwhere $N_{0}$ is the number present at $t=0$ , and $λ$ is the decay constant, related to the half-life by\n$λ=\\frac{0.693}{t_{1/2}}.$",
+   "One of the applications of radioactive decay is radioactive dating, in which the age of a material is determined by the amount of radioactive decay that occurs. The rate of decay is called the activity $R$ :$R=\\frac{ΔN}{Δt}.$",
+   "The activity $R$ of a source is related to $N$ and $t_{1/2}$ by$R=\\frac{0.693N}{t_{1/2}}.$",
+   "Since $N$ has an exponential behavior as in the equation $N=N_{0}e^{−λt}$ , the activity also has an exponential behavior, given by$R=R_{0}e^{−λt},$\nwhere $R_{0}$ is the activity at $t=0$ ."
+  ]
+ },
+ "masse": {
+  "src": "college-physics-2e/m42640",
+  "sec": "fs-id3046826",
+  "items": [
+   "The binding energy (BE) of a nucleus is the energy needed to separate it into individual protons and neutrons. In terms of atomic masses, $BE={[Zm(^{1}H)+Nm_{n}]−m(^{A}X)}c^{2},$\nwhere $m^{1}H$ is the mass of a hydrogen atom, $m^{A}X$ is the atomic mass of the nuclide, and $m_{n}$ is the mass of a neutron. Patterns in the binding energy per nucleon, $BE/A$ , reveal details of the nuclear force. The larger the $BE/A$ , the more stable the nucleus."
+  ]
+ },
+ "photon": {
+  "src": "physics/m54559",
+  "sec": "fs-id1167062312031",
+  "items": [
+   "The photoelectric effect is the process in which EM radiation ejects electrons from a material.",
+   "Einstein proposed photons to be quanta of EM radiation having energy $E=hf,$ where fis the frequency of the radiation.",
+   "All EM radiation is composed of photons. As Einstein explained, all characteristics of the photoelectric effect are due to the interaction of individual photons with individual electrons.",
+   "The maximum kinetic energy KEe of ejected electrons (photoelectrons) is given by $KE_{e}=hf−BE,$ where hfis the photon energy and BE is the binding energy (or work function) of the electron in the particular material."
+  ]
+ },
+ "debroglie": {
+  "src": "college-physics-2e/m42576",
+  "sec": "fs-id2298533",
+  "items": [
+   "Particles of matter also have a wavelength, called the de Broglie wavelength, given by $λ=\\frac{h}{p}$ , where $p$ is momentum.",
+   "Matter is found to have the same interference characteristics as any other wave."
+  ]
+ },
+ "unschaerfe": {
+  "src": "college-physics-2e/m42579",
+  "sec": "fs-id1742775",
+  "items": [
+   "Another consequence of the wave character of all particles is the Heisenberg uncertainty principle, which limits the precision with which certain physical quantities can be known simultaneously. For position and momentum, the uncertainty principle is $ΔxΔp≥\\frac{h}{4π}$ , where $Δx$ is the uncertainty in position and $Δp$ is the uncertainty in momentum.",
+   "For energy and time, the uncertainty principle is $ΔEΔt≥\\frac{h}{4π}$ where $ΔE$ is the uncertainty in energy and $Δt$ is the uncertainty in time."
+  ]
+ },
+ "wasserstoff": {
+  "src": "college-physics-2e/m42596",
+  "sec": "fs-id3064103",
+  "items": [
+   "The planetary model of the atom pictures electrons orbiting the nucleus in the way that planets orbit the sun. Bohr used the planetary model to develop the first reasonable theory of hydrogen, the simplest atom. Atomic and molecular spectra are quantized, with hydrogen spectrum wavelengths given by the formula\n $\\frac{1}{λ}=R\\frac{1}{n_{f}^{2}}−\\frac{1}{n_{i}^{2}},$\n where $λ$ is the wavelength of the emitted EM radiation and $R$ is the Rydberg constant, which has the value\n $R=1.097×10^{7} m^{−1}.$",
+   "Bohr correctly proposed that the energy and radii of the orbits of electrons in atoms are quantized, with energy for transitions between orbits given by\n $ΔE=hf=E_{i}−E_{f},$where $ΔE$ is the change in energy between the initial and final orbits and $hf$ is the energy of an absorbed or emitted photon. It is useful to plot orbital energies on a vertical graph called an energy-level diagram.",
+   "Bohr proposed that the allowed orbits are circular and must have quantized orbital angular momentum given by $L=m_{e}vr_{n}=n\\frac{h}{2π}n=1, 2, 3 …,$where $L$ is the angular momentum, $r_{n}$ is the radius of the $nth$ orbit, and $h$ is Planck’s constant. For all one-electron (hydrogen-like) atoms, the radius of an orbit is given by\n $r_{n}=\\frac{n^{2}}{Z}a_{B}(allowed orbits n=1, 2, 3, ...),$ $Z$ is the atomic number of an element (the number of electrons is has when neutral) and $a_{B}$ is defined to be the Bohr radius, which is\n $a_{B}=\\frac{h^{2}}{4π^{2}m_{e}kq_{e}^{2}}=0.529×10^{−10} m.$",
+   "Furthermore, the energies of hydrogen-like atoms are given by\n $E_{n}=−\\frac{Z^{2}}{n^{2}}E_{0}n=1, 2, 3 ...,$where $E_{0}$ is the ground-state energy and is given by\n $E_{0}=\\frac{2π^{2}q_{e}^{4}m_{e}k^{2}}{h^{2}}=13.6 eV.$\nThus, for hydrogen,\n$E_{n}=−\\frac{13.6 eV}{n^{2}}n=1, 2, 3 ....$"
+  ]
+ },
+ "stoffmenge": {
+  "src": "chemistry-2e/m68700",
+  "sec": "fs-idp1413072",
+  "items": [
+   "The formula mass of a substance is the sum of the average atomic masses of each atom represented in the chemical formula and is expressed in atomic mass units. The formula mass of a covalent compound is also called the molecular mass. A convenient amount unit for expressing very large numbers of atoms or molecules is the mole. Experimental measurements have determined the number of entities composing 1 mole of substance to be 6.022 $×$ 1023, a quantity called Avogadro’s number. The mass in grams of 1 mole of substance is its molar mass. Due to the use of the same reference substance in defining the atomic mass unit and the mole, the formula mass (amu) and molar mass (g/mol) for any substance are numerically equivalent (for example, one H2O molecule weighs approximately18 amu and 1 mole of H2O molecules weighs approximately 18 g)."
+  ]
+ },
+ "molvol": {
+  "src": "chemistry-2e/m68751",
+  "sec": "fs-idp68486960",
+  "items": [
+   "The behavior of gases can be described by several laws based on experimental observations of their properties. The pressure of a given amount of gas is directly proportional to its absolute temperature, provided that the volume does not change (Amontons’s law). The volume of a given gas sample is directly proportional to its absolute temperature at constant pressure (Charles’s law). The volume of a given amount of gas is inversely proportional to its pressure when temperature is held constant (Boyle’s law). Under the same conditions of temperature and pressure, equal volumes of all gases contain the same number of molecules (Avogadro’s law)."
+  ]
+ },
+ "formel": {
+  "src": "chemistry-2e/m68702",
+  "sec": "fs-idm130412048",
+  "items": [
+   "The chemical identity of a substance is defined by the types and relative numbers of atoms composing its fundamental entities (molecules in the case of covalent compounds, ions in the case of ionic compounds). A compound’s percent composition provides the mass percentage of each element in the compound, and it is often experimentally determined and used to derive the compound’s empirical formula. The empirical formula mass of a covalent compound may be compared to the compound’s molecular or molar mass to derive a molecular formula."
+  ]
+ },
+ "oxzahl": {
+  "src": "chemistry-2e/m68710",
+  "sec": "fs-idm51820592",
+  "items": [
+   "Chemical reactions are classified according to similar patterns of behavior. A large number of important reactions are included in three categories: precipitation, acid-base, and oxidation-reduction (redox). Precipitation reactions involve the formation of one or more insoluble products. Acid-base reactions involve the transfer of hydrogen ions between reactants. Redox reactions involve a change in oxidation number for one or more reactant elements. Writing balanced equations for some redox reactions that occur in aqueous solutions is simplified by using a systematic approach called the half-reaction method."
+  ]
+ },
+ "ph": {
+  "src": "chemistry-2e/m68804",
+  "sec": "fs-idm51820592",
+  "items": [
+   "Concentrations of hydronium and hydroxide ions in aqueous media are often represented as logarithmic pH and pOH values, respectively. At 25 °C, the autoprotolysis equilibrium for water requires the sum of pH and pOH to equal 14 for any aqueous solution. The relative concentrations of hydronium and hydroxide ion in a solution define its status as acidic ([H3O+] > [OH−]), basic ([H3O+] < [OH−]), or neutral ([H3O+] = [OH−]). At 25 °C, a pH < 7 indicates an acidic solution, a pH > 7 a basic solution, and a pH = 7 a neutral solution."
+  ]
+ },
+ "titration": {
+  "src": "chemistry-2e/m68809",
+  "sec": "fs-idp81138704",
+  "items": [
+   "The titration curve for an acid-base titration is typically a plot of pH versus volume of added titrant. These curves are useful in selecting appropriate acid-base indicators that will permit accurate determinations of titration end points."
+  ]
+ },
+ "rgt": {
+  "src": "chemistry-2e/m68787",
+  "sec": "fs-idm70094032",
+  "items": [
+   "The rate of a chemical reaction is affected by several parameters. Reactions involving two phases proceed more rapidly when there is greater surface area contact. If temperature or reactant concentration is increased, the rate of a given reaction generally increases as well. A catalyst can increase the rate of a reaction by providing an alternative pathway with a lower activation energy."
+  ]
+ },
+ "spannung": {
+  "src": "chemistry-2e/m68823",
+  "sec": "fs-idp47245120",
+  "items": [
+   "The property of potential, E, is the energy associated with the separation/transfer of charge. In electrochemistry, the potentials of cells and half-cells are thermodynamic quantities that reflect the driving force or the spontaneity of their redox processes. The cell potential of an electrochemical cell is the difference in between its cathode and anode. To permit easy sharing of half-cell potential data, the standard hydrogen electrode (SHE) is assigned a potential of exactly 0 V and used to define a single electrode potential for any given half-cell. The electrode potential of a half-cell, EX, is the cell potential of said half-cell acting as a cathode when connected to a SHE acting as an anode. When the half-cell is operating under standard state conditions, its potential is the standard electrode potential, E°X. Standard electrode potentials reflect the relative oxidizing strength of the half-reaction’s reactant, with stronger oxidants exhibiting larger (more positive) E°X values. Tabulations of standard electrode potentials may be used to compute standard cell potentials, E°cell, for many redox reactions. The arithmetic sign of a cell potential indicates the spontaneity of the cell reaction, with positive values for spontaneous reactions and negative values for nonspontaneous reactions (spontaneous in the reverse direction)."
+  ]
+ }
+}

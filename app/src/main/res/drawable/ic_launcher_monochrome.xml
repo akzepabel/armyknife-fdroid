@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome version of ic_launcher_foreground for themed icons (Android 13+). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:pivotX="57.5" android:pivotY="49.5" android:scaleX="0.68" android:scaleY="0.68" android:translateX="-3.5" android:translateY="4.5">
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-82">
+            <path android:fillColor="#FFFFFF" android:pathData="M34,69 H80 L92,74 L80,79 H34 Z" />
+        </group>
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-58">
+            <path android:fillColor="#FFFFFF" android:pathData="M34,67 H86 A7,7 0 0 1 86,81 H74 V76 H66 V81 H34 Z" />
+        </group>
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-34">
+            <path android:fillColor="#FFFFFF" android:pathData="M34,70 H82 L89,71.5 V76.5 L82,78 H34 Z" />
+        </group>
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-10">
+            <path android:fillColor="#FFFFFF" android:pathData="M34,67 H78 C86,67 91,70 93,74 C87,79 81,81 72,81 H34 Z" />
+        </group>
+        <!-- Handle with the pivot punched through. -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M31,65 H79 A9,9 0 0 1 79,83 H31 A9,9 0 0 1 31,65 Z M30.5,74 A3.5,3.5 0 1 0 37.5,74 A3.5,3.5 0 1 0 30.5,74 Z" />
+    </group>
+</vector>

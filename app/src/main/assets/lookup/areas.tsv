@@ -1,0 +1,1303 @@
+A:101	Eisenstadt		14476	44	Eisenstadt	Eisenstadt
+A:102	Rust		1984	19	Rust (Burgenland)	Rust, Burgenland
+A:103	Bezirk Eisenstadt-Umgebung		44792	452	Bezirk Eisenstadt-Umgebung	Eisenstadt–Umgebung District
+A:104	Bezirk Güssing		26072	484	Bezirk Güssing	Güssing District
+A:105	Bezirk Jennersdorf	Jennersdorf	17235	254	Bezirk Jennersdorf	Jennersdorf District
+A:106	Bezirk Mattersburg		40983	238	Bezirk Mattersburg	Mattersburg District
+A:107	Bezirk Neusiedl am See		61682	1034	Bezirk Neusiedl am See	Neusiedl am See District
+A:108	Bezirk Oberpullendorf	Oberpullendorf	37807	701	Bezirk Oberpullendorf	Oberpullendorf District
+A:109	Bezirk Oberwart		55179	734	Bezirk Oberwart	Oberwart District
+A:201	Klagenfurt am Wörthersee		101403	120	Klagenfurt am Wörthersee	Klagenfurt
+A:202	Villach		65127	134	Villach	Villach
+A:203	Bezirk Hermagor		18224	807	Bezirk Hermagor	Hermagor District
+A:204	Bezirk Klagenfurt-Land		59800	768	Bezirk Klagenfurt-Land	Klagenfurt-Land District
+A:205	Bezirk St. Veit an der Glan	St. Veit an der Glan	53880	1494	Bezirk St. Veit an der Glan	St. Veit an der Glan District
+A:206	Bezirk Spittal an der Drau		76248	2768	Bezirk Spittal an der Drau	Spittal an der Drau District
+A:207	Bezirk Villach-Land		64668	1015	Bezirk Villach-Land	Villach-Land District
+A:208	Bezirk Völkermarkt	Völkermarkt	41878	909	Bezirk Völkermarkt	Völkermarkt District
+A:209	Bezirk Wolfsberg	Wolfsberg	52726	972	Bezirk Wolfsberg	Wolfsberg District
+A:210	Bezirk Feldkirchen		29937	557	Bezirk Feldkirchen	Feldkirchen District
+A:301	Krems		25272	51	Krems an der Donau	Krems an der Donau
+A:302	St. Pölten		55514	109	St. Pölten	St. Pölten
+A:303	Waidhofen an der Ybbs		11333	131	Waidhofen an der Ybbs	Waidhofen an der Ybbs
+A:304	Wiener Neustadt		44461	60	Wiener Neustadt	Wiener Neustadt
+A:305	Bezirk Amstetten	Amstetten	115676	1188	Bezirk Amstetten	Amstetten District
+A:306	Bezirk Baden	Baden bei Wien	146203	758	Bezirk Baden (Niederösterreich)	Baden District, Austria
+A:307	Bezirk Bruck an der Leitha		44969	705	Bezirk Bruck an der Leitha	Bruck an der Leitha District
+A:308	Bezirk Gänserndorf	Gänserndorf	109392	1274	Bezirk Gänserndorf	Gänserndorf District
+A:309	Bezirk Gmünd	Gmünd	36773	786	Bezirk Gmünd	Gmünd District
+A:310	Bezirk Hollabrunn		50858	1007	Bezirk Hollabrunn	Hollabrunn District
+A:311	Bezirk Horn	Horn	31090	787	Bezirk Horn	Horn District
+A:312	Bezirk Korneuburg		90889	664	Bezirk Korneuburg	Korneuburg District
+A:313	Bezirk Krems		56596	925	Bezirk Krems	Krems District
+A:314	Bezirk Lilienfeld		25818	933	Bezirk Lilienfeld	Lilienfeld District
+A:315	Bezirk Melk	Melk	77962	1017	Bezirk Melk	Melk District
+A:316	Bezirk Mistelbach		75483	1292	Bezirk Mistelbach	Mistelbach District
+A:317	Bezirk Mödling		118998	275	Bezirk Mödling	Mödling District
+A:318	Bezirk Neunkirchen		86291	1155	Bezirk Neunkirchen	Neunkirchen District, Austria
+A:319	Bezirk St. Pölten		131044	1291	Bezirk St. Pölten	St. Pölten District
+A:320	Bezirk Scheibbs		41403	1022	Bezirk Scheibbs	Scheibbs District
+A:321	Bezirk Tulln	Tulln an der Donau	103771	734	Bezirk Tulln	Tulln District
+A:322	Bezirk Waidhofen an der Thaya	Waidhofen an der Thaya	25888	670	Bezirk Waidhofen an der Thaya	Waidhofen an der Thaya District
+A:323	Bezirk Wiener Neustadt	Wiener Neustadt	77991	968	Bezirk Wiener Neustadt	Wiener Neustadt District
+A:325	Bezirk Zwettl		42222	1398	Bezirk Zwettl	Zwettl District
+A:401	Linz		211944	96	Linz	Linz
+A:402	Steyr		38034	27	Steyr	Steyr
+A:403	Wels		65303	47	Wels (Stadt)	Wels
+A:404	Bezirk Braunau	Braunau am Inn	107732	1042	Bezirk Braunau (Österreich)	Braunau District
+A:405	Bezirk Eferding	Eferding	33422	262	Bezirk Eferding	Eferding District
+A:406	Bezirk Freistadt	Freistadt	67163	992	Bezirk Freistadt	Freistadt District
+A:407	Bezirk Gmunden	Gmunden	102335	1430	Bezirk Gmunden	Gmunden District
+A:408	Bezirk Grieskirchen	Grieskirchen	65660	578	Bezirk Grieskirchen	Grieskirchen District
+A:409	Bezirk Kirchdorf	Kirchdorf an der Krems	57163	1240	Bezirk Kirchdorf	Kirchdorf District
+A:410	Bezirk Linz-Land	Linz	153611	460	Bezirk Linz-Land	Linz-Land District
+A:411	Bezirk Perg	Perg	69827	615	Bezirk Perg	Perg District
+A:412	Bezirk Ried	Ried im Innkreis	61850	586	Bezirk Ried	Ried District
+A:413	Bezirk Rohrbach	Rohrbach-Berg	56838	817	Bezirk Rohrbach	Rohrbach District
+A:414	Bezirk Schärding	Schärding	57497	619	Bezirk Schärding	Schärding District
+A:415	Bezirk Steyr-Land	Steyr	61209	976	Bezirk Steyr-Land	Steyr-Land District
+A:416	Bezirk Urfahr-Umgebung	Linz	87127	663	Bezirk Urfahr-Umgebung	Urfahr-Umgebung District
+A:417	Bezirk Vöcklabruck	Vöcklabruck	139416	1087	Bezirk Vöcklabruck	Vöcklabruck District
+A:418	Bezirk Wels-Land	Wels	73094	459	Bezirk Wels-Land	Wels-Land District
+A:501	Salzburg		155021	66	Salzburg	Salzburg
+A:502	Bezirk Hallein	Hallein	59568	668	Bezirk Hallein	Hallein District
+A:503	Bezirk Salzburg-Umgebung	Seekirchen am Wallersee	157440	1007	Bezirk Salzburg-Umgebung	Salzburg-Umgebung District
+A:504	Bezirk St. Johann im Pongau	St. Johann im Pongau	79579	1755	Bezirk St. Johann im Pongau	St. Johann im Pongau District
+A:505	Bezirk Tamsweg	Tamsweg	20437	1022	Bezirk Tamsweg	Tamsweg District
+A:506	Bezirk Zell am See	Zell am See	86441	2642	Bezirk Zell am See	Zell am See District
+A:601	Graz		306971	127	Graz	Graz
+A:603	Bezirk Deutschlandsberg	Deutschlandsberg	60821	864	Bezirk Deutschlandsberg	Deutschlandsberg District
+A:606	Bezirk Graz-Umgebung	Graz	148830	1089	Bezirk Graz-Umgebung	Graz-Umgebung District
+A:610	Bezirk Leibnitz	Leibnitz	84155	751	Bezirk Leibnitz	Leibnitz District
+A:611	Bezirk Leoben	Leoben	60060	1051	Bezirk Leoben	Leoben District
+A:612	Bezirk Liezen	Liezen	79909	3319	Bezirk Liezen	Liezen District
+A:614	Bezirk Murau	Murau	27659	1386	Bezirk Murau	Murau District
+A:616	Bezirk Voitsberg	Voitsberg	51330	680	Bezirk Voitsberg	Voitsberg District
+A:617	Bezirk Weiz	Weiz	92373	1098	Bezirk Weiz	Weiz District
+A:620	Bezirk Murtal	Judenburg	72004	1676	Bezirk Murtal	Murtal District
+A:621	Bezirk Bruck-Mürzzuschlag	Bruck an der Mur	98984	2156	Bezirk Bruck-Mürzzuschlag	Bruck-Mürzzuschlag District
+A:622	Bezirk Hartberg-Fürstenfeld		90622	1228	Bezirk Hartberg-Fürstenfeld	Hartberg-Fürstenfeld District
+A:623	Bezirk Südoststeiermark	Feldbach	84276	987	Bezirk Südoststeiermark	Südoststeiermark District
+A:701	Innsbruck		132499	105	Innsbruck	Innsbruck
+A:702	Bezirk Imst	Imst	62688	1727	Bezirk Imst	Imst District
+A:703	Bezirk Innsbruck-Land	Innsbruck	186743	1989	Bezirk Innsbruck-Land	Innsbruck-Land District
+A:704	Bezirk Kitzbühel	Kitzbühel	66067	1164	Bezirk Kitzbühel	Kitzbühel District
+A:705	Bezirk Kufstein	Kufstein	114229	972	Bezirk Kufstein	Kufstein District
+A:706	Bezirk Landeck	Landeck	45030	1596	Bezirk Landeck	Landeck District
+A:707	Bezirk Lienz	Lienz	49011	2021	Bezirk Lienz	Lienz District
+A:708	Bezirk Reutte	Reutte	33946	1238	Bezirk Reutte	Reutte District
+A:709	Bezirk Schwaz	Schwaz	87447	1841	Bezirk Schwaz	Schwaz District
+A:801	Bezirk Bludenz	Bludenz	65948	1285	Bezirk Bludenz	Bludenz District
+A:802	Bezirk Bregenz	Bregenz	138030	866	Bezirk Bregenz	Bregenz District
+A:803	Bezirk Dornbirn	Dornbirn	94143	175	Bezirk Dornbirn	Dornbirn District
+A:804	Bezirk Feldkirch	Feldkirch	113663	278	Bezirk Feldkirch	Feldkirch District
+A:900	Wien		2028289	415	Wien	Vienna
+CH:AG	Kanton Aargau	Aarau	726894	1405	Kanton Aargau	Aargau
+CH:AI	Kanton Appenzell Innerrhoden	Appenzell	16585	173	Kanton Appenzell Innerrhoden	Appenzell Innerrhoden
+CH:AR	Kanton Appenzell Ausserrhoden	Herisau	56495	242	Kanton Appenzell Ausserrhoden	Appenzell Ausserrhoden
+CH:BE	Kanton Bern	Bern	1063533	5938	Kanton Bern	Canton of Bern
+CH:BL	Kanton Basel-Landschaft	Liestal	298837	504	Kanton Basel-Landschaft	Basel-Landschaft
+CH:BS	Kanton Basel-Stadt	Basel	200031	38	Kanton Basel-Stadt	Basel-Stadt
+CH:FR	Kanton Freiburg	Freiburg im Üechtland	341537	1671	Kanton Freiburg	Canton of Fribourg
+CH:GE	Kanton Genf	Genf	524410	282	Kanton Genf	Canton of Geneva
+CH:GL	Kanton Glarus	Glarus	42056	686	Kanton Glarus	Canton of Glarus
+CH:GR	Kanton Graubünden	Chur	204888	7108	Kanton Graubünden	Grisons
+CH:JU	Kanton Jura	Delsberg	74548	857	Kanton Jura	Canton of Jura
+CH:LU	Kanton Luzern	Luzern	432744	1493	Kanton Luzern	Canton of Lucerne
+CH:NE	Kanton Neuenburg	Neuenburg	178291	806	Kanton Neuenburg	Canton of Neuchâtel
+CH:NW	Kanton Nidwalden	Stans	45016	275	Kanton Nidwalden	Nidwalden
+CH:OW	Kanton Obwalden	Sarnen	39272	492	Kanton Obwalden	Obwalden
+CH:SG	Kanton St. Gallen	St. Gallen	535114	2026	Kanton St. Gallen	Canton of St. Gallen
+CH:SH	Kanton Schaffhausen	Schaffhausen	87111	297	Kanton Schaffhausen	Canton of Schaffhausen
+CH:SO	Kanton Solothurn	Solothurn	286844	787	Kanton Solothurn	Canton of Solothurn
+CH:SZ	Kanton Schwyz	Schwyz	167403	910	Kanton Schwyz	Canton of Schwyz
+CH:TG	Kanton Thurgau	Frauenfeld	295220	995	Kanton Thurgau	Thurgau
+CH:TI	Kanton Tessin	Bellinzona	358903	2813	Kanton Tessin	Ticino
+CH:UR	Kanton Uri	Altdorf	37931	1080	Kanton Uri	Canton of Uri
+CH:VD	Kanton Waadt	Lausanne	845870	3211	Kanton Waadt	Vaud
+CH:VS	Kanton Wallis	Sitten	365844	5221	Kanton Wallis	Valais
+CH:ZG	Kanton Zug	Zug	132556	240	Kanton Zug	Canton of Zug
+CH:ZH	Kanton Zürich	Zürich	1620020	1725	Kanton Zürich	Canton of Zurich
+D:01001	Flensburg		95568	52	Flensburg	Flensburg
+D:01002	Kiel		251842	120	Kiel	Kiel
+D:01003	Lübeck		217061	218	Lübeck	Lübeck
+D:01004	Neumünster		80145	81	Neumünster	Neumünster
+D:01051	Kreis Dithmarschen	Heide	133210	1450	Kreis Dithmarschen	Dithmarschen
+D:01053	Kreis Herzogtum Lauenburg	Ratzeburg	197264	1265	Kreis Herzogtum Lauenburg	District of Duchy of Lauenburg
+D:01054	Kreis Nordfriesland	Husum	165507	2134	Kreis Nordfriesland	Nordfriesland (district)
+D:01055	Kreis Ostholstein	Eutin	200581	1387	Kreis Ostholstein	Ostholstein
+D:01056	Kreis Pinneberg	Pinneberg	314391	664	Kreis Pinneberg	Pinneberg (district)
+D:01057	Kreis Plön	Plön	128647	1083	Kreis Plön	Plön (district)
+D:01058	Kreis Rendsburg-Eckernförde	Rendsburg	272775	2177	Kreis Rendsburg-Eckernförde	Rendsburg-Eckernförde
+D:01059	Kreis Schleswig-Flensburg	Schleswig	200025	2030	Kreis Schleswig-Flensburg	Schleswig-Flensburg
+D:01060	Kreis Segeberg	Bad Segeberg	278007	1342	Kreis Segeberg	Segeberg
+D:01061	Kreis Steinburg	Itzehoe	131347	1050	Kreis Steinburg	Steinburg
+D:01062	Kreis Stormarn	Bad Oldesloe	243196	775	Kreis Stormarn	Stormarn (district)
+D:02000	Hamburg		1869473	758	Hamburg	Hamburg
+D:03101	Braunschweig		252811	199	Braunschweig	Braunschweig
+D:03102	Salzgitter		104433	225	Salzgitter	Salzgitter
+D:03103	Wolfsburg		129813	207	Wolfsburg	Wolfsburg
+D:03151	Landkreis Gifhorn	Gifhorn	174749	1565	Landkreis Gifhorn	Gifhorn (district)
+D:03153	Landkreis Goslar	Goslar	137979	961	Landkreis Goslar	Goslar (district)
+D:03154	Landkreis Helmstedt	Helmstedt	92079	670	Landkreis Helmstedt	Helmstedt (district)
+D:03155	Landkreis Northeim	Northeim	133610	1277	Landkreis Northeim	Northeim (district)
+D:03157	Landkreis Peine	Peine	132979	528	Landkreis Peine	Peine (district)
+D:03158	Landkreis Wolfenbüttel	Wolfenbüttel	119960	722	Landkreis Wolfenbüttel	Wolfenbüttel (district)
+D:03159	Landkreis Göttingen	Göttingen	327065	1757	Landkreis Göttingen	Göttingen (district)
+D:03241	Region Hannover	Hannover	1149594	2305	Region Hannover	Hanover Region
+D:03251	Landkreis Diepholz	Diepholz	215082	2002	Landkreis Diepholz	Diepholz (district)
+D:03252	Landkreis Hameln-Pyrmont	Hameln	148559	805	Landkreis Hameln-Pyrmont	Hameln-Pyrmont
+D:03254	Landkreis Hildesheim	Hildesheim	277300	1203	Landkreis Hildesheim	Hildesheim (district)
+D:03255	Landkreis Holzminden	Holzminden	70975	687	Landkreis Holzminden	Holzminden (district)
+D:03256	Landkreis Nienburg/Weser	Nienburg/Weser	121503	1415	Landkreis Nienburg/Weser	Nienburg (district)
+D:03257	Landkreis Schaumburg	Stadthagen	157616	671	Landkreis Schaumburg	Schaumburg
+D:03351	Landkreis Celle	Celle	178936	1548	Landkreis Celle	Celle (district)
+D:03352	Landkreis Cuxhaven	Cuxhaven	198886	2077	Landkreis Cuxhaven	Cuxhaven (district)
+D:03353	Landkreis Harburg	Winsen	252776	1231	Landkreis Harburg	Harburg (district)
+D:03354	Landkreis Lüchow-Dannenberg	Lüchow	48424	1227	Landkreis Lüchow-Dannenberg	Lüchow-Dannenberg
+D:03355	Landkreis Lüneburg	Lüneburg	183372	1331	Landkreis Lüneburg	Lüneburg (district)
+D:03356	Landkreis Osterholz	Osterholz-Scharmbeck	112695	652	Landkreis Osterholz	Osterholz
+D:03357	Landkreis Rotenburg (Wümme)	Rotenburg	163455	2065	Landkreis Rotenburg (Wümme)	Rotenburg (district)
+D:03358	Heidekreis	Bad Fallingbostel	139641	1888	Heidekreis	Heidekreis
+D:03359	Landkreis Stade	Stade	203102	1313	Landkreis Stade	Stade (district)
+D:03360	Landkreis Uelzen	Uelzen	92572	1465	Landkreis Uelzen	Uelzen (district)
+D:03361	Landkreis Verden	Verden (Aller)	135842	785	Landkreis Verden	Verden (district)
+D:03401	Delmenhorst		81274	72	Delmenhorst	Delmenhorst
+D:03402	Emden		49009	111	Emden	Emden
+D:03403	Oldenburg		177055	107	Oldenburg (Oldb)	Oldenburg (city)
+D:03404	Osnabrück		166257	119	Osnabrück	Osnabrück
+D:03405	Wilhelmshaven		75324	108	Wilhelmshaven	Wilhelmshaven
+D:03451	Landkreis Ammerland	Westerstede	127292	728	Landkreis Ammerland	Ammerland
+D:03452	Landkreis Aurich	Aurich	189848	1295	Landkreis Aurich	Aurich (district)
+D:03453	Landkreis Cloppenburg	Cloppenburg	165930	1417	Landkreis Cloppenburg	Cloppenburg (district)
+D:03454	Landkreis Emsland	Meppen	325657	2883	Landkreis Emsland	Emsland
+D:03455	Landkreis Friesland	Jever	97900	614	Landkreis Friesland	Friesland (district)
+D:03456	Landkreis Grafschaft Bentheim	Nordhorn	135770	980	Landkreis Grafschaft Bentheim	County of Bentheim (district)
+D:03457	Landkreis Leer	Leer	168253	1063	Landkreis Leer	Leer (district)
+D:03458	Landkreis Oldenburg	Wildeshausen	129484	1050	Landkreis Oldenburg	Oldenburg (district)
+D:03459	Landkreis Osnabrück	Osnabrück	357343	2111	Landkreis Osnabrück	Osnabrück (district)
+D:03460	Landkreis Vechta	Vechta	139671	813	Landkreis Vechta	Vechta (district)
+D:03461	Landkreis Wesermarsch	Brake	88624	833	Landkreis Wesermarsch	Wesermarsch
+D:03462	Landkreis Wittmund	Wittmund	56882	663	Landkreis Wittmund	Wittmund (district)
+D:04011	Bremen		588413	332	Bremen	Bremen
+D:04012	Bremerhaven		118502	68	Bremerhaven	Bremerhaven
+D:05111	Düsseldorf		619444	222	Düsseldorf	Düsseldorf
+D:05112	Duisburg		500810	236	Duisburg	Duisburg
+D:05113	Essen		573618	210	Essen	Essen
+D:05114	Krefeld		230738	135	Krefeld	Krefeld
+D:05116	Mönchengladbach		267176	166	Mönchengladbach	Mönchengladbach
+D:05117	Mülheim an der Ruhr		171674	95	Mülheim an der Ruhr	Mülheim
+D:05119	Oberhausen		213178	76	Oberhausen	Oberhausen
+D:05120	Remscheid		113333	74	Remscheid	Remscheid
+D:05122	Solingen		164621	87	Solingen	Solingen
+D:05124	Wuppertal		357243	170	Wuppertal	Wuppertal
+D:05154	Kreis Kleve	Kleve	310974	1235	Kreis Kleve	Kleve (district)
+D:05158	Kreis Mettmann	Mettmann	489794	412	Kreis Mettmann	Mettmann (district)
+D:05162	Rhein-Kreis Neuss	Neuss	452001	577	Rhein-Kreis Neuss	Rhein-Kreis Neuss
+D:05166	Kreis Viersen	Viersen	300882	564	Kreis Viersen	Viersen (district)
+D:05170	Kreis Wesel	Wesel	465838	1052	Kreis Wesel	Wesel (district)
+D:05314	Bonn		323587	144	Bonn	Bonn
+D:05315	Köln		1025523	404	Köln	Cologne
+D:05316	Leverkusen		168299	75	Leverkusen	Leverkusen
+D:05334	Städteregion Aachen	Aachen	583325	711	Städteregion Aachen	Aachen (district)
+D:05358	Kreis Düren	Düren	264638	936	Kreis Düren	Düren (district)
+D:05362	Rhein-Erft-Kreis	Bergheim	470089	707	Rhein-Erft-Kreis	Rhein-Erft-Kreis
+D:05366	Kreis Euskirchen	Euskirchen	192840	1243	Kreis Euskirchen	Euskirchen (district)
+D:05370	Kreis Heinsberg	Heinsberg	261833	633	Kreis Heinsberg	Heinsberg (district)
+D:05374	Oberbergischer Kreis	Gummersbach	275404	916	Oberbergischer Kreis	Oberbergischer Kreis
+D:05378	Rheinisch-Bergischer Kreis	Bergisch Gladbach	283455	448	Rheinisch-Bergischer Kreis	Rheinisch-Bergischer Kreis
+D:05382	Rhein-Sieg-Kreis	Siegburg	600375	1149	Rhein-Sieg-Kreis	Rhein-Sieg-Kreis
+D:05512	Bottrop		118482	103	Bottrop	Bottrop
+D:05513	Gelsenkirchen		266199	104	Gelsenkirchen	Gelsenkirchen
+D:05515	Münster		306368	307	Münster	Münster
+D:05554	Kreis Borken	Borken	370676	1430	Kreis Borken	Borken (district)
+D:05558	Kreis Coesfeld	Coesfeld	224692	1115	Kreis Coesfeld	Coesfeld (district)
+D:05562	Kreis Recklinghausen	Recklinghausen	615261	759	Kreis Recklinghausen	Recklinghausen (district)
+D:05566	Kreis Steinfurt	Steinfurt	448197	1799	Kreis Steinfurt	Steinfurt (district)
+D:05570	Kreis Warendorf	Warendorf	282263	1320	Kreis Warendorf	Warendorf (district)
+D:05711	Bielefeld		331419	260	Bielefeld	Bielefeld
+D:05754	Kreis Gütersloh	Gütersloh	364083	968	Kreis Gütersloh	Gütersloh (district)
+D:05758	Kreis Herford	Herford	250783	457	Kreis Herford	Herford (district)
+D:05762	Kreis Höxter	Höxter	143338	1200	Kreis Höxter	Höxter (district)
+D:05766	Kreis Lippe	Detmold	350588	1241	Kreis Lippe	Lippe (district)
+D:05770	Kreis Minden-Lübbecke	Minden	315974	1138	Kreis Minden-Lübbecke	Minden-Lübbecke
+D:05774	Kreis Paderborn	Paderborn	313758	1247	Kreis Paderborn	Paderborn (district)
+D:05911	Bochum		358880	139	Bochum	Bochum
+D:05913	Dortmund		600880	271	Dortmund	Dortmund
+D:05914	Hagen		189983	166	Hagen	Hagen
+D:05915	Hamm		179108	237	Hamm	Hamm, Westphalia
+D:05916	Herne		156266	57	Herne	Herne, North Rhine-Westphalia
+D:05954	Ennepe-Ruhr-Kreis	Schwelm	325193	404	Ennepe-Ruhr-Kreis	Ennepe-Ruhr-Kreis
+D:05958	Hochsauerlandkreis	Meschede	261647	1961	Hochsauerlandkreis	Hochsauerlandkreis
+D:05962	Märkischer Kreis	Lüdenscheid	416171	1059	Märkischer Kreis	Märkischer Kreis
+D:05966	Kreis Olpe	Olpe	134439	710	Kreis Olpe	Olpe (district)
+D:05970	Kreis Siegen-Wittgenstein	Siegen	275491	1127	Kreis Siegen-Wittgenstein	Siegen-Wittgenstein
+D:05974	Kreis Soest	Soest	306068	1336	Kreis Soest	Soest (district)
+D:05978	Kreis Unna	Unna	398866	540	Kreis Unna	Unna (district)
+D:06411	Darmstadt		168253	125	Darmstadt	Darmstadt
+D:06412	Frankfurt am Main		760656	247	Frankfurt am Main	Frankfurt
+D:06413	Offenbach am Main		133195	48	Offenbach am Main	Offenbach am Main
+D:06414	Wiesbaden		288584	210	Wiesbaden	Wiesbaden
+D:06415	Hanau		98582	75	Hanau	Hanau
+D:06431	Landkreis Bergstraße	Heppenheim	261695	724	Landkreis Bergstraße	Bergstraße (district)
+D:06432	Landkreis Darmstadt-Dieburg	Darmstadt	296494	670	Landkreis Darmstadt-Dieburg	Darmstadt-Dieburg
+D:06433	Landkreis Groß-Gerau	Groß-Gerau	266042	451	Landkreis Groß-Gerau	Groß-Gerau (district)
+D:06434	Hochtaunuskreis	Bad Homburg vor der Höhe	236914	482	Hochtaunuskreis	Hochtaunuskreis
+D:06435	Main-Kinzig-Kreis	Gelnhausen	419055	1320	Main-Kinzig-Kreis	Main-Kinzig-Kreis
+D:06436	Main-Taunus-Kreis	Hofheim am Taunus	237265	218	Main-Taunus-Kreis	Main-Taunus-Kreis
+D:06437	Odenwaldkreis	Erbach	96047	623	Odenwaldkreis	Odenwaldkreis
+D:06438	Landkreis Offenbach	Dietzenbach	354092	344	Landkreis Offenbach	Offenbach (district)
+D:06439	Rheingau-Taunus-Kreis	Bad Schwalbach	189614	810	Rheingau-Taunus-Kreis	Rheingau-Taunus-Kreis
+D:06440	Wetteraukreis	Friedberg	310353	1095	Wetteraukreis	Wetteraukreis
+D:06531	Landkreis Gießen	Gießen	269167	865	Landkreis Gießen	Giessen (district)
+D:06532	Lahn-Dill-Kreis	Wetzlar	253777	1066	Lahn-Dill-Kreis	Lahn-Dill-Kreis
+D:06533	Landkreis Limburg-Weilburg	Limburg an der Lahn	172083	739	Landkreis Limburg-Weilburg	Limburg-Weilburg
+D:06534	Landkreis Marburg-Biedenkopf	Marburg	242751	1269	Landkreis Marburg-Biedenkopf	Marburg-Biedenkopf
+D:06535	Vogelsbergkreis	Lauterbach	105670	1450	Vogelsbergkreis	Vogelsbergkreis
+D:06611	Kassel		196799	111	Kassel	Kassel
+D:06631	Landkreis Fulda	Fulda	227456	1386	Landkreis Fulda	Fulda (district)
+D:06632	Landkreis Hersfeld-Rotenburg	Bad Hersfeld	131400	1115	Landkreis Hersfeld-Rotenburg	Hersfeld-Rotenburg
+D:06633	Landkreis Kassel	Kassel	237032	1281	Landkreis Kassel	Kassel (district)
+D:06634	Schwalm-Eder-Kreis	Homberg (Efze)	179411	1533	Schwalm-Eder-Kreis	Schwalm-Eder-Kreis
+D:06635	Landkreis Waldeck-Frankenberg	Korbach	154437	1850	Landkreis Waldeck-Frankenberg	Waldeck-Frankenberg
+D:06636	Werra-Meißner-Kreis	Eschwege	100629	1033	Werra-Meißner-Kreis	Werra-Meißner-Kreis
+D:07111	Koblenz		113020	110	Koblenz	Koblenz
+D:07131	Landkreis Ahrweiler	Bad Neuenahr-Ahrweiler	129353	786	Landkreis Ahrweiler	Ahrweiler (district)
+D:07132	Landkreis Altenkirchen	Altenkirchen	131467	634	Landkreis Altenkirchen (Westerwald)	Altenkirchen (district)
+D:07133	Landkreis Bad Kreuznach	Bad Kreuznach	164748	868	Landkreis Bad Kreuznach	Bad Kreuznach (district)
+D:07134	Landkreis Birkenfeld	Birkenfeld	81760	773	Landkreis Birkenfeld	Birkenfeld (district)
+D:07135	Landkreis Cochem-Zell	Cochem	61587	705	Landkreis Cochem-Zell	Cochem-Zell
+D:07137	Landkreis Mayen-Koblenz	Koblenz	218210	807	Landkreis Mayen-Koblenz	Mayen-Koblenz
+D:07138	Landkreis Neuwied	Neuwied	188851	635	Landkreis Neuwied	Neuwied (district)
+D:07140	Rhein-Hunsrück-Kreis	Simmern/Hunsrück	105566	987	Rhein-Hunsrück-Kreis	Rhein-Hunsrück-Kreis
+D:07141	Rhein-Lahn-Kreis	Bad Ems	124381	782	Rhein-Lahn-Kreis	Rhein-Lahn-Kreis
+D:07143	Westerwaldkreis	Montabaur	207803	987	Westerwaldkreis	Westerwaldkreis
+D:07211	Trier		105054	122	Trier	Trier
+D:07231	Landkreis Bernkastel-Wittlich	Wittlich	115083	1181	Landkreis Bernkastel-Wittlich	Bernkastel-Wittlich
+D:07232	Eifelkreis Bitburg-Prüm	Bitburg	100087	1621	Eifelkreis Bitburg-Prüm	Bitburg-Prüm
+D:07233	Landkreis Vulkaneifel	Daun	60777	920	Landkreis Vulkaneifel	Vulkaneifel
+D:07235	Landkreis Trier-Saarburg	Trier	153814	1081	Landkreis Trier-Saarburg	Trier-Saarburg
+D:07311	Frankenthal		48134	44	Frankenthal (Pfalz)	Frankenthal
+D:07312	Kaiserslautern		100247	146	Kaiserslautern	Kaiserslautern
+D:07313	Landau in der Pfalz		48280	90	Landau in der Pfalz	Landau
+D:07314	Ludwigshafen am Rhein		177355	83	Ludwigshafen am Rhein	Ludwigshafen
+D:07315	Mainz		223888	94	Mainz	Mainz
+D:07316	Neustadt an der Weinstraße		52882	111	Neustadt an der Weinstraße	Neustadt an der Weinstraße
+D:07317	Pirmasens		39389	66	Pirmasens	Pirmasens
+D:07318	Speyer		49035	40	Speyer	Speyer
+D:07319	Worms		86921	113	Worms	Worms, Germany
+D:07320	Zweibrücken		33178	67	Zweibrücken	Zweibrücken
+D:07331	Landkreis Alzey-Worms	Alzey	132536	587	Landkreis Alzey-Worms	Alzey-Worms
+D:07332	Landkreis Bad Dürkheim	Bad Dürkheim	133004	603	Landkreis Bad Dürkheim	Bad Dürkheim (district)
+D:07333	Donnersbergkreis	Kirchheimbolanden	75203	640	Donnersbergkreis	Donnersbergkreis
+D:07334	Landkreis Germersheim	Germersheim	129075	459	Landkreis Germersheim	Germersheim (district)
+D:07335	Landkreis Kaiserslautern	Kaiserslautern	105504	632	Landkreis Kaiserslautern	Kaiserslautern (district)
+D:07336	Landkreis Kusel	Kusel	71462	588	Landkreis Kusel	Kusel (district)
+D:07337	Landkreis Südliche Weinstraße	Landau in der Pfalz	111969	630	Landkreis Südliche Weinstraße	Südliche Weinstraße
+D:07338	Rhein-Pfalz-Kreis	Ludwigshafen am Rhein	155882	304	Rhein-Pfalz-Kreis	Rhein-Pfalz-Kreis
+D:07339	Landkreis Mainz-Bingen	Ingelheim am Rhein	217986	605	Landkreis Mainz-Bingen	Mainz-Bingen
+D:07340	Landkreis Südwestpfalz	Pirmasens	94831	954	Landkreis Südwestpfalz	Südwestpfalz
+D:08111	Stuttgart		609365	208	Stuttgart	Stuttgart
+D:08115	Landkreis Böblingen	Böblingen	381281	614	Landkreis Böblingen	Böblingen (district)
+D:08116	Landkreis Esslingen	Esslingen am Neckar	533859	640	Landkreis Esslingen	Esslingen (district)
+D:08117	Landkreis Göppingen	Göppingen	252749	644	Landkreis Göppingen	Göppingen (district)
+D:08118	Landkreis Ludwigsburg	Ludwigsburg	534074	684	Landkreis Ludwigsburg	Ludwigsburg (district)
+D:08119	Rems-Murr-Kreis	Waiblingen	419456	858	Rems-Murr-Kreis	Rems-Murr-Kreis
+D:08121	Heilbronn		132516	107	Heilbronn	Heilbronn
+D:08125	Landkreis Heilbronn	Heilbronn	334388	1099	Landkreis Heilbronn	Heilbronn (district)
+D:08126	Hohenlohekreis	Künzelsau	110181	777	Hohenlohekreis	Hohenlohe (district)
+D:08127	Landkreis Schwäbisch Hall	Schwäbisch Hall	195861	1476	Landkreis Schwäbisch Hall	Schwäbisch Hall (district)
+D:08128	Main-Tauber-Kreis	Tauberbischofsheim	132321	1309	Main-Tauber-Kreis	Main-Tauber-Kreis
+D:08135	Landkreis Heidenheim	Heidenheim an der Brenz	130527	621	Landkreis Heidenheim	Heidenheim (district)
+D:08136	Ostalbkreis		311587	1532	Ostalbkreis	Ostalbkreis
+D:08211	Baden-Baden		56952	139	Baden-Baden	Baden-Baden
+D:08212	Karlsruhe		309247	180	Karlsruhe	Karlsruhe
+D:08215	Landkreis Karlsruhe	Karlsruhe	435841	1082	Landkreis Karlsruhe	Karlsruhe (district)
+D:08216	Landkreis Rastatt	Rastatt	227474	745	Landkreis Rastatt	Rastatt (district)
+D:08221	Heidelberg		156092	106	Heidelberg	Heidelberg
+D:08222	Mannheim		319536	144	Mannheim	Mannheim
+D:08225	Neckar-Odenwald-Kreis	Mosbach	143535	1128	Neckar-Odenwald-Kreis	Neckar-Odenwald-Kreis
+D:08226	Rhein-Neckar-Kreis	Heidelberg	547625	1043	Rhein-Neckar-Kreis	Rhein-Neckar-Kreis
+D:08231	Pforzheim		134422	102	Pforzheim	Pforzheim
+D:08235	Landkreis Calw	Calw	150709	791	Landkreis Calw	Calw (district)
+D:08236	Enzkreis	Pforzheim	198905	567	Enzkreis	Enzkreis
+D:08237	Landkreis Freudenstadt	Freudenstadt	118243	865	Landkreis Freudenstadt	Freudenstadt (district)
+D:08311	Freiburg im Breisgau		238299	160	Freiburg im Breisgau	Freiburg im Breisgau
+D:08315	Landkreis Breisgau-Hochschwarzwald	Freiburg im Breisgau	262795	1384	Landkreis Breisgau-Hochschwarzwald	Breisgau-Hochschwarzwald
+D:08316	Landkreis Emmendingen	Emmendingen	157399	670	Landkreis Emmendingen	Emmendingen (district)
+D:08317	Ortenaukreis	Offenburg	439516	1861	Ortenaukreis	Ortenaukreis
+D:08325	Landkreis Rottweil	Rottweil	135553	765	Landkreis Rottweil	Rottweil (district)
+D:08326	Schwarzwald-Baar-Kreis	Villingen-Schwenningen	212381	1016	Schwarzwald-Baar-Kreis	Schwarzwald-Baar-Kreis
+D:08327	Landkreis Tuttlingen	Tuttlingen	140152	744	Landkreis Tuttlingen	Tuttlingen (district)
+D:08335	Landkreis Konstanz	Konstanz	285325	860	Landkreis Konstanz	Konstanz (district)
+D:08336	Landkreis Lörrach	Lörrach	220606	810	Landkreis Lörrach	Lörrach (district)
+D:08337	Landkreis Waldshut	Waldshut-Tiengen	163699	1123	Landkreis Waldshut	Waldshut (district)
+D:08415	Landkreis Reutlingen	Reutlingen	286748	1083	Landkreis Reutlingen	Reutlingen (district)
+D:08416	Landkreis Tübingen	Tübingen	227331	528	Landkreis Tübingen	Tübingen (district)
+D:08417	Zollernalbkreis	Balingen	188935	918	Zollernalbkreis	Zollernalbkreis
+D:08421	Ulm		130288	119	Ulm	Ulm
+D:08425	Alb-Donau-Kreis	Ulm	198204	1351	Alb-Donau-Kreis	Alb-Donau-Kreis
+D:08426	Landkreis Biberach	Biberach an der Riß	194019	1415	Landkreis Biberach	Biberach (district)
+D:08435	Bodenseekreis	Friedrichshafen	205843	669	Bodenseekreis	Bodenseekreis
+D:08436	Landkreis Ravensburg	Ravensburg	272425	1635	Landkreis Ravensburg	Ravensburg (district)
+D:08437	Landkreis Sigmaringen	Sigmaringen	127272	1204	Landkreis Sigmaringen	Sigmaringen (district)
+D:09161	Ingolstadt		140799	141	Ingolstadt	Ingolstadt
+D:09162	München		1505036	319	München	Munich
+D:09163	Rosenheim		65808	38	Rosenheim	Rosenheim
+D:09171	Landkreis Altötting	Altötting	109422	573	Landkreis Altötting	Altötting (district)
+D:09172	Landkreis Berchtesgadener Land	Bad Reichenhall	90689	838	Landkreis Berchtesgadener Land	Berchtesgadener Land
+D:09173	Landkreis Bad Tölz-Wolfratshausen	Bad Tölz	126572	1114	Landkreis Bad Tölz-Wolfratshausen	Bad Tölz-Wolfratshausen
+D:09174	Landkreis Dachau	Dachau	152703	579	Landkreis Dachau	Dachau (district)
+D:09175	Landkreis Ebersberg	Ebersberg	96283	557	Landkreis Ebersberg	Ebersberg (district)
+D:09176	Landkreis Eichstätt	Eichstätt	97347	1209	Landkreis Eichstätt	Eichstätt (district)
+D:09177	Landkreis Erding	Erding	89190	869	Landkreis Erding	Erding (district)
+D:09178	Landkreis Freising	Freising	179116	806	Landkreis Freising	Freising (district)
+D:09179	Landkreis Fürstenfeldbruck	Fürstenfeldbruck	172760	430	Landkreis Fürstenfeldbruck	Fürstenfeldbruck (district)
+D:09180	Landkreis Garmisch-Partenkirchen	Garmisch-Partenkirchen	87877	1014	Landkreis Garmisch-Partenkirchen	Garmisch-Partenkirchen (district)
+D:09181	Landkreis Landsberg am Lech	Landsberg am Lech	83612	799	Landkreis Landsberg am Lech	Landsberg (district)
+D:09182	Landkreis Miesbach	Miesbach	99726	862	Landkreis Miesbach	Miesbach (district)
+D:09183	Landkreis Mühldorf am Inn	Mühldorf am Inn	92882	805	Landkreis Mühldorf am Inn	Mühldorf (district)
+D:09184	Landkreis München	München	343405	655	Landkreis München	Munich (district)
+D:09185	Landkreis Neuburg-Schrobenhausen	Neuburg an der Donau	76493	727	Landkreis Neuburg-Schrobenhausen	Neuburg-Schrobenhausen
+D:09186	Landkreis Pfaffenhofen an der Ilm	Pfaffenhofen an der Ilm	126244	763	Landkreis Pfaffenhofen an der Ilm	Pfaffenhofen (district)
+D:09187	Landkreis Rosenheim	Rosenheim	190104	1445	Landkreis Rosenheim	Rosenheim (district)
+D:09188	Landkreis Starnberg	Starnberg	108887	493	Landkreis Starnberg	Starnberg (district)
+D:09189	Landkreis Traunstein	Traunstein	145408	1530	Landkreis Traunstein	Traunstein (district)
+D:09190	Landkreis Weilheim-Schongau	Weilheim in Oberbayern	133859	972	Landkreis Weilheim-Schongau	Weilheim-Schongau
+D:09261	Landshut		71922	65	Landshut	Landshut
+D:09262	Passau		53523	75	Passau	Passau
+D:09263	Straubing		49061	70	Straubing	Straubing
+D:09271	Landkreis Deggendorf	Deggendorf	122121	872	Landkreis Deggendorf	Deggendorf (district)
+D:09272	Landkreis Freyung-Grafenau	Freyung	75564	972	Landkreis Freyung-Grafenau	Freyung-Grafenau
+D:09273	Landkreis Kelheim	Kelheim	121119	1063	Landkreis Kelheim	Kelheim (district)
+D:09274	Landkreis Landshut	Essenbach	157239	1340	Landkreis Landshut	Landshut (district)
+D:09275	Landkreis Passau	Passau	190504	1527	Landkreis Passau	Passau (district)
+D:09276	Landkreis Regen	Regen	76135	981	Landkreis Regen	Regen (district)
+D:09277	Landkreis Rottal-Inn	Pfarrkirchen	104013	1280	Landkreis Rottal-Inn	Rottal-Inn
+D:09278	Landkreis Straubing-Bogen	Straubing	81062	1199	Landkreis Straubing-Bogen	Straubing-Bogen
+D:09279	Landkreis Dingolfing-Landau	Dingolfing	75517	880	Landkreis Dingolfing-Landau	Dingolfing-Landau
+D:09361	Amberg		42631	52	Amberg	Amberg
+D:09362	Regensburg		151517	88	Regensburg	Regensburg
+D:09363	Weiden in der Oberpfalz		42453	76	Weiden in der Oberpfalz	Weiden in der Oberpfalz
+D:09371	Landkreis Amberg-Sulzbach	Amberg	94617	1255	Landkreis Amberg-Sulzbach	Amberg-Sulzbach
+D:09372	Landkreis Cham	Cham	121401	1520	Landkreis Cham	Cham (district)
+D:09373	Landkreis Neumarkt in der Oberpfalz	Neumarkt in der Oberpfalz	105346	1345	Landkreis Neumarkt in der Oberpfalz	Neumarkt (district)
+D:09374	Landkreis Neustadt an der Waldnaab	Neustadt an der Waldnaab	94486	1418	Landkreis Neustadt an der Waldnaab	Neustadt an der Waldnaab (district)
+D:09375	Landkreis Regensburg	Regensburg	144278	1388	Landkreis Regensburg	Regensburg (district)
+D:09376	Landkreis Schwandorf	Schwandorf	131260	1455	Landkreis Schwandorf	Schwandorf (district)
+D:09377	Landkreis Tirschenreuth	Tirschenreuth	77865	1089	Landkreis Tirschenreuth	Tirschenreuth (district)
+D:09461	Bamberg		77218	54	Bamberg	Bamberg
+D:09462	Bayreuth		72919	69	Bayreuth	Bayreuth
+D:09463	Coburg		40970	42	Coburg	Coburg
+D:09464	Hof		46624	57	Hof (Saale)	Hof, Bavaria
+D:09471	Landkreis Bamberg		119829	1160	Landkreis Bamberg	Bamberg (district)
+D:09472	Landkreis Bayreuth	Bayreuth	96772	1272	Landkreis Bayreuth	Bayreuth (district)
+D:09473	Landkreis Coburg	Coburg	82033	602	Landkreis Coburg	Coburg (district)
+D:09474	Landkreis Forchheim	Forchheim	97433	637	Landkreis Forchheim	Forchheim (district)
+D:09475	Landkreis Hof	Hof	95915	896	Landkreis Hof	Hof (district)
+D:09476	Landkreis Kronach	Kronach	75353	649	Landkreis Kronach	Kronach (district)
+D:09477	Landkreis Kulmbach	Kulmbach	73055	665	Landkreis Kulmbach	Kulmbach (district)
+D:09478	Landkreis Lichtenfels	Lichtenfels	66640	523	Landkreis Lichtenfels	Lichtenfels (district)
+D:09479	Landkreis Wunsiedel i. Fichtelgebirge	Wunsiedel	87941	608	Landkreis Wunsiedel im Fichtelgebirge	Wunsiedel (district)
+D:09561	Ansbach		40554	105	Ansbach	Ansbach
+D:09562	Erlangen		116450	81	Erlangen	Erlangen
+D:09563	Fürth		131344	64	Fürth	Fürth
+D:09564	Nürnberg		531159	180	Nürnberg	Nuremberg
+D:09565	Schwabach		40702	42	Schwabach	Schwabach
+D:09571	Landkreis Ansbach	Ansbach	157632	1955	Landkreis Ansbach	Ansbach (district)
+D:09572	Landkreis Erlangen-Höchstadt	Erlangen	135334	576	Landkreis Erlangen-Höchstadt	Erlangen-Höchstadt
+D:09573	Landkreis Fürth	Zirndorf	116193	308	Landkreis Fürth	Fürth (district)
+D:09574	Landkreis Nürnberger Land	Lauf an der Pegnitz	149127	806	Landkreis Nürnberger Land	Nürnberger Land
+D:09575	Landkreis Neustadt an der Aisch-Bad Windsheim	Neustadt an der Aisch	85686	1268	Landkreis Neustadt an der Aisch-Bad Windsheim	Neustadt (Aisch)-Bad Windsheim
+D:09576	Landkreis Roth	Roth	103944	902	Landkreis Roth	Roth (district)
+D:09577	Landkreis Weißenburg-Gunzenhausen	Weißenburg in Bayern	94208	965	Landkreis Weißenburg-Gunzenhausen	Weißenburg-Gunzenhausen
+D:09661	Aschaffenburg		73326	67	Aschaffenburg	Aschaffenburg
+D:09662	Schweinfurt		54539	36	Schweinfurt	Schweinfurt
+D:09663	Würzburg		133753	96	Würzburg	Würzburg
+D:09671	Landkreis Aschaffenburg	Aschaffenburg	152367	687	Landkreis Aschaffenburg	Aschaffenburg (district)
+D:09672	Landkreis Bad Kissingen	Bad Kissingen	99022	1141	Landkreis Bad Kissingen	Bad Kissingen (district)
+D:09673	Landkreis Rhön-Grabfeld	Bad Neustadt an der Saale	77197	1026	Landkreis Rhön-Grabfeld	Rhön-Grabfeld
+D:09674	Landkreis Haßberge	Haßfurt	84599	961	Landkreis Haßberge	Haßberge (district)
+D:09675	Landkreis Kitzingen	Kitzingen	79304	669	Landkreis Kitzingen	Kitzingen (district)
+D:09676	Landkreis Miltenberg	Miltenberg	128484	724	Landkreis Miltenberg	Miltenberg (district)
+D:09677	Landkreis Main-Spessart	Karlstadt am Main	126523	1330	Landkreis Main-Spessart	Main-Spessart
+D:09678	Landkreis Schweinfurt	Schweinfurt	103697	840	Landkreis Schweinfurt	Schweinfurt (district)
+D:09679	Landkreis Würzburg	Würzburg	161340	960	Landkreis Würzburg	Würzburg (district)
+D:09761	Augsburg		301786	148	Augsburg	Augsburg
+D:09762	Kaufbeuren	Kaufbeuren	46282	43	Kaufbeuren	Kaufbeuren
+D:09763	Kempten	Kempten (Allgäu)	67916	66	Kempten (Allgäu)	Kempten
+D:09764	Memmingen	Memmingen	44378	75	Memmingen	Memmingen
+D:09771	Landkreis Aichach-Friedberg	Aichach	128435	774	Landkreis Aichach-Friedberg	Aichach-Friedberg
+D:09772	Landkreis Augsburg	Augsburg	251534	1076	Landkreis Augsburg	Augsburg (district)
+D:09773	Landkreis Dillingen an der Donau	Dillingen an der Donau	80209	793	Landkreis Dillingen an der Donau	Dillingen (district)
+D:09774	Landkreis Günzburg	Günzburg	107120	767	Landkreis Günzburg	Günzburg (district)
+D:09775	Landkreis Neu-Ulm	Neu-Ulm	171011	520	Landkreis Neu-Ulm	Neu-Ulm (district)
+D:09776	Landkreis Lindau	Lindau	69522	324	Landkreis Lindau (Bodensee)	Lindau (district)
+D:09777	Landkreis Ostallgäu	Marktoberdorf	142047	1365	Landkreis Ostallgäu	Ostallgäu
+D:09778	Landkreis Unterallgäu	Mindelheim	142544	1232	Landkreis Unterallgäu	Unterallgäu
+D:09779	Landkreis Donau-Ries	Donauwörth	117483	1267	Landkreis Donau-Ries	Donau-Ries
+D:09780	Landkreis Oberallgäu	Sonthofen	128665	1531	Landkreis Oberallgäu	Oberallgäu
+D:10041	Regionalverband Saarbrücken	Saarbrücken	332252	416	Regionalverband Saarbrücken	Saarbrücken (district)
+D:10042	Landkreis Merzig-Wadern	Merzig	103366	566	Landkreis Merzig-Wadern	Merzig-Wadern
+D:10043	Landkreis Neunkirchen	Ottweiler	134099	248	Landkreis Neunkirchen	Neunkirchen (German district)
+D:10044	Landkreis Saarlouis	Saarlouis	196611	457	Landkreis Saarlouis	Saarlouis (district)
+D:10045	Saarpfalz-Kreis	Homburg	142631	421	Saarpfalz-Kreis	Saarpfalz-Kreis
+D:10046	Landkreis St. Wendel	St. Wendel	86988	472	Landkreis St. Wendel	Sankt Wendel (district)
+D:11000	Berlin		3700577	887	Berlin	Berlin
+D:12051	Brandenburg an der Havel		73945	242	Brandenburg an der Havel	Brandenburg an der Havel
+D:12052	Cottbus		95140	166	Cottbus	Cottbus
+D:12053	Frankfurt (Oder)		56586	152	Frankfurt (Oder)	Frankfurt (Oder)
+D:12054	Potsdam		185137	189	Potsdam	Potsdam
+D:12060	Landkreis Barnim	Eberswalde	192776	1485	Landkreis Barnim	Barnim
+D:12061	Landkreis Dahme-Spreewald	Lübben (Spreewald)	160314	2278	Landkreis Dahme-Spreewald	Dahme-Spreewald
+D:12062	Landkreis Elbe-Elster	Herzberg (Elster)	102638	1903	Landkreis Elbe-Elster	Elbe-Elster
+D:12063	Landkreis Havelland	Rathenow	153294	1735	Landkreis Havelland	Havelland (district)
+D:12064	Landkreis Märkisch-Oderland	Seelow	186925	2159	Landkreis Märkisch-Oderland	Märkisch-Oderland
+D:12065	Landkreis Oberhavel	Oranienburg	211249	1811	Landkreis Oberhavel	Oberhavel
+D:12066	Landkreis Oberspreewald-Lausitz	Senftenberg	115212	1229	Landkreis Oberspreewald-Lausitz	Oberspreewald-Lausitz
+D:12067	Landkreis Oder-Spree	Beeskow	178658	2266	Landkreis Oder-Spree	Oder-Spree
+D:12068	Landkreis Ostprignitz-Ruppin	Neuruppin	99125	2529	Landkreis Ostprignitz-Ruppin	Ostprignitz-Ruppin
+D:12069	Landkreis Potsdam-Mittelmark	Bad Belzig	204388	2584	Landkreis Potsdam-Mittelmark	Potsdam-Mittelmark
+D:12070	Landkreis Prignitz	Perleberg	76508	2144	Landkreis Prignitz	Prignitz
+D:12071	Landkreis Spree-Neiße	Forst (Lausitz)	114429	1649	Landkreis Spree-Neiße	Spree-Neiße
+D:12072	Landkreis Teltow-Fläming	Luckenwalde	160448	2096	Landkreis Teltow-Fläming	Teltow-Fläming
+D:12073	Landkreis Uckermark	Prenzlau	120878	3079	Landkreis Uckermark	Uckermark (district)
+D:13003	Rostock		204929	179	Rostock	Rostock
+D:13004	Schwerin		97922	129	Schwerin	Schwerin
+D:13071	Landkreis Mecklenburgische Seenplatte	Neubrandenburg	261733	5502	Landkreis Mecklenburgische Seenplatte	Mecklenburgische Seenplatte (district)
+D:13072	Landkreis Rostock	Güstrow	211878	3419	Landkreis Rostock	Rostock (district)
+D:13073	Landkreis Vorpommern-Rügen	Stralsund	224684	3136	Landkreis Vorpommern-Rügen	Vorpommern-Rügen
+D:13074	Landkreis Nordwestmecklenburg	Wismar	158449	2124	Landkreis Nordwestmecklenburg	Nordwestmecklenburg
+D:13075	Landkreis Vorpommern-Greifswald	Greifswald	237355	3793	Landkreis Vorpommern-Greifswald	Vorpommern-Greifswald
+D:13076	Landkreis Ludwigslust-Parchim	Parchim	212373	4759	Landkreis Ludwigslust-Parchim	Ludwigslust-Parchim
+D:14511	Chemnitz		247252	216	Chemnitz	Chemnitz
+D:14521	Erzgebirgskreis	Annaberg-Buchholz	326896	1844	Erzgebirgskreis	Erzgebirgskreis
+D:14522	Landkreis Mittelsachsen	Freiberg	300308	2108	Landkreis Mittelsachsen	Mittelsachsen
+D:14523	Vogtlandkreis	Plauen	221953	1402	Vogtlandkreis	Vogtlandkreis
+D:14524	Landkreis Zwickau	Zwickau	310111	946	Landkreis Zwickau	Zwickau (district)
+D:14612	Dresden		562764	331	Dresden	Dresden
+D:14625	Landkreis Bautzen	Bautzen	296506	2399	Landkreis Bautzen	Bautzen (district)
+D:14626	Landkreis Görlitz	Görlitz	248479	2106	Landkreis Görlitz	Görlitz (district)
+D:14627	Landkreis Meißen	Meißen	241160	1448	Landkreis Meißen	Meissen (district)
+D:14628	Landkreis Sächsische Schweiz-Osterzgebirge	Pirna	246011	1654	Landkreis Sächsische Schweiz-Osterzgebirge	Sächsische Schweiz-Osterzgebirge
+D:14713	Leipzig		615932	296	Leipzig	Leipzig
+D:14729	Landkreis Leipzig	Borna	261573	1640	Landkreis Leipzig	Leipzig (district)
+D:14730	Landkreis Nordsachsen	Torgau	199688	2041	Landkreis Nordsachsen	Nordsachsen
+D:15001	Dessau-Roßlau		75035	250	Dessau-Roßlau	Dessau-Roßlau
+D:15002	Halle (Saale)		226186	142	Halle (Saale)	Halle (Saale)
+D:15003	Magdeburg		244494	194	Magdeburg	Magdeburg
+D:15081	Altmarkkreis Salzwedel	Salzwedel	86878	2302	Altmarkkreis Salzwedel	Altmarkkreis Salzwedel
+D:15082	Landkreis Anhalt-Bitterfeld	Köthen	168475	1449	Landkreis Anhalt-Bitterfeld	Anhalt-Bitterfeld
+D:15083	Landkreis Börde	Haldensleben	167924	2369	Landkreis Börde	Börde (district)
+D:15084	Burgenlandkreis	Naumburg (Saale)	180190	1407	Burgenlandkreis	Burgenlandkreis
+D:15085	Landkreis Harz	Halberstadt	223094	2109	Landkreis Harz	Harz (district)
+D:15086	Landkreis Jerichower Land	Burg	99693	1586	Landkreis Jerichower Land	Jerichower Land
+D:15087	Landkreis Mansfeld-Südharz	Sangerhausen	129029	1452	Landkreis Mansfeld-Südharz	Mansfeld-Südharz
+D:15088	Saalekreis	Merseburg	186431	1439	Saalekreis	Saalekreis
+D:15089	Salzlandkreis	Bernburg	219222	1441	Salzlandkreis	Salzlandkreis
+D:15090	Landkreis Stendal	Stendal	106538	2435	Landkreis Stendal	Stendal (district)
+D:15091	Landkreis Wittenberg	Lutherstadt Wittenberg	121694	1951	Landkreis Wittenberg	Wittenberg (district)
+D:16051	Erfurt		217159	272	Erfurt	Erfurt
+D:16052	Gera		95162	156	Gera	Gera
+D:16053	Jena		109353	121	Jena	Jena
+D:16054	Suhl		33976	148	Suhl	Suhl
+D:16055	Weimar		65566	89	Weimar	Weimar
+D:16061	Landkreis Eichsfeld	Heilbad Heiligenstadt	101325	997	Landkreis Eichsfeld	Eichsfeld (district)
+D:16062	Landkreis Nordhausen	Nordhausen	85355	717	Landkreis Nordhausen	Nordhausen (district)
+D:16063	Wartburgkreis	Bad Salzungen	158900	1353	Wartburgkreis	Wartburgkreis
+D:16064	Unstrut-Hainich-Kreis	Mühlhausen/Thüringen	122713	929	Unstrut-Hainich-Kreis	Unstrut-Hainich-Kreis
+D:16065	Kyffhäuserkreis	Sondershausen	77110	1037	Kyffhäuserkreis	Kyffhäuserkreis
+D:16066	Landkreis Schmalkalden-Meiningen	Meiningen	124623	1242	Landkreis Schmalkalden-Meiningen	Schmalkalden-Meiningen
+D:16067	Landkreis Gotha	Gotha	136831	944	Landkreis Gotha	Gotha (district)
+D:16068	Landkreis Sömmerda	Sömmerda	70600	809	Landkreis Sömmerda	Sömmerda (district)
+D:16069	Landkreis Hildburghausen	Hildburghausen	64524	934	Landkreis Hildburghausen	Hildburghausen (district)
+D:16070	Ilm-Kreis	Arnstadt	109620	802	Ilm-Kreis	Ilm-Kreis
+D:16071	Landkreis Weimarer Land	Apolda	82392	805	Landkreis Weimarer Land	Weimarer Land
+D:16072	Landkreis Sonneberg	Sonneberg	56818	459	Landkreis Sonneberg	Sonneberg (district)
+D:16073	Landkreis Saalfeld-Rudolstadt	Saalfeld/Saale	109278	1004	Landkreis Saalfeld-Rudolstadt	Saalfeld-Rudolstadt
+D:16074	Saale-Holzland-Kreis	Eisenberg	86184	820	Saale-Holzland-Kreis	Saale-Holzland-Kreis
+D:16075	Saale-Orla-Kreis	Schleiz	82951	1148	Saale-Orla-Kreis	Saale-Orla-Kreis
+D:16076	Landkreis Greiz	Greiz	93707	854	Landkreis Greiz	Greiz (district)
+D:16077	Landkreis Altenburger Land	Altenburg	91607	575	Landkreis Altenburger Land	Altenburger Land
+F:01	Ain	Bourg-en-Bresse	679344	5781	Département Ain	Ain
+F:02	Aisne	Laon	523342	7415	Département Aisne	Aisne
+F:03	Allier	Moulins	333298	7373	Département Allier	Allier
+F:04	Alpes-de-Haute-Provence	Digne-les-Bains	168054	7000	Département Alpes-de-Haute-Provence	Alpes-de-Haute-Provence
+F:05	Hautes-Alpes	Gap	143467	5684	Département Hautes-Alpes	Hautes-Alpes
+F:06	Alpes-Maritimes	Nice	1128418	4285	Département Alpes-Maritimes	Alpes-Maritimes
+F:07	Ardèche	Privas	334231	5560	Département Ardèche	Ardèche
+F:08	Ardennes	Charleville-Mézières	265893	5244	Département Ardennes	Ardennes (department)
+F:09	Ariège	Foix	155722	4914	Département Ariège	Ariège (department)
+F:10	Aube	Troyes	310447	6026	Département Aube	Aube
+F:11	Aude	Carcassonne	379648	6354	Département Aude	Aude
+F:12	Aveyron	Rodez	279609	8782	Département Aveyron	Aveyron
+F:13	Bouches-du-Rhône	Marseille	2087658	5100	Département Bouches-du-Rhône	Bouches-du-Rhône
+F:14	Calvados	Caen	709441	5590	Département Calvados	Calvados (department)
+F:15	Cantal	Aurillac	144196	5773	Département Cantal	Cantal
+F:16	Charente	Angoulême	352683	5974	Département Charente	Charente
+F:17	Charente-Maritime	La Rochelle	672279	6911	Département Charente-Maritime	Charente-Maritime
+F:18	Cher	Bourges	298660	7301	Département Cher	Cher (department)
+F:19	Corrèze	Tulle	240826	5891	Département Corrèze	Corrèze
+F:21	Côte-d'Or	Dijon	540100	8804	Département Côte-d’Or	Côte-d'Or
+F:22	Côtes-d'Armor	Saint-Brieuc	611859	6987	Département Côtes-d’Armor	Côtes-d'Armor
+F:23	Creuse	Guéret	115527	5597	Département Creuse	Creuse
+F:24	Dordogne	Périgueux	417614	9225	Département Dordogne	Dordogne
+F:25	Doubs	Besançon	547163	5252	Département Doubs	Doubs
+F:26	Drôme	Valence	524207	6561	Département Drôme	Drôme
+F:27	Eure	Évreux	602714	6044	Département Eure	Eure
+F:28	Eure-et-Loir	Chartres	433129	5938	Département Eure-et-Loir	Eure-et-Loir
+F:29	Finistère	Quimper	933455	6791	Département Finistère	Finistère
+F:2A	Corse-du-Sud	Ajaccio	168306	4003	Département Corse-du-Sud	Corse-du-Sud
+F:2B	Haute-Corse	Bastia	187180	4710	Département Haute-Corse	Haute-Corse
+F:30	Gard	Nîmes	770940	5884	Département Gard	Gard
+F:31	Haute-Garonne	Toulouse	1471468	6345	Département Haute-Garonne	Haute-Garonne
+F:32	Gers	Auch	192645	6300	Département Gers	Gers
+F:33	Gironde	Bordeaux	1690493	10101	Département Gironde	Gironde
+F:34	Hérault	Montpellier	1230289	6237	Département Hérault	Hérault
+F:35	Ille-et-Vilaine	Rennes	1120666	6845	Département Ille-et-Vilaine	Ille-et-Vilaine
+F:36	Indre	Châteauroux	216069	6919	Département Indre	Indre
+F:37	Indre-et-Loire	Tours	619362	6159	Département Indre-et-Loire	Indre-et-Loire
+F:38	Isère	Grenoble	1298990	7888	Département Isère	Isère
+F:39	Jura	Lons-le-Saunier	257973	5049	Département Jura	Jura (department)
+F:40	Landes	Mont-de-Marsan	433570	9367	Département Landes	Landes (department)
+F:41	Loir-et-Cher	Blois	328543	6425	Département du Loir-et-Cher	Loir-et-Cher
+F:42	Loire	Saint-Étienne	774133	4801	Département Loire	Loire (department)
+F:43	Haute-Loire	Le Puy-en-Velay	228654	5004	Département Haute-Loire	Haute-Loire
+F:44	Loire-Atlantique	Nantes	1487570	7011	Département Loire-Atlantique	Loire-Atlantique
+F:45	Loiret	Orléans	691268	6808	Département Loiret	Loiret
+F:46	Lot	Cahors	176473	5231	Département Lot	Lot (department)
+F:47	Lot-et-Garonne	Agen	333602	5365	Département Lot-et-Garonne	Lot-et-Garonne
+F:48	Lozère	Mende	76486	5180	Département Lozère	Lozère
+F:49	Maine-et-Loire	Angers	833776	7171	Département Maine-et-Loire	Maine-et-Loire
+F:50	Manche	Saint-Lô	497522	6042	Département Manche	Manche
+F:51	Marne	Châlons-en-Champagne	563076	8199	Département Marne	Marne (department)
+F:52	Haute-Marne	Chaumont	168331	6262	Département Haute-Marne	Haute-Marne
+F:53	Mayenne	Laval	305468	5212	Département Mayenne	Mayenne
+F:54	Meurthe-et-Moselle	Nancy	732236	5286	Département Meurthe-et-Moselle	Meurthe-et-Moselle
+F:55	Meuse	Bar-le-Duc	180290	6236	Département Meuse	Meuse (department)
+F:56	Morbihan	Vannes	783390	6857	Département Morbihan	Morbihan
+F:57	Moselle	Metz	1051309	6247	Département Moselle	Moselle (department)
+F:58	Nièvre	Nevers	201417	6870	Département Nièvre	Nièvre
+F:59	Nord	Lille	2615635	5758	Département Nord	Nord (French department)
+F:60	Oise	Beauvais	829899	5904	Département Oise	Oise
+F:61	Orne	Alençon	275201	6151	Département Orne	Orne
+F:62	Pas-de-Calais	Arras	1457905	6698	Département Pas-de-Calais	Pas-de-Calais
+F:63	Puy-de-Dôme	Clermont-Ferrand	664453	8024	Département Puy-de-Dôme	Puy-de-Dôme
+F:64	Pyrénées-Atlantiques	Pau	706564	7689	Département Pyrénées-Atlantiques	Pyrénées-Atlantiques
+F:65	Hautes-Pyrénées	Tarbes	231349	4517	Département Hautes-Pyrénées	Hautes-Pyrénées
+F:66	Pyrénées-Orientales	Perpignan	496855	4141	Département Pyrénées-Orientales	Pyrénées-Orientales
+F:67	Bas-Rhin	Strasbourg	1163810	4801	Département Bas-Rhin	Bas-Rhin
+F:68	Haut-Rhin	Colmar	770738	3533	Département Haut-Rhin	Haut-Rhin
+F:69	Rhône	Lyon	464176	3258	Département Rhône	Rhône (department)
+F:70	Haute-Saône	Vesoul	233185	5388	Département Haute-Saône	Haute-Saône
+F:71	Saône-et-Loire	Mâcon	550310	8613	Département Saône-et-Loire	Saône-et-Loire
+F:72	Sarthe	Le Mans	566733	6235	Département Sarthe	Sarthe
+F:73	Savoie	Chambéry	448226	6274	Département Savoie	Savoie
+F:74	Haute-Savoie	Annecy	861158	4601	Département Haute-Savoie	Haute-Savoie
+F:75	département de Paris	Paris		103		
+F:76	Seine-Maritime	Rouen	1260964	6311	Département Seine-Maritime	Seine-Maritime
+F:77	Seine-et-Marne	Melun	1468108	5927	Département Seine-et-Marne	Seine-et-Marne
+F:78	Yvelines	Versailles	1485086	2306	Département Yvelines	Yvelines
+F:79	Deux-Sèvres	Niort	375229	6054	Département Deux-Sèvres	Deux-Sèvres
+F:80	Somme	Amiens	565413	6181	Département Somme	Somme (department)
+F:81	Tarn	Albi	397352	5777	Département Tarn	Tarn (department)
+F:82	Tarn-et-Garonne	Montauban	265817	3736	Département Tarn-et-Garonne	Tarn-et-Garonne
+F:83	Var	Toulon	1119307	6023	Département Var	Var (department)
+F:84	Vaucluse	Avignon	572056	3578	Département Vaucluse	Vaucluse
+F:85	Vendée	La Roche-sur-Yon	713609	6764	Département Vendée	Vendée
+F:86	Vienne	Poitiers	438897	7030	Département Vienne	Vienne (department)
+F:87	Haute-Vienne	Limoges	373167	5560	Département Haute-Vienne	Haute-Vienne
+F:88	Vosges	Épinal	357248	5892	Département Vosges	Vosges (department)
+F:89	Yonne	Auxerre	332267	7464	Département Yonne	Yonne
+F:90	Territoire de Belfort	Belfort	140255	610	Territoire de Belfort	Territoire de Belfort
+F:91	Essonne	Évry	1338485	1812	Département Essonne	Essonne
+F:92	Hauts-de-Seine	Nanterre	1654712	178	Département Hauts-de-Seine	Hauts-de-Seine
+F:93	Seine-Saint-Denis	Bobigny	1704316	235	Département Seine-Saint-Denis	Seine-Saint-Denis
+F:94	Val-de-Marne	Créteil	1426929	246	Département Val-de-Marne	Val-de-Marne
+F:95	Val-d'Oise	Pontoise	1281653	1256	Département Val-d’Oise	Val-d'Oise
+F:971	Guadeloupe	Basse-Terre	384160	1642	Guadeloupe	Guadeloupe
+F:972	Martinique	Fort-de-France	360630	1110	Martinique	Martinique
+F:973	Guyane	Cayenne	293996	83749	Französisch-Guayana	French Guiana
+F:974	La Réunion	Saint-Denis	889679	2502	Réunion	Réunion
+F:976	Mayotte	Mamoudzou	320901	368	Mayotte	Mayotte
+I:AG	provincia di Agrigento	Agrigento	407041	3043		Province of Agrigento
+I:AL	provincia di Alessandria	Alessandria	408063	3560	Provinz Alessandria	Province of Alessandria
+I:AN	provincia di Ancona	Ancona	461613	1958	Provinz Ancona	Province of Ancona
+I:AO	Valle d'Aosta	Aosta	122554	3265	Aostatal	Aosta Valley
+I:AP	provincia di Ascoli Piceno	Ascoli Piceno	200202	1226	Provinz Ascoli Piceno	Province of Ascoli Piceno
+I:AQ	provincia dell'Aquila	L'Aquila	286765	5040	Provinz L’Aquila	Province of L'Aquila
+I:AR	provincia di Arezzo	Arezzo	333269	3232	Provinz Arezzo	Province of Arezzo
+I:AT	provincia di Asti	Asti	207059	1513	Provinz Asti	Province of Asti
+I:AV	provincia di Avellino	Avellino	393093	2792	Provinz Avellino	Province of Avellino
+I:BA	città metropolitana di Bari	Bari	1218073	3824	Metropolitanstadt Bari	Metropolitan City of Bari
+I:BG	provincia di Bergamo	Bergamo	1119233	2757	Provinz Bergamo	Province of Bergamo
+I:BI	provincia di Biella	Biella	168223	913	Provinz Biella	Province of Biella
+I:BL	provincia di Belluno	Belluno	197265	3607	Provinz Belluno	Province of Belluno
+I:BN	provincia di Benevento	Benevento	257968	2062	Provinz Benevento	Province of Benevento
+I:BO	città metropolitana di Bologna	Bologna	1024290	3704	Metropolitanstadt Bologna	Metropolitan City of Bologna
+I:BR	provincia di Brindisi	Brindisi	373631	1839	Provinz Brindisi	Province of Brindisi
+I:BS	provincia di Brescia	Brescia	1271759	4785	Provinz Brescia	Province of Brescia
+I:BT	provincia di Barletta-Andria-Trani	Barletta	375933	1540	Provinz Barletta-Andria-Trani	Province of Barletta-Andria-Trani
+I:BZ	provincia autonoma di Bolzano	Bolzano	542134	7395	Südtirol	South Tyrol
+I:CA	città metropolitana di Cagliari	Cagliari	542470	4315	Metropolitanstadt Cagliari	Metropolitan City of Cagliari
+I:CB	provincia di Campobasso	Campobasso	207723	2921	Provinz Campobasso	Province of Campobasso
+I:CE	provincia di Caserta	Caserta	909493	2647	Provinz Caserta	Province of Caserta
+I:CH	provincia di Chieti	Chieti	369059	2596	Provinz Chieti	Province of Chieti
+I:CI	provincia di Carbonia-Iglesias	Carbonia		1753	Provinz Carbonia-Iglesias	Province of Carbonia-Iglesias
+I:CL	provincia di Caltanissetta	Caltanissetta	243501	2133		Province of Caltanissetta
+I:CN	provincia di Cuneo	Cuneo	582109	6902	Provinz Cuneo	Province of Cuneo
+I:CO	provincia di Como	Como	598562	1281	Provinz Como	Province of Como
+I:CR	provincia di Cremona	Cremona	355134	1773	Provinz Cremona	Province of Cremona
+I:CS	provincia di Cosenza	Cosenza	667134	6653	Provinz Cosenza	Province of Cosenza
+I:CT	città metropolitana di Catania	Catania	1067550	3564	Metropolitanstadt Catania	Metropolitan City of Catania
+I:CZ	provincia di Catanzaro	Catanzaro	338160	2397	Provinz Catanzaro	Province of Catanzaro
+I:EN	Libero consorzio comunale di Enna	Enna	151525	2562	Freies Gemeindekonsortium Enna	
+I:FC	provincia di Forlì-Cesena	Forlì	394337	2376	Provinz Forlì-Cesena	Province of Forlì-Cesena
+I:FE	provincia di Ferrara	Ferrara	340482	2625	Provinz Ferrara	Province of Ferrara
+I:FG	provincia di Foggia	Foggia	587785	6966	Provinz Foggia	Province of Foggia
+I:FI	città metropolitana di Firenze	Firenze	988494	3514	Metropolitanstadt Florenz	Metropolitan City of Florence
+I:FM	provincia di Fermo	Fermo	166772	860	Provinz Fermo	Province of Fermo
+I:FR	provincia di Frosinone	Frosinone	460266	3238	Provinz Frosinone	Province of Frosinone
+I:GE	città metropolitana di Genova	Genova	820691	1840	Metropolitanstadt Genua	Metropolitan City of Genoa
+I:GO	provincia di Gorizia	Gorizia	138717	472	Provinz Gorizia	Province of Gorizia
+I:GR	provincia di Grosseto	Grosseto	214863	4511	Provinz Grosseto	Province of Grosseto
+I:IM	provincia di Imperia	Imperia	209848	1157	Provinz Imperia	Province of Imperia
+I:IS	provincia di Isernia	Isernia	78217	1532	Provinz Isernia	Province of Isernia
+I:KR	provincia di Crotone	Crotone	161765	1723	Provinz Crotone	Province of Crotone
+I:LC	provincia di Lecco	Lecco	334211	807	Provinz Lecco	Province of Lecco
+I:LE	provincia di Lecce	Lecce	761927	2760	Provinz Lecce	Province of Lecce
+I:LI	provincia di Livorno	Livorno	324893	1216	Provinz Livorno	Province of Livorno
+I:LO	provincia di Lodi	Lodi	231481	785	Provinz Lodi	Province of Lodi
+I:LT	provincia di Latina	Latina	567130	2265	Provinz Latina	Province of Latina
+I:LU	provincia di Lucca	Lucca	379957	1771	Provinz Lucca	Province of Lucca
+I:MB	provincia di Monza e della Brianza	Monza	883396	404	Provinz Monza und Brianza	Province of Monza and Brianza
+I:MC	provincia di Macerata	Macerata	301689	2773	Provinz Macerata	Province of Macerata
+I:ME	città metropolitana di Messina	Messina	594074	3251	Metropolitanstadt Messina	Metropolitan City of Messina
+I:MI	città metropolitana di Milano	Milano	3253111	1577	Metropolitanstadt Mailand	Metropolitan City of Milan
+I:MN	provincia di Mantova	Mantova	408715	2341	Provinz Mantua	Province of Mantua
+I:MO	provincia di Modena	Modena	711502	2691	Provinz Modena	Province of Modena
+I:MS	provincia di Massa-Carrara	Massa	186637	1155	Provinz Massa-Carrara	Province of Massa-Carrara
+I:MT	provincia di Matera	Matera	187754	3447	Provinz Matera	Province of Matera
+I:NA	città metropolitana di Napoli	Napoli	2954847	1182	Metropolitanstadt Neapel	Metropolitan City of Naples
+I:NO	provincia di Novara	Novara	365930	1343	Provinz Novara	Province of Novara
+I:NU	provincia di Nuoro	Nuoro	144832	3992	Provinz Nuoro	Province of Nuoro
+I:OG	provincia dell'Ogliastra	Lanusei	53032	1856	Provinz Ogliastra	Province of Ogliastra
+I:OR	provincia di Oristano	Oristano	149041	2999	Provinz Oristano	Province of Oristano
+I:OT	provincia di Olbia-Tempio	Olbia	160368	3406	Provinz Olbia-Tempio	Province of Olbia-Tempio
+I:PA	città metropolitana di Palermo	Palermo	1195307	5000	Metropolitanstadt Palermo	Metropolitan City of Palermo
+I:PC	provincia di Piacenza	Piacenza	287745	2588	Provinz Piacenza	Province of Piacenza
+I:PD	provincia di Padova	Padova	934540	2140	Provinz Padua	Province of Padua
+I:PE	provincia di Pescara	Pescara	311563	1224	Provinz Pescara	Province of Pescara
+I:PG	provincia di Perugia	Perugia	635988	6334	Provinz Perugia	Province of Perugia
+I:PI	provincia di Pisa	Pisa	419588	2448	Provinz Pisa	Province of Pisa
+I:PN	provincia di Pordenone	Pordenone	311114	2270	Provinz Pordenone	Province of Pordenone
+I:PO	provincia di Prato	Prato	261152	364	Provinz Prato	Province of Prato
+I:PR	provincia di Parma	Parma	457509	3450	Provinz Parma	Province of Parma
+I:PT	provincia di Pistoia	Pistoia	290867	963	Provinz Pistoia	Province of Pistoia
+I:PU	provincia di Pesaro e Urbino	Pesaro	349556	2508	Provinz Pesaro und Urbino	Province of Pesaro and Urbino
+I:PV	provincia di Pavia	Pavia	546023	2972	Provinz Pavia	Province of Pavia
+I:PZ	provincia di Potenza	Potenza	337527	6545	Provinz Potenza	Province of Potenza
+I:RA	provincia di Ravenna	Ravenna	387743	1863	Provinz Ravenna	Province of Ravenna
+I:RC	città metropolitana di Reggio Calabria	Reggio Calabria	510590	3167	Metropolitanstadt Reggio Calabria	Metropolitan City of Reggio Calabria
+I:RE	provincia di Reggio Emilia	Reggio Emilia	532157	2294	Provinz Reggio Emilia	Province of Reggio Emilia
+I:RG	Libero consorzio comunale di Ragusa		323144	1616	Freies Gemeindekonsortium Ragusa	
+I:RI	provincia di Rieti	Rieti	149335	2745	Provinz Rieti	Province of Rieti
+I:RM	provincia di Roma	Roma	4224901	5370	Provinz Rom	Province of Rome
+I:RN	provincia di Rimini	Rimini	341244	924	Provinz Rimini	Province of Rimini
+I:RO	provincia di Rovigo	Rovigo	227183	1827	Provinz Rovigo	Province of Rovigo
+I:SA	provincia di Salerno	Salerno	1053302	4933	Provinz Salerno	Province of Salerno
+I:SI	provincia di Siena	Siena	259502	3818	Provinz Siena	Province of Siena
+I:SO	provincia di Sondrio	Sondrio	179268	3192	Provinz Sondrio	Province of Sondrio
+I:SP	provincia della Spezia	La Spezia	214539	878	Provinz La Spezia	Province of La Spezia
+I:SR	libero consorzio comunale di Siracusa	Siracusa	382450	2115	Freies Gemeindekonsortium Syrakus	
+I:SS	provincia di Sassari	Sassari		4298	Provinz Sassari	Province of Sassari
+I:SV	provincia di Savona	Savona	266910	1550	Provinz Savona	Province of Savona
+I:TA	provincia di Taranto	Taranto	547928	2444	Provinz Tarent	Province of Taranto
+I:TE	provincia di Teramo	Teramo	299835	1955	Provinz Teramo	Province of Teramo
+I:TN	provincia autonoma di Trento	Trento	548684	6212	Trentino	Trentino
+I:TO	città metropolitana di Torino	Torino	2204779	6827	Metropolitanstadt Turin	Metropolitan City of Turin
+I:TP	Libero consorzio comunale di Trapani	Trapani	410602	2470	Freies Gemeindekonsortium Trapani	
+I:TR	provincia di Terni	Terni	214639	2116	Provinz Terni	Province of Terni
+I:TS	provincia di Trieste	Trieste	227840	209	Provinz Triest	Province of Trieste
+I:TV	provincia di Treviso	Treviso	878341	2476	Provinz Treviso	Province of Treviso
+I:UD	provincia di Udine	Udine	515825	4963	Provinz Udine	Province of Udine
+I:VA	provincia di Varese	Varese	884801	1195	Provinz Varese	Province of Varese
+I:VB	provincia del Verbano-Cusio-Ossola	Verbania	152677	2265	Provinz Verbano-Cusio-Ossola	Province of Verbano-Cusio-Ossola
+I:VC	provincia di Vercelli	Vercelli	166166	2078	Provinz Vercelli	Province of Vercelli
+I:VE	città metropolitana di Venezia	Venezia	834077	2480	Metropolitanstadt Venedig	Metropolitan City of Venice
+I:VI	provincia di Vicenza	Vicenza	855212	2721	Provinz Vicenza	Province of Vicenza
+I:VR	provincia di Verona	Verona	930842	3098	Provinz Verona	Province of Verona
+I:VS	provincia del Medio Campidano	Sanluri	90694	1517	Provinz Medio Campidano	Province of Medio Campidano
+I:VT	provincia di Viterbo	Viterbo	307812	3618	Provinz Viterbo	Province of Viterbo
+I:VV	provincia di Vibo Valentia	Vibo Valentia	149922	1143	Provinz Vibo Valentia	Province of Vibo Valentia
+PL:0201	powiat bolesławiecki	Bolesławiec	87642	1305	Powiat Bolesławiecki	Bolesławiec County
+PL:0202	powiat dzierżoniowski	Dzierżoniów	95255	479	Powiat Dzierżoniowski	Dzierżoniów County
+PL:0203	powiat głogowski	Głogów	85386	445	Powiat Głogowski	Głogów County
+PL:0204	powiat górowski	Góra	32459	739	Powiat Górowski	Góra County
+PL:0205	powiat jaworski	Jawor	47363	583	Powiat Jaworski	Jawor County
+PL:0206	powiat karkonoski	Jelenia Góra	60744	626	Powiat Karkonoski	Karkonosze County
+PL:0207	powiat kamiennogórski	Kamienna Góra	40550	395	Powiat Kamiennogórski	Kamienna Góra County
+PL:0208	powiat kłodzki	Kłodzko	147823	1645	Powiat Kłodzki	Kłodzko County
+PL:0209	powiat legnicki	Legnica	54990	742	Powiat Legnicki	Legnica County
+PL:0210	powiat lubański	Lubań	51642	429	Powiat Lubański	Lubań County
+PL:0211	powiat lubiński	Lubin	103114	709	Powiat Lubiński	Lubin County
+PL:0212	powiat lwówecki	Lwówek Śląski	42960	711	Powiat Lwówecki	Lwówek County
+PL:0213	powiat milicki	Milicz	35668	717	Powiat Milicki	Milicz County
+PL:0214	powiat oleśnicki	Oleśnica	106427	1051	Powiat Oleśnicki	Oleśnica County
+PL:0215	powiat oławski	Oława	77378	525	Powiat Oławski	Oława County
+PL:0216	powiat polkowicki	Polkowice	61253	778	Powiat Polkowicki	Polkowice County
+PL:0217	powiat strzeliński		41871	621	Powiat Strzeliński	Strzelin County
+PL:0218	powiat średzki	Środa Śląska	58694	704	Powiat Średzki (Niederschlesien)	Środa County, Lower Silesian Voivodeship
+PL:0219	powiat świdnicki	Świdnica	150834	739	Powiat Świdnicki (Niederschlesien)	Świdnica County
+PL:0220	powiat trzebnicki	Trzebnica	87401	1023	Powiat Trzebnicki	Trzebnica County
+PL:0221	powiat wałbrzyski	Wałbrzych	52892	432	Powiat Wałbrzyski	Wałbrzych County
+PL:0222	powiat wołowski	Wołów	45592	674	Powiat Wołowski	Wołów County
+PL:0223	powiat wrocławski	Wrocław	184738	1117	Powiat Wrocławski	Wrocław County
+PL:0224	powiat ząbkowicki	Ząbkowice Śląskie	60838	799	Powiat Ząbkowicki	Ząbkowice County
+PL:0225	powiat zgorzelecki	Zgorzelec	85446	839	Powiat Zgorzelecki	Zgorzelec County
+PL:0226	powiat złotoryjski	Złotoryja	40757	576	Powiat Złotoryjski	Złotoryja County
+PL:0261	Jelenia Góra		77305	110	Jelenia Góra	Jelenia Góra
+PL:0262	Legnica		94878	57	Legnica	Legnica
+PL:0264	Wrocław		673531	291	Breslau	Wrocław
+PL:0265	Wałbrzych		104401	86	Wałbrzych	Wałbrzych
+PL:0401	powiat aleksandrowski	Aleksandrów Kujawski	53546	476	Powiat Aleksandrowski	Aleksandrów County
+PL:0402	powiat brodnicki	Brodnica	77964	1041	Powiat Brodnicki	Brodnica County
+PL:0403	powiat bydgoski	Bydgoszcz	126088	1395	Powiat Bydgoski	Bydgoszcz County
+PL:0404	powiat chełmiński	Chełmno	49427	527	Powiat Chełmiński	Chełmno County
+PL:0405	powiat golubsko-dobrzyński	Golub-Dobrzyń	43426	612	Powiat Golubsko-Dobrzyński	Golub-Dobrzyń County
+PL:0406	powiat grudziądzki	Grudziądz	39139	730	Powiat Grudziądzki	Grudziądz County
+PL:0407	powiat inowrocławski	Inowrocław	151303	1225	Powiat Inowrocławski	Inowrocław County
+PL:0408	powiat lipnowski	Lipno	62826	1018	Powiat Lipnowski	Lipno County
+PL:0409	powiat mogileński	Mogilno	43698	674	Powiat Mogileński	Mogilno County
+PL:0410	powiat nakielski	Nakło nad Notecią	86311	1118	Powiat Nakielski	Nakło County
+PL:0411	powiat radziejowski	Radziejów	38012	608	Powiat Radziejowski	Radziejów County
+PL:0412	powiat rypiński	Rypin	41305	586	Powiat Rypiński	Rypin County
+PL:0413	powiat sępoleński	Sępólno Krajeńskie	39078	790	Powiat Sępoleński	Sępólno County
+PL:0414	powiat świecki	Świecie	95081	1474	Powiat Świecki	Świecie County
+PL:0415	powiat toruński	Toruń	113889	1230	Powiat Toruński	Toruń County
+PL:0416	powiat tucholski	Tuchola	47018	1076	Powiat Tucholski	Tuchola County
+PL:0417	powiat wąbrzeski	Wąbrzeźno	32633	501	Powiat Wąbrzeski	Wąbrzeźno County
+PL:0418	powiat włocławski	Włocławek	82364	1468	Powiat Włocławski	Włocławek County
+PL:0419	powiat żniński	Żnin	67737	984	Powiat Żniński	Żnin County
+PL:0461	Bydgoszcz		324984	176	Bydgoszcz	Bydgoszcz
+PL:0462	Grudziądz		90890	57	Grudziądz	Grudziądz
+PL:0463	Toruń		198273	115	Toruń	Toruń
+PL:0464	Włocławek		104705	86	Włocławek	Włocławek
+PL:0601	powiat bialski	Biała Podlaska	105196	2751	Powiat Bialski	Biała County, Lublin Voivodeship
+PL:0602	powiat biłgorajski	Biłgoraj	96604	1680	Powiat Biłgorajski	Biłgoraj County
+PL:0603	powiat chełmski	Chełm	74045	1886	Powiat Chełmski	Chełm County
+PL:0604	powiat hrubieszowski	Hrubieszów	57175	1270	Powiat Hrubieszowski	Hrubieszów County
+PL:0605	powiat janowski	Janów Lubelski	42993	876	Powiat Janowski	Janów County
+PL:0606	powiat krasnostawski	Krasnystaw	59330	1030	Powiat Krasnostawski	Krasnystaw County
+PL:0607	powiat kraśnicki	Kraśnik	89676	1006	Powiat Kraśnicki	Kraśnik County
+PL:0608	powiat lubartowski	Lubartów	84312	1286	Powiat Lubartowski	Lubartów County
+PL:0609	powiat lubelski	Lublin	163749	1680	Powiat Lubelski	Lublin County
+PL:0610	powiat łęczyński	Łęczna	57331	637	Powiat Łęczyński	Łęczna County
+PL:0611	powiat łukowski	Łuków	101221	1396	Powiat Łukowski	Łuków County
+PL:0612	powiat opolski	Opole Lubelskie	55907	809	Powiat Opolski (Woiwodschaft Lublin)	Opole County, Lublin Voivodeship
+PL:0613	powiat parczewski	Parczew	32422	952	Powiat Parczewski	Parczew County
+PL:0614	powiat puławski	Puławy	107525	931	Powiat Puławski	Puławy County
+PL:0615	powiat radzyński	Radzyń Podlaski	55238	963	Powiat Radzyński	Radzyń County
+PL:0616	powiat rycki	Ryki	51799	616	Powiat Rycki	Ryki County
+PL:0617	powiat świdnicki	Świdnik	69408	468	Powiat Świdnicki (Woiwodschaft Lublin)	Świdnik County
+PL:0618	powiat tomaszowski	Tomaszów Lubelski	77455	1486	Powiat Tomaszowski (Woiwodschaft Lublin)	Tomaszów County, Lublin Voivodeship
+PL:0619	powiat włodawski	Włodawa	35627	1257	Powiat Włodawski	Włodawa County
+PL:0620	powiat zamojski	Zamość	106122	1872	Powiat Zamojski	Zamość County
+PL:0661	Biała Podlaska		55429	50	Biała Podlaska	Biała Podlaska
+PL:0662	Chełm		59546	36	Chełm	Chełm
+PL:0663	Lublin		334681	147	Lublin	Lublin
+PL:0664	Zamość		60148	30	Zamość	Zamość
+PL:0801	powiat gorzowski	Gorzów Wielkopolski	73636	1215	Powiat Gorzowski	Gorzów County
+PL:0802	powiat krośnieński	Krosno Odrzańskie	52913	1386	Powiat Krośnieński (Woiwodschaft Lebus)	Krosno County, Lubusz Voivodeship
+PL:0803	powiat międzyrzecki	Międzyrzecz	55126	1390	Powiat Międzyrzecki	Międzyrzecz County
+PL:0804	powiat nowosolski	Nowa Sól	82468	772	Powiat Nowosolski	Nowa Sól County
+PL:0805	powiat słubicki	Słubice	45846	1000	Powiat Słubicki	Słubice County
+PL:0806	powiat strzelecko-drezdenecki	Strzelce Krajeńskie	46825	1247	Powiat Strzelecko-Drezdenecki	Strzelce–Drezdenko County
+PL:0807	powiat sulęciński	Sulęcin	33630	1179	Powiat Sulęciński	Sulęcin County
+PL:0808	powiat świebodziński	Świebodzin	54159	938	Powiat Świebodziński	Świebodzin County
+PL:0809	powiat zielonogórski	Zielona Góra	75041	1351	Powiat Zielonogórski	Zielona Góra County
+PL:0810	powiat żagański	Żagań	74025	1128	Powiat Żagański	Żagań County
+PL:0811	powiat żarski	Żary	91530	1397	Powiat Żarski	Żary County
+PL:0812	powiat wschowski	Wschowa	37315	624	Powiat Wschowski	Wschowa County
+PL:0861	Gorzów Wielkopolski		119964	86	Gorzów Wielkopolski	Gorzów Wielkopolski
+PL:0862	Zielona Góra		140002	277	Zielona Góra	Zielona Góra
+PL:1001	powiat bełchatowski	Bełchatów	108875	969	Powiat Bełchatowski	Bełchatów County
+PL:1002	powiat kutnowski	Kutno	91134	887	Powiat Kutnowski	Kutno County
+PL:1003	powiat łaski	Łask	48804	618	Powiat Łaski	Łask County
+PL:1004	powiat łęczycki	Łęczyca	46820	775	Powiat Łęczycki	Łęczyca County
+PL:1005	powiat łowicki	Łowicz	74254	989	Powiat Łowicki	Łowicz County
+PL:1006	powiat łódzki wschodni	Łódź	74550	497	Powiat Łódzki wschodni	Łódź East County
+PL:1007	powiat opoczyński	Opoczno	72050	1040	Powiat Opoczyński	Opoczno County
+PL:1008	powiat pabianicki	Pabianice	119177	494	Powiat Pabianicki	Pabianice County
+PL:1009	powiat pajęczański	Pajęczno	48814	802	Powiat Pajęczański	Pajęczno County
+PL:1010	powiat piotrkowski	Piotrków Trybunalski	90278	1428	Powiat Piotrkowski	Piotrków County
+PL:1011	powiat poddębicki	Poddębice	39517	881	Powiat Poddębicki	Poddębice County
+PL:1012	powiat radomszczański	Radomsko	107072	1444	Powiat Radomszczański	Radomsko County
+PL:1013	powiat rawski	Rawa Mazowiecka	46248	644	Powiat Rawski	Rawa County
+PL:1014	powiat sieradzki	Sieradz	111958	1492	Powiat Sieradzki	Sieradz County
+PL:1015	powiat skierniewicki	Skierniewice	37821	752	Powiat Skierniewicki	Skierniewice County
+PL:1016	powiat tomaszowski	Tomaszów Mazowiecki	110976	1028	Powiat Tomaszowski (Woiwodschaft Łódź)	Tomaszów County, Łódź Voivodeship
+PL:1017	powiat wieluński	Wieluń	72875	926	Powiat Wieluński	Wieluń County
+PL:1018	powiat wieruszowski	Wieruszów	41494	580	Powiat Wieruszowski	Wieruszów County
+PL:1019	powiat zduńskowolski	Zduńska Wola	63559	368	Powiat Zduńskowolski	Zduńska Wola County
+PL:1020	powiat zgierski	Zgierz	166322	856	Powiat Zgierski	Zgierz County
+PL:1021	powiat brzeziński	Brzeziny	30189	360	Powiat Brzeziński	Brzeziny County
+PL:1061	Łódź		648711	294	Łódź	Łódź
+PL:1062	Piotrków Trybunalski		68978	68	Piotrków Trybunalski	Piotrków Trybunalski
+PL:1063	Skierniewice		46437	33	Skierniewice	Skierniewice
+PL:1201	powiat bocheński	Bochnia	106900	649	Powiat Bocheński	Bochnia County
+PL:1202	powiat brzeski	Brzesko	91760	591	Powiat Brzeski (Brzesko)	Brzesko County
+PL:1203	powiat chrzanowski	Chrzanów	119262	370	Powiat Chrzanowski	Chrzanów County
+PL:1204	powiat dąbrowski	Dąbrowa Tarnowska	57714	528	Powiat Dąbrowski	Dąbrowa County
+PL:1205	powiat gorlicki	Gorlice	105531	971	Powiat Gorlicki	Gorlice County
+PL:1206	powiat krakowski	Kraków	301357	1230	Powiat Krakowski	Kraków County
+PL:1207	powiat limanowski	Limanowa	131651	953	Powiat Limanowski	Limanowa County
+PL:1208	powiat miechowski	Miechów	46858	678	Powiat Miechowski	Miechów County
+PL:1209	powiat myślenicki	Myślenice	129721	672	Powiat Myślenicki	Myślenice County
+PL:1210	powiat nowosądecki	Nowy Sącz	216796	1549	Powiat Nowosądecki	Nowy Sącz County
+PL:1211	powiat nowotarski	Nowy Targ	190087	1476	Powiat Nowotarski	Nowy Targ County
+PL:1212	powiat olkuski	Olkusz	106354	615	Powiat Olkuski	Olkusz County
+PL:1213	powiat oświęcimski	Oświęcim	148899	406	Powiat Oświęcimski	Oświęcim County
+PL:1214	powiat proszowicki	Proszowice	42129	415	Powiat Proszowicki	Proszowice County
+PL:1215	powiat suski	Sucha Beskidzka	83062	684	Powiat Suski	Sucha County
+PL:1216	powiat tarnowski	Tarnów	197418	1413	Powiat Tarnowski	Tarnów County
+PL:1217	powiat tatrzański	Zakopane	66488	472	Powiat Tatrzański	Tatra County
+PL:1218	powiat wadowicki	Wadowice	157651	648	Powiat Wadowicki	Wadowice County
+PL:1219	powiat wielicki	Wieliczka	142726	412	Powiat Wielicki	Wieliczka County
+PL:1261	Kraków		804237	327	Krakau	Kraków
+PL:1262	Nowy Sącz		81281	57	Nowy Sącz	Nowy Sącz
+PL:1263	Tarnów		101614	72	Tarnów	Tarnów
+PL:1401	powiat białobrzeski	Białobrzegi	32524	641	Powiat Białobrzeski	Białobrzegi County
+PL:1402	powiat ciechanowski	Ciechanów	85378	1061	Powiat Ciechanowski	Ciechanów County
+PL:1403	powiat garwoliński	Garwolin	105599	1287	Powiat Garwoliński	Garwolin County
+PL:1404	powiat gostyniński	Gostynin	42430	614	Powiat Gostyniński	Gostynin County
+PL:1405	powiat grodziski	Grodzisk Mazowiecki	104921	368	Powiat Grodziski	Grodzisk County, Masovian Voivodeship
+PL:1406	powiat grójecki	Grójec	97179	1268	Powiat Grójecki	Grójec County
+PL:1407	powiat kozienicki	Kozienice	57372	914	Powiat Kozienicki	Kozienice County
+PL:1408	powiat legionowski	Legionowo	130838	392	Powiat Legionowski	Legionowo County
+PL:1409	powiat lipski	Lipsko	31686	741	Powiat Lipski	Lipsko County
+PL:1410	powiat łosicki	Łosice	30774	774	Powiat Łosicki	Łosice County
+PL:1411	powiat makowski	Maków Mazowiecki	41926	1061	Powiat Makowski	Maków County
+PL:1412	powiat miński	Mińsk Mazowiecki	159163	1165	Powiat Miński	Mińsk County
+PL:1413	powiat mławski	Mława	69297	1182	Powiat Mławski	Mława County
+PL:1414	powiat nowodworski	Nowy Dwór Mazowiecki	79647	694	Powiat Nowodworski (Woiwodschaft Masowien)	Nowy Dwór County, Masovian Voivodeship
+PL:1415	powiat ostrołęcki	Ostrołęka	87493	2093	Powiat Ostrołęcki	Ostrołęka County
+PL:1416	powiat ostrowski	Ostrów Mazowiecka	68638	1219	Powiat Ostrowski (Woiwodschaft Masowien)	Ostrów County, Masovian Voivodeship
+PL:1417	powiat otwocki	Otwock	126636	615	Powiat Otwocki	Otwock County
+PL:1418	powiat piaseczyński	Piaseczno	213419	620	Powiat Piaseczyński	Piaseczno County
+PL:1419	powiat płocki	Płock	109631	1798	Powiat Płocki	Płock County
+PL:1420	powiat płoński	Płońsk	84212	1381	Powiat Płoński	Płońsk County
+PL:1421	powiat pruszkowski	Pruszków	178714	246	Powiat Pruszkowski	Pruszków County
+PL:1422	powiat przasnyski	Przasnysz	49231	1219	Powiat Przasnyski	Przasnysz County
+PL:1423	powiat przysuski	Przysucha	38849	798	Powiat Przysuski	Przysucha County
+PL:1424	powiat pułtuski	Pułtusk	50499	828	Powiat Pułtuski	Pułtusk County
+PL:1425	powiat radomski	Radom	151203	1526	Powiat Radomski	Radom County
+PL:1426	powiat siedlecki	Siedlce	80471	1598	Powiat Siedlecki	Siedlce County
+PL:1427	powiat sierpecki	Sierpc	48418	852	Powiat Sierpecki	Sierpc County
+PL:1428	powiat sochaczewski	Sochaczew	83246	737	Powiat Sochaczewski	Sochaczew County
+PL:1429	powiat sokołowski	Sokołów Podlaski	50351	1134	Powiat Sokołowski	Sokołów County
+PL:1430	powiat szydłowiecki	Szydłowiec	37639	453	Powiat Szydłowiecki	Szydłowiec County
+PL:1432	powiat warszawski zachodni	Ożarów Mazowiecki	134107	532	Powiat Warszawski Zachodni	Warsaw West County
+PL:1433	powiat węgrowski	Węgrów	62132	1219	Powiat Węgrowski	Węgrów County
+PL:1434	powiat wołomiński	Wołomin	274522	952	Powiat Wołomiński	Wołomin County
+PL:1435	powiat wyszkowski	Wyszków	73466	881	Powiat Wyszkowski	Wyszków County
+PL:1436	powiat zwoleński	Zwoleń	34387	574	Powiat Zwoleński	Zwoleń County
+PL:1437	powiat żuromiński	Żuromin	35665	809	Powiat Żuromiński	Żuromin County
+PL:1438	powiat żyrardowski	Żyrardów	75235	532	Powiat Żyrardowski	Żyrardów County
+PL:1461	Ostrołęka		48712	33	Ostrołęka	Ostrołęka
+PL:1462	Płock		114594	88	Płock	Płock
+PL:1463	Radom		201601	114	Radom	Radom
+PL:1464	Siedlce		76357	32	Siedlce	Siedlce
+PL:1465	Warszawa		1862402	518	Warschau	Warsaw
+PL:1601	powiat brzeski	Brzeg	86416	879	Powiat Brzeski (Brzeg)	Brzeg County
+PL:1602	powiat głubczycki	Głubczyce	42804	674	Powiat Głubczycki	Głubczyce County
+PL:1603	powiat kędzierzyńsko-kozielski	Kędzierzyn-Koźle	93880	625	Powiat Kędzierzyńsko-Kozielski	Kędzierzyn-Koźle County
+PL:1604	powiat kluczborski	Kluczbork	61462	854	Powiat Kluczborski	Kluczbork County
+PL:1605	powiat krapkowicki	Krapkowice	59743	441	Powiat Krapkowicki	Krapkowice County
+PL:1606	powiat namysłowski	Namysłów	42081	746	Powiat Namysłowski	Namysłów County
+PL:1607	powiat nyski	Nysa	128644	1224	Powiat Nyski	Nysa County
+PL:1608	powiat oleski	Olesno	61468	971	Powiat Oleski	Olesno County
+PL:1609	powiat opolski	Opole	120821	1534	Powiat Opolski	Opole County, Opole Voivodeship
+PL:1610	powiat prudnicki	Prudnik	51642	573	Powiat Prudnicki	Prudnik County
+PL:1611	powiat strzelecki	Strzelce Opolskie	71454	744	Powiat Strzelecki	Strzelce County
+PL:1661	Opole		127387	151	Opole	Opole
+PL:1801	powiat bieszczadzki	Ustrzyki Dolne	20702	1139	Powiat Bieszczadzki	Bieszczady County
+PL:1802	powiat brzozowski	Brzozów	63416	538	Powiat Brzozowski	Brzozów County
+PL:1803	powiat dębicki	Dębica	132691	778	Powiat Dębicki	Dębica County
+PL:1804	powiat jarosławski	Jarosław	116192	1027	Powiat Jarosławski	Jarosław County
+PL:1805	powiat jasielski	Jasło	109262	829	Powiat Jasielski	Jasło County
+PL:1806	powiat kolbuszowski	Kolbuszowa	61282	772	Powiat Kolbuszowski	Kolbuszowa County
+PL:1807	powiat krośnieński	Krosno	108922	991	Powiat Krośnieński (Karpatenvorland)	Krosno County, Podkarpackie Voivodeship
+PL:1808	powiat leżajski	Leżajsk	66792	586	Powiat Leżajski	Leżajsk County
+PL:1809	powiat lubaczowski	Lubaczów	52756	1310	Powiat Lubaczowski	Lubaczów County
+PL:1810	powiat łańcucki	Łańcut	80725	451	Powiat Łańcucki	Łańcut County
+PL:1811	powiat mielecki	Mielec	133144	881	Powiat Mielecki	Mielec County
+PL:1812	powiat niżański	Nisko	63909	785	Powiat Niżański	Nisko County
+PL:1813	powiat przemyski	Przemyśl	71271	1218	Powiat Przemyski	Przemyśl County
+PL:1814	powiat przeworski	Przeworsk	75926	696	Powiat Przeworski	Przeworsk County
+PL:1815	powiat ropczycko-sędziszowski	Ropczyce	74051	548	Powiat Ropczycko-Sędziszowski	Ropczyce-Sędziszów County
+PL:1816	powiat rzeszowski	Rzeszów	175312	1147	Powiat Rzeszowski	Rzeszów County
+PL:1817	powiat sanocki	Sanok	90026	1156	Powiat Sanocki	Sanok County
+PL:1818	powiat stalowowolski	Stalowa Wola	101287	832	Powiat Stalowowolski	Stalowa Wola County
+PL:1819	powiat strzyżowski	Strzyżów	59345	503	Powiat Strzyżowski	Strzyżów County
+PL:1820	powiat tarnobrzeski	Tarnobrzeg	51090	524	Powiat Tarnobrzeski	Tarnobrzeg County
+PL:1821	powiat leski	Lesko	25514	835	Powiat Leski	Lesko County
+PL:1861	Krosno		45057	45	Krosno	Krosno
+PL:1862	Przemyśl		58408	45	Przemyśl	Przemyśl
+PL:1863	Rzeszów		195871	129	Rzeszów	Rzeszów
+PL:1864	Tarnobrzeg		44901	86	Tarnobrzeg	Tarnobrzeg
+PL:2001	powiat augustowski	Augustów	54756	1657	Powiat Augustowski	Augustów County
+PL:2002	powiat białostocki	Białystok	149611	2979	Powiat Białostocki	Białystok County
+PL:2003	powiat bielski	Bielsk Podlaski	50853	1385	Powiat Bielski (Podlachien)	Bielsk County
+PL:2004	powiat grajewski	Grajewo	44469	966	Powiat Grajewski	Grajewo County
+PL:2005	powiat hajnowski	Hajnówka	39075	1626	Powiat Hajnowski	Hajnówka County
+PL:2006	powiat kolneński	Kolno	35755	941	Powiat Kolneński	Kolno County
+PL:2007	powiat łomżyński	Łomża	50943	1359	Powiat Łomżyński	Łomża County
+PL:2008	powiat moniecki	Mońki	37543	1382	Powiat Moniecki	Mońki County
+PL:2009	powiat sejneński	Sejny	18738	856	Powiat Sejneński	Sejny County
+PL:2010	powiat siemiatycki	Siemiatycze	40840	1463	Powiat Siemiatycki	Siemiatycze County
+PL:2011	powiat sokólski	Sokółka	61668	2053	Powiat Sokólski	Sokółka County
+PL:2012	powiat suwalski	Suwałki	34678	1305	Powiat Suwalski	Suwałki County
+PL:2013	powiat wysokomazowiecki	Wysokie Mazowieckie	53681	1286	Powiat Wysokomazowiecki	Wysokie Mazowieckie County
+PL:2014	powiat zambrowski	Zambrów	41455	732	Powiat Zambrowski	Zambrów County
+PL:2061	Białystok		290386	102	Białystok	Białystok
+PL:2062	Łomża		60848	33	Łomża	Łomża
+PL:2063	Suwałki		69229	66	Suwałki	Suwałki
+PL:2201	powiat bytowski	Bytów	76655	2190	Powiat Bytowski	Bytów County
+PL:2202	powiat chojnicki	Chojnice	96077	1364	Powiat Chojnicki	Chojnice County
+PL:2203	powiat człuchowski	Człuchów	53372	1578	Powiat Człuchowski	Człuchów County
+PL:2204	powiat gdański	Pruszcz Gdański	130795	795	Powiat Gdański	Gdańsk County
+PL:2205	powiat kartuski		152776	1121	Powiat Kartuski	Kartuzy County
+PL:2206	powiat kościerski	Kościerzyna	72200	1166	Powiat Kościerski	Kościerzyna County
+PL:2207	powiat kwidzyński	Kwidzyn	80382	837	Powiat Kwidzyński	Kwidzyn County
+PL:2208	powiat lęborski	Lębork	63793	706	Powiat Lęborski	Lębork County
+PL:2209	powiat malborski	Malbork	60872	494	Powiat Malborski	Malbork County
+PL:2210	powiat nowodworski	Nowy Dwór Gdański	33740	653	Powiat Nowodworski (Woiwodschaft Pommern)	Nowy Dwór County, Pomeranian Voivodeship
+PL:2211	powiat pucki	Puck	91216	578	Powiat Pucki	Puck County
+PL:2212	powiat słupski	Słupsk	96166	2305	Powiat Słupski	Słupsk County
+PL:2213	powiat starogardzki	Starogard Gdański	125208	1347	Powiat Starogardzki	Starogard County
+PL:2214	powiat tczewski	Tczew	111568	695	Powiat Tczewski	Tczew County
+PL:2215	powiat wejherowski	Wejherowo	228201	1289	Powiat Wejherowski	Wejherowo County
+PL:2216	powiat sztumski	Sztum	38527	731	Powiat Sztumski	Sztum County
+PL:2261	Gdańsk		487834	685	Danzig	Gdańsk
+PL:2262	Gdynia		245222	135	Gdynia	Gdynia
+PL:2263	Słupsk		87660	57	Słupsk	Słupsk
+PL:2264	Sopot		32962	17	Sopot	Sopot
+PL:2401	powiat będziński	Będzin	144997	364	Powiat Będziński	Będzin County
+PL:2402	powiat bielski	Bielsko-Biała	165949	457	Powiat Bielski (Schlesien)	Bielsko County
+PL:2403	powiat cieszyński	Cieszyn	175200	733	Powiat Cieszyński	Cieszyn County
+PL:2404	powiat częstochowski	Częstochowa	131701	1516	Powiat Częstochowski	Częstochowa County
+PL:2405	powiat gliwicki	Gliwice	113196	664	Powiat Gliwicki	Gliwice County
+PL:2406	powiat kłobucki	Kłobuck	82220	889	Powiat Kłobucki	Kłobuck County
+PL:2407	powiat lubliniecki	Lubliniec	75027	825	Powiat Lubliniecki	Lubliniec County
+PL:2408	powiat mikołowski	Mikołów	99812	232	Powiat Mikołowski	Mikołów County
+PL:2409	powiat myszkowski	Myszków	67817	480	Powiat Myszkowski	Myszków County
+PL:2410	powiat pszczyński	Pszczyna	110843	474	Powiat Pszczyński	Pszczyna County
+PL:2411	powiat raciborski	Racibórz	99635	544	Powiat Raciborski	Racibórz County
+PL:2412	powiat rybnicki	Rybnik	76774	222	Powiat Rybnicki	Rybnik County
+PL:2413	powiat tarnogórski	Tarnowskie Góry	139240	643	Powiat Tarnogórski	Tarnowskie Góry County
+PL:2414	powiat bieruńsko-lędziński	Bieruń	59538	157	Powiat Bieruńsko-Lędziński	Bieruń-Lędziny County
+PL:2415	powiat wodzisławski	Wodzisław Śląski	150706	286	Powiat Wodzisławski	Wodzisław County
+PL:2416	powiat zawierciański	Zawiercie	112247	1006	Powiat Zawierciański	Zawiercie County
+PL:2417	powiat żywiecki	Żywiec	149083	1040	Powiat Żywiecki	Żywiec County
+PL:2461	Bielsko-Biała		165127	125	Bielsko-Biała	Bielsko-Biała
+PL:2462	Bytom		153274	69	Bytom	Bytom
+PL:2463	Chorzów		104193	33	Chorzów	Chorzów
+PL:2464	Częstochowa		204730	161	Częstochowa	Częstochowa
+PL:2465	Dąbrowa Górnicza		112876	190	Dąbrowa Górnicza	Dąbrowa Górnicza
+PL:2466	Gliwice		174016	133	Gliwice	Gliwice
+PL:2467	Jastrzębie-Zdrój		82788	85	Jastrzębie-Zdrój	Jastrzębie-Zdrój
+PL:2468			86812	154	Jaworzno	Jaworzno
+PL:2469	Katowice		278090	164	Katowice	Katowice
+PL:2470	Mysłowice		72553	67	Mysłowice	Mysłowice
+PL:2471	Piekary Śląskie		51876	40	Piekary Śląskie	Piekary Śląskie
+PL:2472	Ruda Śląska		133793	77	Ruda Śląska	Ruda Śląska
+PL:2473	Rybnik		133772	148	Rybnik	Rybnik
+PL:2474	Siemianowice Śląskie		63657	26	Siemianowice Śląskie	Siemianowice Śląskie
+PL:2475	Sosnowiec		185930	90	Sosnowiec	Sosnowiec
+PL:2476	Świętochłowice		45644	14	Świętochłowice	Świętochłowice
+PL:2477	Tychy		124882	82	Tychy	Tychy
+PL:2478	Zabrze		156935	81	Zabrze	Zabrze
+PL:2479			61793	64	Żory	Żory
+PL:2601	powiat buski	Busko-Zdrój	68166	969	Powiat Buski	Busko County
+PL:2602	powiat jędrzejowski	Jędrzejów	81371	1257	Powiat Jędrzejowski	Jędrzejów County
+PL:2603	powiat kazimierski	Kazimierza Wielka	31837	421	Powiat Kazimierski	Kazimierza County
+PL:2604	powiat kielecki	Kielce	211735	2243	Powiat Kielecki	Kielce County
+PL:2605	powiat konecki	Końskie	74124	1142	Powiat Konecki	Końskie County
+PL:2606	powiat opatowski	Opatów	48693	914	Powiat Opatowski	Opatów County
+PL:2607	powiat ostrowiecki	Ostrowiec Świętokrzyski	100625	613	Powiat Ostrowiecki	Ostrowiec County
+PL:2608	powiat pińczowski	Pińczów	36886	612	Powiat Pińczowski	Pińczów County
+PL:2609	powiat sandomierski	Sandomierz	72227	676	Powiat Sandomierski	Sandomierz County
+PL:2610	powiat skarżyski	Skarżysko-Kamienna	68596	395	Powiat Skarżyski	Skarżysko County
+PL:2611	powiat starachowicki	Starachowice	84081	525	Powiat Starachowicki	Starachowice County
+PL:2612	powiat staszowski	Staszów	68712	926	Powiat Staszowski	Staszów County
+PL:2613	powiat włoszczowski	Włoszczowa	43085	904	Powiat Włoszczowski	Włoszczowa County
+PL:2661	Kielce		186894	111	Kielce	Kielce
+PL:2801	powiat bartoszycki	Bartoszyce	52919	1309	Powiat Bartoszycki	Bartoszyce County
+PL:2802	powiat braniewski		37653	1203	Powiat Braniewski	Braniewo County
+PL:2803	powiat działdowski	Działdowo	61712	956	Powiat Działdowski	Działdowo County
+PL:2804	powiat elbląski	Elbląg	54379	1413	Powiat Elbląski	Elbląg County
+PL:2805	powiat ełcki	Ełk	88530	1111	Powiat Ełcki	Ełk County
+PL:2806	powiat giżycki	Giżycko	53834	1119	Powiat Giżycki	Giżycko County
+PL:2807	powiat iławski	Iława	89962	1385	Powiat Iławski	Iława County
+PL:2808	powiat kętrzyński	Kętrzyn	57445	1213	Powiat Kętrzyński	Kętrzyn County
+PL:2809	powiat lidzbarski	Lidzbark Warmiński	38356	928	Powiat Lidzbarski	Lidzbark County
+PL:2810	powiat mrągowski	Mrągowo	47686	1062	Powiat Mrągowski	Mrągowo County
+PL:2811	powiat nidzicki	Nidzica	32857	961	Powiat Nidzicki	Nidzica County
+PL:2812	powiat nowomiejski	Nowe Miasto Lubawskie	42114	693	Powiat Nowomiejski	Nowe Miasto County
+PL:2813	powiat olecki	Olecko	32110	872	Powiat Olecki	Olecko County
+PL:2814	powiat olsztyński	Olsztyn	129698	2838	Powiat Olsztyński	Olsztyn County
+PL:2815	powiat ostródzki	Ostróda	99433	1767	Powiat Ostródzki	Ostróda County
+PL:2816	powiat piski	Pisz	52299	1775	Powiat Piski	Pisz County
+PL:2817	powiat szczycieński	Szczytno	66720	1937	Powiat Szczycieński	Szczytno County
+PL:2818	powiat gołdapski	Gołdap	25015	770	Powiat Gołdapski	Gołdap County
+PL:2819	powiat węgorzewski	Węgorzewo	20983	694	Powiat Węgorzewski	Węgorzewo County
+PL:2861	Elbląg		115220	78	Elbląg	Elbląg
+PL:2862	Olsztyn		170225	89	Olsztyn	Olsztyn
+PL:3001	powiat chodzieski	Chodzież	45353	685	Powiat Chodzieski	Chodzież County
+PL:3002	powiat czarnkowsko-trzcianecki	Czarnków	83734	1812	Powiat Czarnkowsko-Trzcianecki	Czarnków–Trzcianka County
+PL:3003	powiat gnieźnieński	Gniezno	141538	1254	Powiat Gnieźnieński	Gniezno County
+PL:3004	powiat gostyński	Gostyń	73694	808	Powiat Gostyński	Gostyń County
+PL:3005	powiat grodziski	Grodzisk Wielkopolski	51622	646	Powiat Grodziski (Großpolen)	Grodzisk County, Greater Poland Voivodeship
+PL:3006	powiat jarociński	Jarocin	69862	589	Powiat Jarociński	Jarocin County
+PL:3007	powiat kaliski	Kalisz	82305	1161	Powiat Kaliski	Kalisz County
+PL:3008	powiat kępiński	Kępno	55976	610	Powiat Kępiński	Kępno County
+PL:3009	powiat kolski	Koło	81823	1012	Powiat Kolski	Koło County
+PL:3010	powiat koniński	Konin	128839	1576	Powiat Koniński	Konin County
+PL:3011	powiat kościański	Kościan	77300	722	Powiat Kościański	Kościan County
+PL:3012	powiat krotoszyński	Krotoszyn	75123	714	Powiat Krotoszyński	Krotoszyn County
+PL:3013	powiat leszczyński	Leszno	59778	806	Powiat Leszczyński	Leszno County
+PL:3014	powiat międzychodzki	Międzychód	35694	736	Powiat Międzychodzki	Międzychód County
+PL:3015	powiat nowotomyski	Nowy Tomyśl	75157	1012	Powiat Nowotomyski	Nowy Tomyśl County
+PL:3016	powiat obornicki	Oborniki	58853	710	Powiat Obornicki	Oborniki County
+PL:3017	powiat ostrowski	Ostrów Wielkopolski	158694	1160	Powiat Ostrowski (Woiwodschaft Großpolen)	Ostrów County, Greater Poland Voivodeship
+PL:3018	powiat ostrzeszowski	Ostrzeszów	54578	770	Powiat Ostrzeszowski	Ostrzeszów County
+PL:3019	powiat pilski	Piła	130888	1268	Powiat Pilski	Piła County
+PL:3020	powiat pleszewski	Pleszew	61387	715	Powiat Pleszewski	Pleszew County
+PL:3021	powiat poznański	Poznań	4451212	1896	Powiat Poznański	Poznań County
+PL:3022	powiat rawicki		58730	551	Powiat Rawicki	Rawicz County
+PL:3023	powiat słupecki	Słupca	57359	835	Powiat Słupecki	Słupca County
+PL:3024	powiat szamotulski	Szamotuły	91706	1119	Powiat Szamotulski	Szamotuły County
+PL:3025	powiat średzki	Środa Wielkopolska	59952	625	Powiat Średzki (Großpolen)	Środa County, Greater Poland Voivodeship
+PL:3026	powiat śremski	Śrem	61023	572	Powiat Śremski	Śrem County
+PL:3027	powiat turecki	Turek	81244	927	Powiat Turecki	Turek County
+PL:3028	powiat wągrowiecki	Wągrowiec	68996	1040	Powiat Wągrowiecki	Wągrowiec County
+PL:3029	powiat wolsztyński	Wolsztyn	56714	679	Powiat Wolsztyński	Wolsztyn County
+PL:3030	powiat wrzesiński	Września	78166	705	Powiat Wrzesiński	Września County
+PL:3031	powiat złotowski	Złotów	67419	1655	Powiat Złotowski	Złotów County
+PL:3061	Kalisz		95905	68	Kalisz	Kalisz
+PL:3062	Konin		69858	82	Konin	Konin
+PL:3063	Leszno		61791	32	Leszno	Leszno
+PL:3064	Poznań		546859	261	Posen	Poznań
+PL:3201	powiat białogardzki	Białogard	44591	847	Powiat Białogardzki	Białogard County
+PL:3202	powiat choszczeński	Choszczno	44626	1326	Powiat Choszczeński	Choszczno County
+PL:3203	powiat drawski	Drawsko Pomorskie	53725	1763	Powiat Drawski	Drawsko County
+PL:3204	powiat goleniowski	Goleniów	81372	1618	Powiat Goleniowski	Goleniów County
+PL:3205	powiat gryficki	Gryfice	56761	1025	Powiat Gryficki	Gryfice County
+PL:3206	powiat gryfiński		77288	1868	Powiat Gryfiński	Gryfino County
+PL:3207	powiat kamieński	Kamień Pomorski	44316	1008	Powiat Kamieński	Kamień County
+PL:3208	powiat kołobrzeski	Kołobrzeg	76975	726	Powiat Kołobrzeski	Kołobrzeg County
+PL:3209	powiat koszaliński	Koszalin	64424	1651	Powiat Koszaliński	Koszalin County
+PL:3210	powiat myśliborski	Myślibórz	62422	1182	Powiat Myśliborski	Myślibórz County
+PL:3211	powiat policki	Police	85368	663	Powiat Policki	Police County
+PL:3212	powiat pyrzycki	Pyrzyce	36614	728	Powiat Pyrzycki	Pyrzyce County
+PL:3213	powiat sławieński	Sławno	53175	1048	Powiat Sławieński	Sławno County
+PL:3214	powiat stargardzki	Stargard	119128	1526	Powiat Stargardzki	Stargard County
+PL:3215	powiat szczecinecki	Szczecinek	72930	1766	Powiat Szczecinecki	Szczecinek County
+PL:3216	powiat świdwiński	Świdwin	43390	1096	Powiat Świdwiński	Świdwin County
+PL:3217	powiat wałecki	Wałcz	50204	1415	Powiat Wałecki	Wałcz County
+PL:3218	powiat łobeski		33612	1062	Powiat Łobeski	Łobez County
+PL:3261	Koszalin		105883	105	Koszalin	Koszalin
+PL:3262	Szczecin		387700	302	Stettin	Szczecin
+PL:3263	Świnoujście		38728	203	Świnoujście	Świnoujście
+RUS:AD	Adygeja	Maikop	500731	7600	Adygeja	Adygea
+RUS:AL	Republik Altai	Gorno-Altaisk	210095	92903	Republik Altai	Altai Republic
+RUS:ALT	Region Altai	Barnaul	2099186	169100	Region Altai	Altai Krai
+RUS:AMU	Oblast Amur	Blagoweschtschensk	750083	361913	Oblast Amur	Amur Oblast
+RUS:ARK	Oblast Archangelsk	Archangelsk	989434	587400	Oblast Archangelsk	Arkhangelsk Oblast
+RUS:AST	Oblast Astrachan	Astrachan	946429	44100	Oblast Astrachan	Astrakhan Oblast
+RUS:BA	Baschkortostan	Ufa	4042377	143600	Baschkortostan	Bashkortostan
+RUS:BEL	Oblast Belgorod	Belgorod	1482025	27134	Oblast Belgorod	Belgorod Oblast
+RUS:BRY	Oblast Brjansk	Brjansk	1132795	34900	Oblast Brjansk	Bryansk Oblast
+RUS:BU	Burjatien	Ulan-Ude	971139	351300	Burjatien	Buryatia
+RUS:CE	Tschetschenien	Grosny	1492992	16165	Tschetschenien	Chechnya
+RUS:CHE	Oblast Tscheljabinsk	Tscheljabinsk	3385124	87900	Oblast Tscheljabinsk	Chelyabinsk Oblast
+RUS:CHU	Autonomer Kreis der Tschuktschen	Anadyr	47778	721481	Autonomer Kreis der Tschuktschen	Chukotka Autonomous Okrug
+RUS:CU	Tschuwaschien	Tscheboksary	1167061	18300	Tschuwaschien	Chuvashia
+RUS:DA	Dagestan	Machatschkala	3232224	50300	Dagestan	Dagestan
+RUS:IN	Inguschetien	Magas	527200	3128	Inguschetien	Ingushetia
+RUS:IRK	Oblast Irkutsk	Irkutsk	2322292	774846	Oblast Irkutsk	Irkutsk Oblast
+RUS:IVA	Oblast Iwanowo	Iwanowo	905900	23900	Oblast Iwanowo	Ivanovo Oblast
+RUS:KAM	Region Kamtschatka	Petropawlowsk-Kamtschatski	288947	472300	Region Kamtschatka	Kamchatka Krai
+RUS:KB	Kabardino-Balkarien	Naltschik	905464	12500	Kabardino-Balkarien	Kabardino-Balkaria
+RUS:KC	Karatschai-Tscherkessien	Tscherkessk	468322	14100	Karatschai-Tscherkessien	Karachay-Cherkessia
+RUS:KDA	Region Krasnodar	Krasnodar	5842238	75485	Region Krasnodar	Krasnodar Krai
+RUS:KEM	Oblast Kemerowo	Kemerowo	2527219	95500	Oblast Kemerowo	Kemerovo Oblast
+RUS:KGD	Oblast Kaliningrad	Kaliningrad	994599	15100	Oblast Kaliningrad	Kaliningrad Oblast
+RUS:KGN	Oblast Kurgan	Kurgan	744465	71488	Oblast Kurgan	Kurgan Oblast
+RUS:KHA	Region Chabarowsk	Chabarowsk	1273488	787633	Region Chabarowsk	Khabarovsk Krai
+RUS:KHM	Autonomer Kreis der Chanten und Mansen/Jugra	Chanty-Mansijsk	1759356	534500	Autonomer Kreis der Chanten und Mansen/Jugra	Khanty-Mansi Autonomous Okrug
+RUS:KIR	Oblast Kirow	Kirow	1129935	120800	Oblast Kirow	Kirov Oblast
+RUS:KK	Chakassien	Abakan	525557	61569	Chakassien	Khakassia
+RUS:KL	Kalmückien	Elista	267588	75000	Kalmückien	Kalmykia
+RUS:KLU	Oblast Kaluga	Kaluga	1000980	29800	Oblast Kaluga	Kaluga Oblast
+RUS:KO	Republik Komi	Syktywkar	714785	416800	Republik Komi	Komi Republic
+RUS:KOS	Oblast Kostroma	Kostroma	566266	60200	Oblast Kostroma	Kostroma Oblast
+RUS:KR	Karelien	Petrosawodsk	518950	180520	Republik Karelien	Republic of Karelia
+RUS:KRS	Oblast Kursk	Kursk	1049783	29800	Oblast Kursk	Kursk Oblast
+RUS:KYA	Region Krasnojarsk	Krasnojarsk	2837988	2339700	Region Krasnojarsk	Krasnoyarsk Krai
+RUS:LEN	Oblast Leningrad	Gattschina	2035762	83908	Oblast Leningrad	Leningrad Oblast
+RUS:LIP	Oblast Lipezk	Lipezk	1125921	24100	Oblast Lipezk	Lipetsk Oblast
+RUS:MAG	Oblast Magadan	Magadan	133387	465464	Oblast Magadan	Magadan Oblast
+RUS:ME	Mari El	Joschkar-Ola	669854	23200	Mari El	Mari El
+RUS:MO	Mordwinien	Saransk	778965	26200	Mordwinien	Mordovia
+RUS:MOS	Oblast Moskau	Krasnogorsk	7708499	45800	Oblast Moskau	Moscow Oblast
+RUS:MOW	Moskau		13274285	2562	Moskau	Moscow
+RUS:MUR	Oblast Murmansk	Murmansk	656438	144902	Oblast Murmansk	Murmansk Oblast
+RUS:NEN	Autonomer Kreis der Nenzen	Narjan-Mar	42224	176700	Autonomer Kreis der Nenzen	Nenets Autonomous Okrug
+RUS:NGR	Oblast Nowgorod	Weliki Nowgorod	566960	54501	Oblast Nowgorod	Novgorod Oblast
+RUS:NIZ	Oblast Nischni Nowgorod	Nischni Nowgorod	3039421	76900	Oblast Nischni Nowgorod	Nizhny Novgorod Oblast
+RUS:NVS	Oblast Nowosibirsk	Nowosibirsk	2786540	178200	Oblast Nowosibirsk	Novosibirsk Oblast
+RUS:OMS	Oblast Omsk	Omsk	1805806	139700	Oblast Omsk	Omsk Oblast
+RUS:ORE	Oblast Orenburg	Orenburg	1828655	123702	Oblast Orenburg	Orenburg Oblast
+RUS:ORL	Oblast Orjol	Orjol	692486	24652	Oblast Orjol	Oryol Oblast
+RUS:PER	Region Perm	Perm	2483633	160236	Region Perm	Perm Krai
+RUS:PNZ	Oblast Pensa	Pensa	1213113	43200	Oblast Pensa	Penza Oblast
+RUS:PRI	Region Primorje	Wladiwostok	1799659	164673	Region Primorje	Primorsky Krai
+RUS:PSK	Oblast Pskow	Pskow	574480	55300	Oblast Pskow	Pskov Oblast
+RUS:ROS	Oblast Rostow	Rostow am Don	4137335	101800	Oblast Rostow	Rostov Oblast
+RUS:RYA	Oblast Rjasan	Rjasan	1043231	39600	Oblast Rjasan	Ryazan Oblast
+RUS:SA	Sacha	Jakutsk	1001664	3083523	Sacha	Sakha Republic
+RUS:SAK	Oblast Sachalin	Juschno-Sachalinsk	457590	87101	Oblast Sachalin	Sakhalin Oblast
+RUS:SAM	Oblast Samara	Samara	3112566	53600	Oblast Samara	Samara Oblast
+RUS:SAR	Oblast Saratow	Saratow	2369405	100830	Oblast Saratow	Saratov Oblast
+RUS:SE	Nordossetien-Alanien	Wladikawkas	678879	7987	Nordossetien-Alanien	North Ossetia–Alania
+RUS:SMO	Oblast Smolensk	Smolensk	863987	49779	Oblast Smolensk	Smolensk Oblast
+RUS:SPE	Sankt Petersburg		5652922	1439	Sankt Petersburg	Saint Petersburg
+RUS:STA	Region Stawropol	Stawropol	2884363	66160	Region Stawropol	Stavropol Krai
+RUS:SVE	Oblast Swerdlowsk	Jekaterinburg	4221452	194307	Oblast Swerdlowsk	Sverdlovsk Oblast
+RUS:TA	Tatarstan	Kasan	4003016	67847	Tatarstan	Tatarstan
+RUS:TAM	Oblast Tambow	Tambow	956292	34300	Oblast Tambow	Tambov Oblast
+RUS:TOM	Oblast Tomsk	Tomsk	1039728	316900	Oblast Tomsk	Tomsk Oblast
+RUS:TUL	Oblast Tula	Tula	1471140	25700	Oblast Tula	Tula Oblast
+RUS:TVE	Oblast Twer	Twer	1190574	84100	Oblast Twer	Tver Oblast
+RUS:TY	Tuwa	Kysyl	338483	170500	Tuwa	Tuva
+RUS:TYU	Oblast Tjumen	Tjumen	3890800	1464200	Oblast Tjumen	Tyumen Oblast
+RUS:UD	Udmurtien	Ischewsk	1493356	42100	Udmurtien	Udmurtia
+RUS:ULY	Oblast Uljanowsk	Uljanowsk	1172782	37300	Oblast Uljanowsk	Ulyanovsk Oblast
+RUS:VGG	Oblast Wolgograd	Wolgograd	2434046	113900	Oblast Wolgograd	Volgograd Oblast
+RUS:VLA	Oblast Wladimir	Wladimir	1309942	29000	Oblast Wladimir	Vladimir Oblast
+RUS:VLG	Oblast Wologda	Wologda	1160445	145700	Oblast Wologda	Vologda Oblast
+RUS:VOR	Oblast Woronesch	Woronesch	2260045	52400	Oblast Woronesch	Voronezh Oblast
+RUS:YAN	Autonomer Kreis der Jamal-Nenzen	Salechard	515960	683976	Autonomer Kreis der Jamal-Nenzen	Yamalo-Nenets Autonomous Okrug
+RUS:YAR	Oblast Jaroslawl	Jaroslawl	1187558	36400	Oblast Jaroslawl	Yaroslavl Oblast
+RUS:YEV	Jüdische Autonome Oblast	Birobidschan	144428	36271	Jüdische Autonome Oblast	Jewish Autonomous Oblast
+RUS:ZAB	Region Transbaikalien	Tschita	984395	431500	Region Transbaikalien	Zabaykalsky Krai
+TR:01	Adana	Adana	2059893	14030	Adana (Provinz)	Adana Province
+TR:02	Adıyaman	Adıyaman	632148	7614	Adıyaman (Provinz)	Adıyaman Province
+TR:03	Afyonkarahisar	Afyonkarahisar	709015	14230	Afyonkarahisar (Provinz)	Afyonkarahisar Province
+TR:04	Ağrı	Ağrı	454387	11376	Ağrı (Provinz)	Ağrı Province
+TR:05	Amasya	Amasya	313693	5520	Amasya (Provinz)	Amasya Province
+TR:06	Ankara	Ankara	5317215	25615	Ankara (Provinz)	Ankara Province
+TR:07	Provinz Antalya	Antalya	2418651	20723	Antalya (Provinz)	Antalya Province
+TR:08	Artvin	Artvin	174010	7393	Artvin (Provinz)	Artvin Province
+TR:09	Aydın	Aydın	1054769	8007	Aydın (Provinz)	Aydın Province
+TR:10	Balıkesir	Balıkesir	1175324	14442	Balıkesir (Provinz)	Balıkesir Province
+TR:11	Bilecik	Bilecik	212486	4307	Bilecik (Provinz)	Bilecik Province
+TR:12	Bingöl		253359	8253	Bingöl (Provinz)	Bingöl Province
+TR:13	Bitlis	Bitlis	307483	10582	Bitlis (Provinz)	Bitlis Province
+TR:14	Bolu	Bolu	299413	7410	Bolu (Provinz)	Bolu Province
+TR:15	Burdur	Burdur	257183	6887	Burdur (Provinz)	Burdur Province
+TR:16	Bursa	Bursa	2894954	11087	Bursa (Provinz)	Bursa Province
+TR:17	Çanakkale	Çanakkale	524498	9737	Çanakkale (Provinz)	Çanakkale Province
+TR:18	Çankırı	Çankırı	183068	7388	Çankırı (Provinz)	Çankırı Province
+TR:19	Çorum	Çorum	491031	12820	Çorum (Provinz)	Çorum Province
+TR:20	Denizli	Denizli	975566	11868	Denizli (Provinz)	Denizli Province
+TR:21	Diyarbakır	Diyarbakır	1557143	15355	Diyarbakır (Provinz)	Diyarbakır Province
+TR:22	Edirne	Edirne	389114	6279	Edirne (Provinz)	Edirne Province
+TR:23	Elazığ	Elazığ	541103	9881	Elazığ (Provinz)	Elazığ Province
+TR:24	Erzincan	Erzincan	219866	11974	Erzincan (Provinz)	Erzincan Province
+TR:25	Erzurum	Erzurum	683823	25355	Erzurum (Provinz)	Erzurum Province
+TR:26	Eskişehir	Eskişehir	915418	13652	Eskişehir (Provinz)	Eskişehir Province
+TR:27	Gaziantep	Gaziantep	2164134	6000	Gaziantep (Provinz)	Gaziantep Province
+TR:28	Giresun	Giresun	424106	6934	Giresun (Provinz)	Giresun Province
+TR:29	Gümüşhane	Gümüşhane	140192	6575	Gümüşhane (Provinz)	Gümüşhane Province
+TR:30	Hakkâri	Hakkâri	247997	9521	Hakkâri (Provinz)	Hakkâri Province
+TR:31	Hatay	Antakya	1501571	5403	Hatay (Provinz)	Hatay Province
+TR:32	Isparta	Isparta	416157	8993	Isparta (Provinz)	Isparta Province
+TR:33	Mersin	Mersin	1733188	15737	Mersin (Provinz)	Mersin Province
+TR:34	Istanbul	Istanbul	15655924	5343	Istanbul (Provinz)	Istanbul Province
+TR:35	Provinz Izmir	Izmir	4126820	11891	Izmir (Provinz)	İzmir Province
+TR:36	Provinz Kars	Kars	253403	9442	Kars (Provinz)	Kars Province
+TR:37	Kastamonu	Kastamonu	354122	13108	Kastamonu (Provinz)	Kastamonu Province
+TR:38	Kayseri	Kayseri	1389680	16917	Kayseri (Provinz)	Kayseri Province
+TR:39	Kırklareli	Kırklareli	344825	6550	Kırklareli (Provinz)	Kırklareli Province
+TR:40	Kırşehir	Kırşehir	225754	6584	Kırşehir (Provinz)	Kırşehir Province
+TR:41	Kocaeli	İzmit	1851790	3397	Kocaeli (Provinz)	Kocaeli Province
+TR:42	Konya	Konya	2296347	40838	Konya (Provinz)	Konya Province
+TR:43	Kütahya	Kütahya	577941	11977	Kütahya (Provinz)	Kütahya Province
+TR:44	Malatya	Malatya	743558	12146	Malatya (Provinz)	Malatya Province
+TR:45	Manisa	Manisa	1347352	13339	Manisa (Provinz)	Manisa Province
+TR:46	Kahramanmaraş	Kahramanmaraş	1056425	14327	Kahramanmaraş (Provinz)	Kahramanmaraş Province
+TR:47	Mardin	Mardin	829195	9097	Mardin (Provinz)	Mardin Province
+TR:48	Muğla	Muğla	1021141	13338	Muğla (Provinz)	Muğla Province
+TR:49	Muş	Muş	351802	8196	Muş (Provinz)	Muş Province
+TR:50	Nevşehir	Nevşehir	298339	5485	Nevşehir (Provinz)	Nevşehir Province
+TR:51	Niğde	Niğde	364707	7312	Niğde (Provinz)	Niğde Province
+TR:52	Ordu	Ordu	710463	5952	Ordu (Provinz)	Ordu Province
+TR:53	Rize	Rize	348608	3920	Rize (Provinz)	Rize Province
+TR:54	Sakarya	Adapazarı	973995	4878	Sakarya	Sakarya Province
+TR:55	Samsun	Samsun	1274554	9579	Samsun (Provinz)	Samsun Province
+TR:56	Siirt	Siirt	288138	6182	Siirt (Provinz)	Siirt Province
+TR:57	Sinop	Sinop	229716	5862	Sinop (Provinz)	Sinop Province
+TR:58	Sivas	Sivas	634924	28488	Sivas (Provinz)	Sivas Province
+TR:59	Tekirdağ	Tekirdağ	1167059	6190	Tekirdağ (Provinz)	Tekirdağ Province
+TR:60	Tokat	Tokat	562116	9998	Tokat (Provinz)	Tokat Province
+TR:61	Trabzon	Trabzon	757629	4495	Trabzon (Provinz)	Trabzon Province
+TR:62	Tunceli	Tunceli	78056	7774	Tunceli (Provinz)	Tunceli Province
+TR:63	Şanlıurfa	Şanlıurfa	1789868	19091	Şanlıurfa (Provinz)	Şanlıurfa Province
+TR:64	Uşak	Uşak	348239	5341	Uşak (Provinz)	Uşak Province
+TR:65	Van	Van	994436	21334	Van (Provinz)	Van Province
+TR:66	Yozgat	Yozgat	420699	14123	Yozgat (Provinz)	Yozgat Province
+TR:67	Zonguldak	Zonguldak	556326	3481	Zonguldak (Provinz)	Zonguldak Province
+TR:68	Aksaray	Aksaray	429069	7626	Aksaray (Provinz)	Aksaray Province
+TR:69	Bayburt	Bayburt	78777	3652	Bayburt (Provinz)	Bayburt Province
+TR:70	Karaman	Karaman	237847	9163	Karaman (Provinz)	Karaman Province
+TR:71	Kırıkkale	Kırıkkale	257654	4365	Kırıkkale (Provinz)	Kırıkkale Province
+TR:72	Batman	Batman	545792	4694	Batman (Provinz)	Batman Province
+TR:73	Şırnak	Şırnak	467810	7172	Şırnak (Provinz)	Şırnak Province
+TR:74	Bartın	Bartın	190324	2120	Bartın (Provinz)	Bartın Province
+TR:75	Ardahan	Ardahan	87748	5576	Ardahan (Provinz)	Ardahan Province
+TR:76	Iğdır	Iğdır	180544	3588	Iğdır (Provinz)	Iğdır Province
+TR:77	Yalova	Yalova	269342	847	Yalova (Provinz)	Yalova Province
+TR:78	Karabük	Karabük	234826	2420	Karabük (Provinz)	Karabük Province
+TR:79	Kilis	Kilis	129263	1412	Kilis (Provinz)	Kilis Province
+TR:80	Osmaniye	Osmaniye	502018	3767	Osmaniye (Provinz)	Osmaniye Province
+TR:81	Düzce	Düzce	369674	3641	Düzce (Provinz)	Düzce Province
+UA:05	Oblast Winnyzja	Winnyzja	1509515	26513	Oblast Winnyzja	Vinnytsia Oblast
+UA:07	Oblast Wolhynien	Luzk	1021356	20143	Oblast Wolyn	Volyn Oblast
+UA:09	Oblast Luhansk	Luhansk	2167802	26684	Oblast Luhansk	Luhansk Oblast
+UA:12	Oblast Dnipropetrowsk	Dnipro	3096485	31914	Oblast Dnipropetrowsk	Dnipropetrovsk Oblast
+UA:14	Oblast Donezk	Donezk	4200461	26517	Oblast Donezk	Donetsk Oblast
+UA:18	Oblast Schytomyr	Schytomyr	1179032	29832	Oblast Schytomyr	Zhytomyr Oblast
+UA:21	Oblast Transkarpatien	Uschhorod	1244476	12777	Oblast Transkarpatien	Zakarpattia Oblast
+UA:23	Oblast Saporischschja	Saporischschja	1638462	27180	Oblast Saporischschja	Zaporizhzhia Oblast
+UA:26	Oblast Iwano-Frankiwsk	Iwano-Frankiwsk	1351822	13900	Oblast Iwano-Frankiwsk	Ivano-Frankivsk Oblast
+UA:30	Kiew		2952301	848	Kiew	Kyiv
+UA:32	Oblast Kyjiw	Kiew	1795079	28131	Oblast Kiew	Kyiv Oblast
+UA:35	Oblast Kirowohrad	Kropywnyzkyj	903712	24588	Oblast Kirowohrad	Kirovohrad Oblast
+UA:40	Sewastopol		485386	864	Sewastopol	Sevastopol
+UA:43	Autonome Republik Krim	Simferopol	1957801	26081	Autonome Republik Krim	Autonomous Republic of Crimea
+UA:46	Oblast Lwiw	Lwiw	2478133	21833	Oblast Lwiw	Lviv Oblast
+UA:48	Oblast Mykolajiw	Mykolajiw	1091821	24598	Oblast Mykolajiw	Mykolaiv Oblast
+UA:51	Oblast Odessa	Odessa	2351392	33310	Oblast Odessa	Odesa Oblast
+UA:53	Oblast Poltawa	Poltawa	1352283	28748	Oblast Poltawa	Poltava Oblast
+UA:56	Oblast Riwne	Riwne	1141784	20047	Oblast Riwne	Rivne Oblast
+UA:59	Oblast Sumy	Sumy	1035772	23834	Oblast Sumy	Sumy Oblast
+UA:61	Oblast Ternopil	Ternopil	1021713	13823	Oblast Ternopil	Ternopil Oblast
+UA:63	Oblast Charkiw	Charkiw	2598961	31415	Oblast Charkiw	Kharkiv Oblast
+UA:65	Oblast Cherson	Cherson	1001598	28461	Oblast Cherson	Kherson Oblast
+UA:68	Oblast Chmelnyzkyj	Chmelnyzkyj	1228829	20629	Oblast Chmelnyzkyj	Khmelnytskyi Oblast
+UA:71	Oblast Tscherkassy	Tscherkassy	1160744	20900	Oblast Tscherkassy	Cherkasy Oblast
+UA:74	Oblast Tschernihiw	Tschernihiw	959315	31865	Oblast Tschernihiw	Chernihiv Oblast
+UA:77	Oblast Tscherniwzi	Czernowitz	890457	8097	Oblast Tscherniwzi	Chernivtsi Oblast

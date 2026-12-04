@@ -1,0 +1,13 @@
+SELECT ?a ?en ?de (GROUP_CONCAT(DISTINCT ?iata;separator=" ") AS ?iatas) (GROUP_CONCAT(DISTINCT ?icao;separator=" ") AS ?icaos) (GROUP_CONCAT(DISTINCT ?cs;separator=";") AS ?calls) (GROUP_CONCAT(DISTINCT ?iso;separator=" ") AS ?isos) (MAX(?links) AS ?n) WHERE {
+  ?a wikibase:sitelinks ?links .
+  { ?a wdt:P229 ?iata } UNION { ?a wdt:P230 ?icao }
+  ?a wdt:P31/wdt:P279* wd:Q46970 .
+  FILTER NOT EXISTS { ?a wdt:P576 ?end }
+  FILTER NOT EXISTS { ?a wdt:P582 ?end2 }
+  OPTIONAL { ?a wdt:P229 ?iata }
+  OPTIONAL { ?a wdt:P230 ?icao }
+  OPTIONAL { ?a wdt:P432 ?cs }
+  OPTIONAL { ?a wdt:P17 ?c . ?c wdt:P297 ?iso }
+  OPTIONAL { ?a rdfs:label ?en FILTER(LANG(?en)="en") }
+  OPTIONAL { ?a rdfs:label ?de FILTER(LANG(?de)="de") }
+} GROUP BY ?a ?en ?de

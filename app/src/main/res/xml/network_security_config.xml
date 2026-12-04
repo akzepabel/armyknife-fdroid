@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The ECB's certificate chains to Sectigo's 2021 root E46, which Android only trusts from 14 on.
+     Bundled for that one host, next to the system roots; nothing else is trusted differently. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">www.ecb.europa.eu</domain>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/sectigo_server_root_e46" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>

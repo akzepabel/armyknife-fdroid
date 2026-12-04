@@ -1,0 +1,50 @@
+id	page	section	select	label	skipped	confidence
+arbeit	none					
+beschl	Himmelsgesetze der Bewegung/ Grundbegriffe der Mechanik	5	1,2,4,6,7	Erklärung	[3] Verweis auf später behandelte momentane Beschleunigung	high
+bfeld	Physik Oberstufe/ Elektrizitätslehre/ Das magnetische Feld	10	7.5-11	Erklärung	"[2] Aufgabe; [4] ""ToDo Bild""; [6] ""die Bewegte Ladung"" (Großschreibung); [7.1-4] folgt auf nicht zitierte N-Herleitung"	high
+bragg	Physik Oberstufe/ Schwingungen und Wellen/ Licht und Röntgenstrahlung	20	2,3	Erklärung	"[1] ""da λ sehr kein ist"" statt ""klein""; [5] ""ein Einkristall"" (falscher Kasus); [7] ""Kennt man ein Kristall"""	high
+brechung	Physik Oberstufe/ Schwingungen und Wellen/ Licht und Röntgenstrahlung	3	1.2,1.4-9	Erklärung	[1.1,1.3] Bilder	high
+coulomb	Physik Oberstufe/ Elektrizitätslehre/ Das elektrische Feld	20	1	Erklärung	"Nachbarabschnitt 19 übersprungen wegen ""durch vergrößern der Kugel"" (Großschreibung)"	high
+debroglie	Physik Oberstufe/ Quantenphysik/ Materiewellen	1	1.6-9,10	Erklärung	"[9] Herleitung (""sehr windige"") in Quelle abgeschnitten; Bilder"	high
+dichte	Himmelsgesetze der Bewegung/ Schall	5	1.2-3,2	Erklärung und Beispiel	"[5.1] ""Je mehr die Masse"", ""Dichte ist etwas mal Masse""; [5.3] ""stehen(großes"" Leerzeichen fehlt; [9.1] Aufgabe für den Leser"	high
+dichte	Himmelsgesetze der Bewegung/ Schall	9	2-8	Erklärung und Beispiel	"[5.1] ""Je mehr die Masse"", ""Dichte ist etwas mal Masse""; [5.3] ""stehen(großes"" Leerzeichen fehlt; [9.1] Aufgabe für den Leser"	high
+druck	none					
+efeld	Physik Oberstufe/ Elektrizitätslehre/ Das elektrische Feld	9	1	Erklärung		high
+energie	Himmelsgesetze der Bewegung/ Kraft und Arbeit, potenzielle und Bewegungsenergie	3	3-6,8-12	Erklärung	"[2] ""die ein Körper möglichst abgeben kann""; [7] ""H: Höhe"" passt nicht zu E=m·g·h; [13] Wikitable"	high
+fall	none					
+geschw	none					
+gewicht	none					
+gleichbeschl	none					
+gravitation	Himmelsgesetze der Bewegung/ Das newtonsche Gravitationsgesetz	1	2-8	Erklärung	"[1] ""Bis damals"" sowie ""zur Änderungen in der Theorien"""	high
+hooke	Himmelsgesetze der Bewegung/ Einführung in die Wellenphysik	4	1,2,6,8,9,10	Erklärung	"[3] Schlusspunkt fehlt; [4] ""wie Steif die Feder""; [5] ""die Kraft in die Gegenrichtung der Dehnung ist""; [12] kaputte Klammer"	high
+impuls	Himmelsgesetze der Bewegung/ Impuls	2	2,3,5	Merksatz	"[1] Rückverweise auf frühere Kapitel; [4] ""ändern sich die Geschwindigkeiten zu jeweils""; [6] verweist auf folgende Beispiele"	high
+induktion	Physik Oberstufe/ Elektrizitätslehre/ Induktion	3	2,4,5,6	Erklärung	"[1] Experimente und Rückverweise; [3] ""Probe am ersten Experiment"" verweist auf Unzitiertes"	high
+interferenz	Physik Oberstufe/ Schwingungen und Wellen/ Interferenzphänomene	2	2,3,4.1,5,6,7,24,25	Erklärung	"[1] Experiment-Box; [4.6] ""muss ganzzahlige Vielfache ... betragen"" (Numerus); [8-23] Minima/Einzelspalt/Lichtbeugung; Bilder"	high
+kepler	none					
+kern	Physik Oberstufe/ Quantenphysik/ Kernphysik	3	1	Erklärung	[2] letzter Satz verweist auf nicht zeigbare Tabelle	high
+kondensator	Physik Oberstufe/ Elektrizitätslehre/ Das elektrische Feld	22	1-5,6.1,7,8	Erklärung	[6.2-10] Aufgaben/Experiment-Box; [9-11] Schaltungen	high
+kraefte	none					
+kreisbew	none					
+lc	none					
+leistung	none					
+linse	none					
+masse	Physik Oberstufe/ Quantenphysik/ Kernphysik	13	1.1-7	Erklärung und Beispiel	[1.8] in Quelle abgeschnitten; [2-8] Kernreaktionen/Kernspaltung	high
+newton2	none					
+ohm	Physik Oberstufe/ Elektrizitätslehre/ Grundbegriffe und -wissen	7	1.1-4,3,4	Erklärung	"[1.5] ""mit der Kontanten R"" (Tippfehler); [2] hinge an [1.5]"	high
+parallaxe	none					
+photon	Physik Oberstufe/ Quantenphysik/ Das Photonenmodell	7	1	Merksatz	"[7.2] Rückverweis auf unzitierte Abschätzung; [8.1-8] Experiment/Spektren; [8.2] ""durch herausschlagen"" (Großschreibung)"	high
+photon	Physik Oberstufe/ Quantenphysik/ Das Photonenmodell	8	1.9	Merksatz	"[7.2] Rückverweis auf unzitierte Abschätzung; [8.1-8] Experiment/Spektren; [8.2] ""durch herausschlagen"" (Großschreibung)"	high
+rcglied	Physik Oberstufe/ Elektrizitätslehre/ Das elektrische Feld	29	1,2,3.1,3.3-7,4.1,4.4-9	Erklärung	"[3.2] ""durch schließen des Schalters""; [4.2] ""der geladenen Kondensator"", ""über der Widerstand""; [4.3] folgt auf [4.2]"	high
+relativ	none					
+schaltung	Physik Oberstufe/ Elektrizitätslehre/ Grundbegriffe und -wissen	13	1-12	Merksatz		high
+schweredruck	none					
+schwingung	Physik Oberstufe/ Schwingungen und Wellen/ Mechanische Schwingungen	4	1,3,4.1-5,4.7-15	Erklärung	"[2] nur Überschrift; [4.6] ""Eingesetzt in Die DGL""; [4.17] ""des das Federpendels""; [4.16-22] abgeschnittene ""Merke""-Box"	high
+spule	Physik Oberstufe/ Elektrizitätslehre/ Induktion	6	1,2.2-9,6	Erklärung	"[2.1] ""Leite ... her"" Aufgabe; [3-5] DGL zum Ein-/Ausschalten"	high
+strom	Physik Oberstufe/ Elektrizitätslehre/ Grundbegriffe und -wissen	3	1.3-8	Erklärung	[1.1-2] Bild/Kommentar; [1.9] in Quelle abgeschnitten	high
+teilchenb	Physik Oberstufe/ Elektrizitätslehre/ Das magnetische Feld	10	7.5-11,9.1,9.3-4,9.7-9	Erklärung und Beispiel	"[2] Aufgabe; [4] ""ToDo Bild""; [6] ""die Bewegte Ladung""; [9.2] ""die selben Eigenschaften""; [9.6] ""berechne den Radius"" Aufgabe"	high
+unschaerfe	Physik Oberstufe/ Quantenphysik/ Materiewellen	4	1-7,9,10	Erklärung	"[8] ""Um den Bereich auszufüllen benötigt"" (Komma fehlt)"	high
+wasserstoff	Physik Oberstufe/ Quantenphysik/ Die Struktur des Atoms	6	1,2.1-3,3-10,12.1,12.3,13-21	Erklärung	"[2.4] ""De-Brogli-Wellenlänge""; [11] ""Es ergibt sich die selbe Formel""; [12.2] ""in der n-ten Bahn""; [22] Aufgabe"	high
+welle	none					
+wirkung	none					
+wurf	none					
+zerfall	Physik Oberstufe/ Quantenphysik/ Kernphysik	8	1.1-6,2,3,4	Erklärung	[1.7] in Quelle abgeschnitten	high

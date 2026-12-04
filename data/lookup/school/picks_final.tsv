@@ -1,0 +1,71 @@
+id	page	section	select	label	skipped	confidence
+vorzeichen	Mathematikunterricht/ Sek/ Zahlen/ Negative Zahlen	5	1-6	Erklärung und Beispiel		checked
+rechengesetze	Mathematikunterricht/ Sek/ GRA/ Regeln für das Rechnen	5	1-5	Vertauschungsgesetz		checked
+rechengesetze	Mathematikunterricht/ Sek/ GRA/ Regeln für das Rechnen	4	1,2,7-9	Verbindungsgesetz		checked
+vorrang	Mathematikunterricht/ Sek/ GRA/ Regeln für das Rechnen	3	1-4	Erklärung		checked
+primfaktor	none				"definition counts 1 as prime; ""drei mal"", ""ein mal""; unclosed bracket"	checked
+ggtkgv	Mathematikunterricht/ Sek/ Zahlen und Rechenoperationen	19	1	Erklärung		checked
+ggtkgv	Mathematikunterricht/ Sek/ Brüche/ Gleichnamigmachen von Brüchen	3	2-4,5.1-2	Beispiel: Hauptnenner	[5.3] false claim: a sum over the kgV can always be reduced further	checked
+bruch	Mathematrix: MA TER/ Theorie/ Grundrechenarten und Bruchrechnungen	43	1-6	Erklärung und Beispiel	arrow picture shown with its own credit	checked
+gemischt	Mathematrix: MA TER/ Theorie/ Grundrechenarten und Bruchrechnungen	36	1-2	Erklärung und Beispiel		checked
+dezimal	Mathematikunterricht/ Sek/ Brüche/ Dezimalzahl-Bruch-Umrechnung	4	1-9	Dezimalbruch in Bruch		checked
+dezimal	Mathematikunterricht/ Sek/ Brüche/ Dezimalzahl-Bruch-Umrechnung	5	1-6,10-12	Periodische Dezimalbrüche	[7] missing comma; [13] wrong: 75/100 should be 75/900	checked
+dreisatz	none				"both sources: missing commas (""Rechenverfahren mit dem man"", ""Je mehr desto mehr""); Mathematrix ""direkte Proportionalität"" after ""sogenannten"", ""aus zwei Sätze"""	checked
+prozent	Mathematrix: MA TER/ Theorie/ Schluss und Prozentrechnung	7	3-12,16-17	Erklärung und Beispiel	"[2] ""aus dem lateinischen""; [13]-[15] comma and case slips"	checked
+ausmult	Mathematrix: MA TER/ Theorie/ Arbeiten mit Termen	20	14	Beispiel	first GLM block lacked its final full stop	checked
+quadrat	Mathematikunterricht/ Quadratische Gleichungen	5	2.2,3,6.2-4,6.6	Merksatz und Beispiel	[1] pq-Formel (out by decision); [6.5] unclosed bracket	checked
+bruchgl	none				steps start mid-example; first step refers to an equation not quoted	checked
+expfkt	none				"""ein Wachstumsprozess"" (einen)"	checked
+vierecke	none				"""deren gegenüberliegenden Seiten""; the rest refers to the picture"	checked
+pythagoras	Mathematrix: MA TER/ Theorie/ Geometrie der Ebene	40	8.2,9-11	Beispiel	"[2] ""rechtwinkeligem""; [5] ""an der rechten Winkel""; [7] ""eine Pythagoreische Tripel""; [16] wrong step; [17] missing comma"	checked
+strahlen	Mathematrix: MA TER/ Theorie/ Geometrie der Ebene	36	1.1,2	Erklärung	"[1.5] ""zwei geraden"""	checked
+trig	none				text refers back to a picture and skipped sentences throughout	checked
+sinsatz	none				"""der Sinusse seiner Winkeln zur entsprechenden … Seiten""; Kosinussatz sentence garbled"	checked
+bogen	none				the quoted paragraph ends on a colon; the conversion that follows is a picture	checked
+quader	Mathematrix: MA TER/ Theorie/ Geometrie des Raums	11	6-8,16-20	Formeln		checked
+prisma	Mathematrix: MA TER/ Theorie/ Geometrie des Raums	14	3	Prisma		checked
+prisma	Mathematrix: MA TER/ Theorie/ Geometrie des Raums	16	6-7	Zylinder		checked
+pyramide	Mathematrix: MA TER/ Theorie/ Geometrie des Raums	15	3	Pyramide		checked
+pyramide	Mathematrix: MA TER/ Theorie/ Geometrie des Raums	17	3,6	Kegel	[7] wrong: cone surface is πr² + πrs, the source has 2πrs	checked
+kugel	Mathematrix: MA TER/ Theorie/ Geometrie des Raums	18	4,7-8	Kugel	"[2] ""Für einen Kugel"""	checked
+mittel	Mathematrix: MA TER/ Theorie/ Statistik und Wahrscheinlichkeitsrechnung	3	6-7	Mittelwert		checked
+mittel	Mathematrix: MA TER/ Theorie/ Statistik und Wahrscheinlichkeitsrechnung	10	1	Median		checked
+laplace	none				candidate only lists Ergebnismengen, no Laplace rule	checked
+unabh	Mathematikunterricht/ Sek/ Stochastik/ Bedingte Wahrscheinlichkeit	4	16,18	Merksatz	"""dass grün bereits"" (Grün)"	checked
+ableitregeln	Mathematrix: MA TER/ Theorie/ Differentialrechnung	21	4-5	Potenzregel	"[3] ""sonst irgendwelche Zahl""; [10] ""der Wert ihre Ableitung"""	checked
+produktregel	Mathematrix: MA TER/ Theorie/ Differentialrechnung	23	1,2,5-8,10-12	Ketten-, Produkt- und Quotientenregel	"[4] ""des Produkts zwei Funktionen""; [9] ""mit Wörter""; [14] u/v mix-up"	checked
+stamm	Mathematrix: MA TER/ Theorie/ Integralrechnung	2	17-22	Regeln		checked
+rotation	Mathematrix: MA TER/ Theorie/ Integralrechnung	5	8-9	Formel	"[2] ""in mehreren kleinen Teilen teilen""; [6] ""Für immer größer n"""	checked
+vektor	none					checked
+erwart	Mathematrix: MA TER/ Theorie/ Statistik und Wahrscheinlichkeitsrechnung	9	2-3,7,10-14	Varianz		checked
+geschw	Himmelsgesetze der Bewegung/ Grundbegriffe der Mechanik	4	1-2,5-7	Erklärung	"[4] stray comma ""Die Basiseinheit für die Geschwindigkeit, ist"""	checked
+dichte	Himmelsgesetze der Bewegung/ Schall	5	1.2-3,2	Erklärung	second GLM block was a task solution	checked
+schaltung	Physik Oberstufe/ Elektrizitätslehre/ Grundbegriffe und -wissen	13	6-12	Merke	derivation and task links left out	checked
+teilchenb	none				"candidates are task solutions (""Lösung: …"")"	checked
+photon	Physik Oberstufe/ Quantenphysik/ Das Photonenmodell	7	1.2-4	Photonenmodell	"[1.5] ""so kann es sein Energie abgeben"""	checked
+schwingung	Physik Oberstufe/ Schwingungen und Wellen/ Mechanische Schwingungen	3	1	Begriffe	"Federpendel derivation: ""zwei mal abgeleitet"""	checked
+interferenz	Physik Oberstufe/ Schwingungen und Wellen/ Interferenzphänomene	2	2,3,4.1,5,6,7	Doppelspalt	task links and the long Gitter argument left out	checked
+masse	Physik Oberstufe/ Quantenphysik/ Kernphysik	13	1	Massendefekt		checked
+wasserstoff	Physik Oberstufe/ Quantenphysik/ Die Struktur des Atoms	6	21	Energieniveaus	Bohr derivation left out	checked
+induktion	Physik Oberstufe/ Elektrizitätslehre/ Induktion	3	1-6	Induktionsgesetz		checked
+stoffmenge	Anorganische Chemie für Schüler/ Chemisches Rechnen	6	13-16,18-19,21,23-24	Molare Masse	[12] comma before bracket; [17] wrong: carbon is 12,011 g/mol, not 12,001	checked
+molvol	Anorganische Chemie für Schüler/ Chemisches Rechnen	26	6,9	Molares Volumen	"""Molare Volumen bei Normalbedingungen"" (Molares)"	checked
+formel	Organische Chemie für Schüler/ Kohlenstoffverbindungen	19	1,6	Verhältnis- und Summenformel	"worked example has ""0,066 / 1g/mol"" (unit missing)"	checked
+gleichung	Anorganische Chemie für Schüler/ Gesetzmäßigkeiten chemischer Reaktionen	31	1,3,5,7	Regeln	step 5 is a question with an imperative	checked
+lp	Anorganische Chemie für Schüler/ Löslichkeit von Salzen und das Löslichkeitsprodukt	1	2,4,5,7,8	Löslichkeitsprodukt	"[9] ""gelöst sein kan"", stray comma"	checked
+titration	Anorganische Chemie für Schüler/ Elektrochemie III - Konzentrationsabhängigkeit galvanischer Elemente, die Nernst-Gleichung und ihre Anwendung	24	1,2,18-19	Titration	"experiment left out; [24] ""V lauge"" lower case"	checked
+rgt	Anorganische Chemie für Schüler/ Reaktionskinetik	19	1,8-11,13	Reaktionsgeschwindigkeit	"[7] ""(Beispiel?)""; [12] wrong: quotient of the concentration change, not the concentration"	checked
+pks	none				"""gleich ätzen"" (ätzend)"	checked
+nernst	none				"""Nernst‘sche-Gleichung""; formula labelled ΔE but gives E; ""*g*"""	checked
+haeufig	Beschreibende Statistik/Absolute und Relative Häufigkeiten	0	16-19	Definition	"[15] ""oft sind die Darstellung … zu bevorzugen"""	checked
+mwg	Chemie-Lexikon/Das chemische Gleichgewicht	4	1	Definition	the formula itself is an image on ZUM	checked
+puffer	none				"Bronstedsäure" (Brønsted); "(-Reaktion)" link leftover	checked
+elnfkt	Mathematrix: MA TER/ Theorie/ Exponential und Logarithmus Funktion	12	1-2,4-6	e-Funktion und ln		checked
+elnfkt	Mathematrix: MA TER/ Theorie/ Differentialrechnung	22	2-3	Ableitungen		checked
+nullst	Mathematikunterricht/ Sek/ Lineare Funktion/ Zusammenfassung	3	1.1-2	Achsenschnittpunkte		checked
+nullst	Mathematikunterricht/ Sek/ Lineare Funktion/ Zusammenfassung	6	1.1-2	Schnittpunkt zweier Geraden		checked
+lgs	Mathematrix: MA TER/ Theorie/ Lineare Gleichungssysteme	5	2,4-8,10-19	Additionsverfahren	[1] "am Besten", missing comma; [3] "den ersten Koeffizient"; [9] "Zauberei!"; [23] "kein anderes Zahlenpaar, der"	checked
+vierfeld	Mathematikunterricht/ Sek/ Stochastik/ Bedingte Wahrscheinlichkeit	1	1.3-4	Wann spricht man von bedingter Wahrscheinlichkeit?		checked
+vierfeld	Mathematikunterricht/ Sek/ Stochastik/ Bedingte Wahrscheinlichkeit	3	15-16	Formel	[14] refers to an equation above that is not quoted; [19] "mehrfaches ziehen ohne zurücklegen", "das die Wahrscheinlichkeiten"	checked
+kombi	Mathematikunterricht/ Sek/ Zahlen und Rechenoperationen	14	1-8	Fakultät	no clean passage on the Binomialkoeffizient itself: Mathematrix has "ist die sogenannte \"Binomialkoeffizient\"" and "bei den meisten Taschenrechner"	checked
+sigma	none				no school source states the 1σ/2σ/3σ intervals; the Mathematrix Normalverteilung chapter has slips ("Für viele physikalischen Größen", "vorgerechneten Tabellen")	checked

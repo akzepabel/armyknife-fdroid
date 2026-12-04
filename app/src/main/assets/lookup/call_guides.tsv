@@ -1,0 +1,16 @@
+112	title	Notruf 112	
+112	item	Sag, wo du bist	(Adresse, Stockwerk, Gebäude; auf der Autobahn Richtung und Kilometer)
+112	item	Sag, was passiert ist	
+112	item	Sag, wie viele Menschen betroffen sind	
+112	item	Beschreib Verletzungen oder Beschwerden	(z. B. bewusstlos, atmet nicht, blutet stark)
+112	item	Nenne Gefahren vor Ort	(z. B. Feuer, Rauch, Gas, Strom, Verkehr)
+112	item	Bleib am Telefon	(die Leitstelle beendet das Gespräch und hat oft noch Fragen)
+poison	title	Das solltest du sagen können	
+poison	item	Wer?	(Alter und ungefähres Gewicht)
+poison	item	Was?	(Produkt, Pflanze oder Medikament; Packung bereithalten)
+poison	item	Wie viel?	
+poison	item	Wann?	
+poison	item	Wie?	(geschluckt, eingeatmet, auf die Haut oder in die Augen)
+poison	item	Welche Beschwerden?	(Atmung, Bewusstsein, Erbrechen, Aussehen)
+poison	item	Rückrufnummer	(unter der du erreichbar bist)
+mainz_name	title	Giftinformationszentrum der Länder Rheinland-Pfalz und Hessen sowie für das Saarland	

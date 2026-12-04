@@ -1,0 +1,28 @@
+Army Knife puts the small tools you reach for every day in one app, together with reference tables for travel, home, school and the outdoors. In English and German, without ads or tracking. It works offline: only exchange rates (European Central Bank), maps and addresses (OpenStreetMap) and, if you ask for it in Settings, a font for rare characters (GNU Unifont) come from the internet.
+
+Tools
+• Flashlight, with a screen light and a sign that shows your text huge across the screen
+• Timer, egg timer and Pomodoro; stopwatch
+• Calculator with exact arithmetic: √2 × √2 is exactly 2
+• Converter for units and number systems
+• Money: unit prices, exchange rates and tips
+• Compass, level, ruler, magnifier and mirror
+• Counter, and Decide: coin, dice, a random number, lists to draw from and a finger chooser
+• World clock, and Dates: day and week numbers, date maths, public and school holidays
+• Sun: sunrise and sunset, the moon and planets, eclipses and shooting stars
+• Spots: remember a place and find your way back to it
+• Sound meter
+• Colours: pick, type and sample colours, with RAL, CSS and xkcd names
+• QR codes: scan codes and barcodes, keep a history, make your own
+• Kitchen: servings, baking tins, cups to grams, oven and core temperatures
+• Emergency: your location for the emergency call, the emergency numbers at home and abroad, and what to say when you call
+
+Look up
+• Travel: countries, number plates, aviation, hazard signs, the outdoors (knots, clouds, Beaufort, shelter, water, fire) and shipping (signal flags, signs and buoys, vessel lights and sound signals, ship IDs, VHF channels)
+• Language: spelling alphabets, Morse, ciphers, alphabets and Braille, finger alphabets (DGS, ASL), phonetic symbols, Unicode
+• Household: care symbols, clothing and paper sizes, batteries, E numbers, banks and IBAN, ISBN, postcodes and area codes
+• Formulas: maths, physics and chemistry for school, step-by-step solutions for some topics, and the periodic table
+
+The search on the home screen finds every tool and table entry and answers straight away: 5 ft in cm, 12×3.5, the time in Tokyo. Home-screen widgets show a timer, the world clock, the sun, today's date and a saved spot; share or select text in another app to look it up in Army Knife.
+
+Some tables cover Germany only, such as school holidays, postcodes and the inland waterway rules.

@@ -1,0 +1,256 @@
+Country flags from Wikimedia Commons, the file Wikidata gives as each country's flag. Changes made for this app: converted to Android vector drawings, or for detailed flags to 432 px wide pictures; these are under the same licence as their originals.
+
+CC BY 2.5: https://creativecommons.org/licenses/by/2.5/
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+OGL-om 1.0: https://commons.wikimedia.org/wiki/Template:OGL-om
+
+AD: "Flag of Andorra.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg
+AE: "Flag of the United Arab Emirates.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg
+AF: "Flag of the Taliban.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg
+AG: "Flag of Antigua and Barbuda.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg
+AI: "Flag of Anguilla.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Anguilla.svg
+AL: "Flag of Albania.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg
+AM: "Flag of Armenia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg
+AO: "Flag of Angola.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg
+AQ: "Flag of the Antarctic Treaty.svg" by Antarctic_Treaty_flag.svg: Alakasam. derivative work: B1mbo (talk), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Flag_of_the_Antarctic_Treaty.svg
+AR: "Flag of Argentina.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg
+AS: "Flag of American Samoa.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_American_Samoa.svg
+AT: "Flag of Austria.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg
+AU: "Flag of Australia (converted).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Australia_%28converted%29.svg
+AW: "Flag of Aruba.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Aruba.svg
+AX: "Flag of Åland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_%C3%85land.svg
+AZ: "Flag of Azerbaijan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg
+BA: "Flag of Bosnia and Herzegovina.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg
+BB: "Flag of Barbados.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg
+BD: "Flag of Bangladesh.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg
+BE: "Flag of Belgium.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg
+BF: "Flag of Burkina Faso.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg
+BG: "Flag of Bulgaria.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg
+BH: "Flag of Bahrain.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg
+BI: "Flag of Burundi.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg
+BJ: "Flag of Benin.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg
+BL: "Flag of Saint Barthélemy (local).svg" by The arms are from User:Manassas's Image:Blason St Barthélémy TOM entire.svg., CC BY 2.5, https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Barth%C3%A9lemy_%28local%29.svg
+BM: "Flag of Bermuda.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bermuda.svg
+BN: "Flag of Brunei.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg
+BO: "Flag of Bolivia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg
+BR: "Flag of Brazil.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg
+BS: "Flag of the Bahamas.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg
+BT: "Flag of Bhutan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg
+BV: "Flag of Norway.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg
+BW: "Flag of Botswana.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg
+BY: "Flag of Belarus.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg
+BZ: "Flag of Belize.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg
+CA: "Flag of Canada (Pantone).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Canada_%28Pantone%29.svg
+CC: "Flag of Australia (converted).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Australia_%28converted%29.svg
+CD: "Flag of the Democratic Republic of the Congo.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg
+CF: "Flag of the Central African Republic.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg
+CG: "Flag of the Republic of the Congo.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg
+CH: "Flag of Switzerland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg
+CI: "Flag of Côte d'Ivoire.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg
+CK: "Flag of the Cook Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg
+CL: "Flag of Chile.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg
+CM: "Flag of Cameroon.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg
+CN: "Flag of the People's Republic of China.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg
+CO: "Flag of Colombia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg
+CR: "Flag of Costa Rica.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg
+CU: "Flag of Cuba.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg
+CV: "Flag of Cape Verde.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde.svg
+CW: "Flag of Curaçao.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Cura%C3%A7ao.svg
+CX: "Flag of Christmas Island.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Christmas_Island.svg
+CY: "Flag of Cyprus.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg
+CZ: "Flag of the Czech Republic.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg
+DE: "Flag of Germany.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg
+DJ: "Flag of Djibouti.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg
+DK: "Flag of Denmark.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg
+DM: "Flag of Dominica.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg
+DO: "Flag of the Dominican Republic.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg
+DZ: "Flag of Algeria.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg
+EC: "Flag of Ecuador.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg
+EE: "Flag of Estonia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg
+EG: "Flag of Egypt.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg
+ER: "Flag of Eritrea.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg
+ES: "Flag of Spain.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg
+ET: "Flag of Ethiopia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg
+FI: "Flag of Finland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg
+FJ: "Flag of Fiji.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg
+FK: "Flag of the Falkland Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Falkland_Islands.svg
+FM: "Flag of the Federated States of Micronesia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg
+FO: "Flag of the Faroe Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Faroe_Islands.svg
+FR: "Flag of France.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_France.svg
+GA: "Flag of Gabon.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg
+GB: "Flag of the United Kingdom (3-5).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_%283-5%29.svg
+GD: "Flag of Grenada.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg
+GE: "Flag of Georgia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg
+GF: "Flag of France.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_France.svg
+GG: "Flag of Guernsey.svg" by User:Nightstallion, CC0, https://commons.wikimedia.org/wiki/File:Flag_of_Guernsey.svg
+GH: "Flag of Ghana.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg
+GI: "Flag of Gibraltar.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Gibraltar.svg
+GL: "Flag of Greenland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Greenland.svg
+GM: "Flag of The Gambia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg
+GN: "Flag of Guinea.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg
+GP: "Flag of Guadeloupe (Local).svg" by Germenfer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flag_of_Guadeloupe_%28Local%29.svg
+GQ: "Flag of Equatorial Guinea.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg
+GR: "Flag of Greece.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg
+GS: "Flag of South Georgia and the South Sandwich Islands.svg", CC0, https://commons.wikimedia.org/wiki/File:Flag_of_South_Georgia_and_the_South_Sandwich_Islands.svg
+GT: "Flag of Guatemala.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg
+GU: "Flag of Guam.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Guam.svg
+GW: "Flag of Guinea-Bissau.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg
+GY: "Flag of Guyana.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg
+HK: "Flag of Hong Kong.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong.svg
+HM: "Flag of Australia (converted).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Australia_%28converted%29.svg
+HN: "Flag of Honduras (1949–2022, 2026–present).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg
+HR: "Flag of Croatia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg
+HT: "Flag of Haiti.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg
+HU: "Flag of Hungary.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg
+ID: "Flag of Indonesia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg
+IE: "Flag of Ireland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg
+IL: "Flag of Israel.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg
+IM: "Flag of the Isle of Man.svg" by Edited by Reisio, Alkari, e.a., CC0, https://commons.wikimedia.org/wiki/File:Flag_of_the_Isle_of_Man.svg
+IN: "Flag of India.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_India.svg
+IO: "Flag of the Commissioner of the British Indian Ocean Territory.svg" by Unknown authorUnknown author, CC0, https://commons.wikimedia.org/wiki/File:Flag_of_the_Commissioner_of_the_British_Indian_Ocean_Territory.svg
+IQ: "Flag of Iraq.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg
+IR: "Flag of Iran.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg
+IS: "Flag of Iceland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg
+IT: "Flag of Italy.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg
+JE: "Flag of Jersey.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Jersey.svg
+JM: "Flag of Jamaica.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg
+JO: "Flag of Jordan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg
+JP: "Flag of Japan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg
+KE: "Flag of Kenya.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg
+KG: "Flag of Kyrgyzstan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg
+KH: "Flag of Cambodia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg
+KI: "Flag of Kiribati.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg
+KM: "Flag of the Comoros.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg
+KN: "Flag of Saint Kitts and Nevis.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg
+KP: "Flag of North Korea.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea.svg
+KR: "Flag of South Korea.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg
+KW: "Flag of Kuwait.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg
+KY: "Flag of the Cayman Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Cayman_Islands.svg
+KZ: "Flag of Kazakhstan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg
+LA: "Flag of Laos.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg
+LB: "Flag of Lebanon.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg
+LC: "Flag of Saint Lucia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg
+LI: "Flag of Liechtenstein.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg
+LK: "Flag of Sri Lanka.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg
+LR: "Flag of Liberia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg
+LS: "Flag of Lesotho.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg
+LT: "Flag of Lithuania.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg
+LU: "Flag of Luxembourg.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg
+LV: "Flag of Latvia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg
+LY: "Flag of Libya.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg
+MA: "Flag of Morocco.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg
+MC: "Flag of Monaco.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg
+MD: "Flag of Moldova.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg
+ME: "Flag of Montenegro.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg
+MF: "Flag of France.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_France.svg
+MG: "Flag of Madagascar.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg
+MH: "Flag of the Marshall Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg
+MK: "Flag of North Macedonia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg
+ML: "Flag of Mali.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg
+MM: "Flag of Myanmar.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg
+MN: "Flag of Mongolia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg
+MO: "Flag of Macau.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Macau.svg
+MP: "Flag of the Northern Mariana Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Northern_Mariana_Islands.svg
+MQ: "Flag-of-Martinique.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag-of-Martinique.svg
+MR: "Flag of Mauritania.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg
+MS: "Flag of Montserrat.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Montserrat.svg
+MT: "Flag of Malta.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg
+MU: "Flag of Mauritius.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg
+MV: "Flag of Maldives.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg
+MW: "Flag of Malawi.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg
+MX: "Flag of Mexico.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg
+MY: "Flag of Malaysia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg
+MZ: "Flag of Mozambique.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg
+NA: "Flag of Namibia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg
+NC: "Flag of FLNKS.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_FLNKS.svg
+NE: "Flag of Niger.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg
+NF: "Flag of Norfolk Island.svg", CC0, https://commons.wikimedia.org/wiki/File:Flag_of_Norfolk_Island.svg
+NG: "Flag of Nigeria.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg
+NI: "Flag of Nicaragua.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg
+NL: "Flag of the Netherlands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg
+NO: "Flag of Norway.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg
+NP: "Flag of Nepal.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg
+NR: "Flag of Nauru.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg
+NU: "Flag of Niue.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg
+NZ: "Flag of New Zealand.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg
+OM: "Flag of Oman.svg" by the authors in its file history, OGL-om 1.0, https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg
+PA: "Flag of Panama.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg
+PE: "Flag of Peru.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg
+PF: "Flag of French Polynesia.svg" by Nightstallion, CC0, https://commons.wikimedia.org/wiki/File:Flag_of_French_Polynesia.svg
+PG: "Flag of Papua New Guinea.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg
+PH: "Flag of the Philippines.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg
+PK: "Flag of Pakistan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg
+PL: "Flag of Poland.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg
+PM: "Flag of Saint-Pierre and Miquelon.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Saint-Pierre_and_Miquelon.svg
+PN: "Flag of the Pitcairn Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Pitcairn_Islands.svg
+PR: "Flag of Puerto Rico.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg
+PS: "Flag of Palestine.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg
+PT: "Flag of Portugal (official).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_%28official%29.svg
+PW: "Flag of Palau.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg
+PY: "Flag of Paraguay.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg
+QA: "Flag of Qatar.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg
+RE: "Flag of France.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_France.svg
+RO: "Flag of Romania.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg
+RS: "Flag of Serbia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg
+RU: "Flag of Russia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg
+RW: "Flag of Rwanda.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg
+SA: "Flag of Saudi Arabia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg
+SB: "Flag of the Solomon Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg
+SC: "Flag of Seychelles.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg
+SD: "Flag of Sudan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg
+SE: "Flag of Sweden.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg
+SG: "Flag of Singapore.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg
+SH: "Flag of the United Kingdom (1-2).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_%281-2%29.svg
+SI: "Flag of Slovenia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg
+SJ: "Flag of Norway.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg
+SK: "Flag of Slovakia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg
+SL: "Flag of Sierra Leone.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg
+SM: "Flag of San Marino.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg
+SN: "Flag of Senegal.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg
+SO: "Flag of Somalia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg
+SR: "Flag of Suriname.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg
+SS: "Flag of South Sudan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg
+ST: "Flag of São Tomé and Príncipe.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg
+SV: "Flag of El Salvador.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg
+SX: "Flag of Sint Maarten.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Sint_Maarten.svg
+SY: "Flag of Syria (2025-).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Syria_%282025-%29.svg
+SZ: "Flag of Eswatini.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg
+TC: "Flag of the Turks and Caicos Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Turks_and_Caicos_Islands.svg
+TD: "Flag of Chad.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg
+TF: "Flag of the French Southern and Antarctic Lands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_French_Southern_and_Antarctic_Lands.svg
+TG: "Flag of Togo (3-2).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Togo_%283-2%29.svg
+TH: "Flag of Thailand.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg
+TJ: "Flag of Tajikistan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg
+TK: "Flag of Tokelau.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Tokelau.svg
+TL: "Flag of East Timor.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg
+TM: "Flag of Turkmenistan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg
+TN: "Flag of Tunisia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg
+TO: "Flag of Tonga.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg
+TR: "Flag of Turkey.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg
+TT: "Flag of Trinidad and Tobago.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg
+TV: "Flag of Tuvalu.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg
+TW: "Flag of the Republic of China.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg
+TZ: "Flag of Tanzania.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg
+UA: "Flag of Ukraine.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg
+UG: "Flag of Uganda.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg
+UM: "Flag of the United States.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg
+US: "Flag of the United States (DDD-F-416E specifications).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg
+UY: "Flag of Uruguay.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg
+UZ: "Flag of Uzbekistan.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg
+VA: "Flag of Vatican City (2023–present).svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_%282023%E2%80%93present%29.svg
+VC: "Flag of Saint Vincent and the Grenadines.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg
+VE: "Flag of Venezuela.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg
+VG: "Flag of the British Virgin Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_British_Virgin_Islands.svg
+VI: "Flag of the United States Virgin Islands.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_Virgin_Islands.svg
+VN: "Flag of Vietnam.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg
+VU: "Flag of Vanuatu.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg
+WF: "Flag of Wallis and Futuna.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Wallis_and_Futuna.svg
+WS: "Flag of Samoa.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg
+XK: "Flag of Kosovo.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg
+YE: "Flag of Yemen.svg" by 愛喝奶茶, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg
+YT: "Flag of Mayotte (Local).svg" by Germenfer, CC0, https://commons.wikimedia.org/wiki/File:Flag_of_Mayotte_%28Local%29.svg
+ZA: "Flag of South Africa.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg
+ZM: "Flag of Zambia.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg
+ZW: "Flag of Zimbabwe.svg", Public domain, https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg

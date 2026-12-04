@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo A2 "shaped tools": blade, screwdriver, bottle opener and awl fanning out of a handle.
+     Drawn on the design's 108-unit grid, scaled into the adaptive icon's 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:pivotX="57.5" android:pivotY="49.5" android:scaleX="0.68" android:scaleY="0.68" android:translateX="-3.5" android:translateY="4.5">
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-82">
+            <path android:fillColor="#5865F2" android:pathData="M34,69 H80 L92,74 L80,79 H34 Z" />
+        </group>
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-58">
+            <path android:fillColor="#1FA38A" android:pathData="M34,67 H86 A7,7 0 0 1 86,81 H74 V76 H66 V81 H34 Z" />
+        </group>
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-34">
+            <path android:fillColor="#F0643C" android:pathData="M34,70 H82 L89,71.5 V76.5 L82,78 H34 Z" />
+        </group>
+        <group android:pivotX="34" android:pivotY="74" android:rotation="-10">
+            <path android:fillColor="#F5B323" android:pathData="M34,67 H78 C86,67 91,70 93,74 C87,79 81,81 72,81 H34 Z" />
+        </group>
+        <path android:fillColor="#F3F1EC" android:pathData="M31,65 H79 A9,9 0 0 1 79,83 H31 A9,9 0 0 1 31,65 Z" />
+        <!-- Pivot, in the background colour. -->
+        <path android:fillColor="#17181A" android:pathData="M30.5,74 A3.5,3.5 0 1 0 37.5,74 A3.5,3.5 0 1 0 30.5,74 Z" />
+    </group>
+</vector>

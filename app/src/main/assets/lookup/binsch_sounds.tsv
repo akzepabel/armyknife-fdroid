@@ -1,0 +1,35 @@
+note					Die Schallzeichen, ausgenommen die Glockenschläge, bestehen in der Abgabe eines Tones oder mehrerer Töne hintereinander mit folgenden Merkmalen: – kurzer Ton: ein Ton von etwa einer Sekunde Dauer; – langer Ton: ein Ton von etwa vier Sekunden Dauer. Die Pause zwischen zwei aufeinanderfolgenden Tönen beträgt etwa eine Sekunde. Jedoch besteht das Zeichen „Folge von sehr kurzen Tönen“ aus einer Folge von mindestens sechs Tönen je von etwa einer Viertelsekunde Dauer, wobei die Pause zwischen den Tönen ebenso lang ist. Eine Gruppe von Glockenschlägen muss etwa vier Sekunden dauern. Sie kann durch Schläge von Metall auf Metall gleicher Dauer ersetzt werden.			
+A	Allgemeine Zeichen			L	1 langer Ton	Achtung		
+A	Allgemeine Zeichen			S	1 kurzer Ton	Ich richte meinen Kurs nach Steuerbord		
+A	Allgemeine Zeichen			SS	2 kurze Töne	Ich richte meinen Kurs nach Backbord		
+A	Allgemeine Zeichen			SSS	3 kurze Töne	Meine Maschine geht rückwärts		
+A	Allgemeine Zeichen			SSSS	4 kurze Töne	Ich bin manövrierunfähig		
+A	Allgemeine Zeichen			V	Folge sehr kurzer Töne	Gefahr eines Zusammenstoßes		
+A	Allgemeine Zeichen			L*	Wiederholte lange Töne	Notsignal		§ 4.04 Nummer 1
+A	Allgemeine Zeichen			B	Gruppe von Glockenschlägen	Notsignal		§ 4.04 Nummer 1
+A	Allgemeine Zeichen			SL*	Mindestens 15 Minuten lang ununterbrochene Wiederholung abwechselnd eines kurzen und eines langen Tones in Verbindung mit dem Lichtzeichen nach § 4.01 Nummer 2	Bleib-Weg-Signal		§ 8.09 Nummer 2 in Verbindung mit Nummer 1
+B	Begegnungszeichen	Vorbeifahrt an Backbord verlangt	Normalfall	S	1 kurzer Ton	Ich will an Backbord vorbeifahren	des Bergfahrers	§ 6.04 Nummer 4 Buchstabe a
+B	Begegnungszeichen	Vorbeifahrt an Backbord verlangt	Normalfall	S	1 kurzer Ton	Einverstanden, fahren Sie an Backbord vorbei	des Talfahrers	§ 6.04 Nummer 5
+B	Begegnungszeichen	Vorbeifahrt an Backbord verlangt	Abweichung	SS	2 kurze Töne	Nicht einverstanden, fahren Sie an Steuerbord vorbei	des Talfahrers	§ 6.05 Nummer 2 Buchstabe b
+B	Begegnungszeichen	Vorbeifahrt an Backbord verlangt	Abweichung	SS	2 kurze Töne	Einverstanden, ich werde an Steuerbord vorbeifahren	des Bergfahrers	§ 6.05 Nummer 3 Buchstabe b
+B	Begegnungszeichen	Vorbeifahrt an Steuerbord verlangt	Normalfall	SS	2 kurze Töne	Ich will an Steuerbord vorbeifahren	des Bergfahrers	§ 6.04 Nummer 4 Buchstabe b
+B	Begegnungszeichen	Vorbeifahrt an Steuerbord verlangt	Normalfall	SS	2 kurze Töne	Einverstanden, fahren Sie an Steuerbord vorbei	des Talfahrers	§ 6.04 Nummer 5
+B	Begegnungszeichen	Vorbeifahrt an Steuerbord verlangt	Abweichung	S	1 kurzer Ton	Nicht einverstanden, fahren Sie an Backbord vorbei	des Talfahrers	§ 6.05 Nummer 2 Buchstabe a
+B	Begegnungszeichen	Vorbeifahrt an Steuerbord verlangt	Abweichung	S	1 kurzer Ton	Einverstanden, ich werde an Backbord vorbeifahren	des Bergfahrers	§ 6.05 Nummer 3 Buchstabe a
+C	Überholzeichen	Überholen an Backbord des Vorausfahrenden verlangt		LLSS	2 lange Töne, 2 kurze Töne	Ich will auf Ihrer Backbordseite überholen	des Überholenden	§ 6.10 Nummer 2 Buchstabe a
+C	Überholzeichen	Überholen an Backbord des Vorausfahrenden verlangt	Normalfall		Kein Zeichen	Einverstanden, Sie können auf meiner Backbordseite überholen	des Vorausfahrenden	§ 6.10 Nummer 3
+C	Überholzeichen	Überholen an Backbord des Vorausfahrenden verlangt	Abweichung	SS	2 kurze Töne	Nicht einverstanden, überholen Sie auf meiner Steuerbordseite	des Vorausfahrenden	§ 6.10 Nummer 4 Satz 1 Buchstabe b
+C	Überholzeichen	Überholen an Backbord des Vorausfahrenden verlangt	Abweichung	S	1 kurzer Ton	Einverstanden, ich werde auf Ihrer Steuerbordseite überholen	des Überholenden	§ 6.10 Nummer 4 Satz 2 Buchstabe b
+C	Überholzeichen	Überholen an Steuerbord des Vorausfahrenden verlangt		LLS	2 lange Töne, 1 kurzer Ton	Ich will auf Ihrer Steuerbordseite überholen	des Überholenden	§ 6.10 Nummer 2 Buchstabe b
+C	Überholzeichen	Überholen an Steuerbord des Vorausfahrenden verlangt	Normalfall		Kein Schallzeichen	Einverstanden, Sie können auf meiner Steuerbordseite überholen	des Vorausfahrenden	§ 6.10 Nummer 3
+C	Überholzeichen	Überholen an Steuerbord des Vorausfahrenden verlangt	Abweichung	S	1 kurzer Ton	Nicht einverstanden, überholen Sie auf meiner Backbordseite	des Vorausfahrenden	§ 6.10 Nummer 4 Satz 1 Buchstabe a
+C	Überholzeichen	Überholen an Steuerbord des Vorausfahrenden verlangt	Abweichung	SS	2 kurze Töne	Einverstanden, ich werde auf Ihrer Backbordseite überholen	des Überholenden	§ 6.10 Nummer 4 Satz 2 Buchstabe a
+C	Überholzeichen	Unmöglichkeit des Überholens		SSSSS	5 kurze Töne	Man kann mich nicht überholen	des Vorausfahrenden	§ 6.10 Nummer 5
+D	Wendezeichen			LS	1 langer Ton, 1 kurzer Ton	Ich wende über Steuerbord		§ 6.13 Nummer 2 Buchstabe a, § 6.16 Nummer 2 Buchstabe c Doppelbuchstabe aa
+D	Wendezeichen			LSS	1 langer Ton, 2 kurze Töne	Ich wende über Backbord		§ 6.13 Nummer 2 Buchstabe b, § 6.16 Nummer 2 Buchstabe c Doppelbuchstabe bb
+E	Zeichen bei der Einfahrt in und der Ausfahrt aus Häfen und Nebenwasserstraßen			LLLS	3 lange Töne, 1 kurzer Ton	Ich will meinen Kurs nach Steuerbord richten		§ 6.16 Nummer 2 Satz 1 Buchstabe a
+E	Zeichen bei der Einfahrt in und der Ausfahrt aus Häfen und Nebenwasserstraßen			LLLSS	3 lange Töne, 2 kurze Töne	Ich will meinen Kurs nach Backbord richten		§ 6.16 Nummer 2 Satz 1 Buchstabe b
+E	Zeichen bei der Einfahrt in und der Ausfahrt aus Häfen und Nebenwasserstraßen			LLL	3 lange Töne	Ich will überqueren		§ 6.16 Nummer 2 Satz 1 Buchstabe c
+G	Zeichen bei unsichtigem Wetter	a) Einzeln fahrendes Fahrzeug und Verband, das oder der kein Radar benutzt		L*	1 langer Ton, längstens jede Minute wiederholt			§ 6.33 Nummer 2 Satz 1, § 6.34 Nummer 3, auch in Verbindung mit Nummer 8 Satz 1
+G	Zeichen bei unsichtigem Wetter	c) Fahrzeug in der Radarfahrt, wenn kein Sprechfunkkontakt zustande kommt		L*	1 langer Ton, wiederholt			§ 6.32 Nummer 2 Buchstabe d Doppelbuchstabe aa
+G	Zeichen bei unsichtigem Wetter	d) Stillliegendes Fahrzeug		B*	1 Gruppe von Glockenschlägen, längstens jede Minute wiederholt			§ 6.31 Nummer 2, auch in Verbindung mit Nummer 3 Satz 2

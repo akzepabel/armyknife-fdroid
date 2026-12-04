@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Today, 2×2: weekday, the day large, the month, and the calendar week. -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_dates"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <TextView
+        android:id="@+id/weekday"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-black"
+        android:singleLine="true"
+        android:text="Sunday"
+        android:textColor="@color/widget_dates_ink"
+        android:textSize="13sp" />
+    <TextView
+        android:id="@+id/day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif"
+        android:includeFontPadding="false"
+        android:singleLine="true"
+        android:text="8"
+        android:textColor="@color/widget_dates_ink"
+        android:textSize="52sp" />
+    <TextView
+        android:id="@+id/month"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:singleLine="true"
+        android:text="November"
+        android:textColor="@color/widget_dates_ink"
+        android:textSize="18sp" />
+    <FrameLayout
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+    <TextView
+            android:id="@+id/week"
+            android:layout_width="wrap_content"
+            android:layout_height="26dp"
+            android:background="@drawable/widget_dates_pill"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="Week 45"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+</LinearLayout>

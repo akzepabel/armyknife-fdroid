@@ -1,0 +1,156 @@
+vorzeichen	a, b: beliebige positive Zahlen
+rechengesetze	a, b, c: beliebige Zahlen
+vorrang	a, b, c: beliebige Zahlen
+primfaktor	Beispiel: 60 als Produkt von Primzahlen
+ggtkgv	ggT: größter gemeinsamer Teiler; kgV: kleinstes gemeinsames Vielfaches; a, b: natürliche Zahlen
+kuerzen	a: Zähler; b: Nenner (b ≠ 0); k: Zahl, mit der erweitert oder gekürzt wird (k ≠ 0)
+bruch	a, b: Zähler; n: gemeinsamer Nenner (n ≠ 0)
+bruchmal	a, c: Zähler; b, d: Nenner (nicht 0); d/c: Kehrwert von c/d
+gemischt	2 ¾: gemischte Zahl (2 Ganze und ¾); 11/4: derselbe Wert als unechter Bruch
+dezimal	0,3̅: die 3 wiederholt sich unendlich oft (Periode)
+potenz	a: Basis (a ≠ 0); m, n: Exponenten (Hochzahlen)
+wurzel	a, b: Radikanden (a, b ≥ 0); n: Wurzelexponent
+prozent	W: Prozentwert; G: Grundwert; p: Prozentsatz (in %)
+zinsen	Z: Zinsen (€); K: Kapital (€); p: Zinssatz (in % pro Jahr); K₀: Anfangskapital (€); Kₙ: Kapital nach n Jahren (€); n: Anzahl der Jahre
+log	a: Basis (a > 0, a ≠ 1); b, u, v: positive Zahlen; x: Exponent; r: beliebige Zahl
+binom	a, b: beliebige Zahlen oder Terme
+ausmult	a, b, c, d: beliebige Zahlen oder Terme
+lingl	x: Unbekannte; a, b, c: bekannte Zahlen (a ≠ 0)
+umstellen	Beispiel: v Geschwindigkeit, s Weg, t Zeit
+ungl	a, b, c: Zahlen; „<“: kleiner als; „>“: größer als
+lgs	x, y: Unbekannte; a₁, b₁, c₁, a₂, b₂, c₂: bekannte Zahlen
+quadrat	x: Unbekannte; a, b, c: Koeffizienten (a ≠ 0); x₁, x₂: Lösungen; b² − 4ac: Diskriminante D
+biquad	x: Unbekannte; a, b, c: Koeffizienten (a ≠ 0); z: Hilfsvariable für x²
+bruchgl	x: Unbekannte im Nenner (x ≠ 0); a, b: bekannte Zahlen
+expgl	a: Basis (a > 0, a ≠ 1); b: positive Zahl; x: gesuchter Exponent; lg: Zehnerlogarithmus
+linfkt	m: Steigung; t: y-Achsenabschnitt; (x₁|y₁), (x₂|y₂): zwei Punkte der Geraden
+nullst	f, g: Funktionen; x: Stelle; f(x) = 0: Nullstelle; f(x) = g(x): Schnittstelle zweier Graphen
+quadfkt	a: Streckfaktor (a ≠ 0); b, c: Koeffizienten; S(d|e): Scheitelpunkt
+potfkt	a: Streckfaktor; n: Exponent
+expfkt	b: Anfangswert (f(0)); a: Wachstumsfaktor (a > 0, a ≠ 1); x: Variable im Exponenten
+trigfkt	a: Amplitude; b: Faktor, der die Periode bestimmt; c: Verschiebung in x-Richtung; d: Verschiebung in y-Richtung; T: Periode
+umkehr	f: Funktion; f⁻¹: Umkehrfunktion
+elnfkt	e ≈ 2,718: Eulersche Zahl; ln: natürlicher Logarithmus (Basis e); ′: Ableitung
+winkel	α, β: Winkel (°)
+innenwinkel	α, β, γ: Innenwinkel des Dreiecks (°); n: Anzahl der Ecken
+rechteck	A: Flächeninhalt (m²); u: Umfang (m); a, b: Seitenlängen (m)
+vierecke	A: Flächeninhalt (m²); g: Grundseite (m); h: Höhe (m); a, c: parallele Seiten des Trapezes (m)
+kreis	u: Umfang (m); A: Flächeninhalt (m²); r: Radius (m); π ≈ 3,14159
+pythagoras	a, b: Katheten (m); c: Hypotenuse, die Seite gegenüber dem rechten Winkel (m)
+thales	A, B: Endpunkte eines Kreisdurchmessers; C: beliebiger weiterer Punkt auf dem Kreis; γ: Winkel bei C im Dreieck ABC, gegenüber dem Durchmesser. Liegt C auf dem Kreis, ist γ = 90°; umgekehrt liegt jeder Punkt C mit γ = 90° auf diesem Kreis (Thaleskreis).
+strahlen	Z: Scheitel (Schnittpunkt der Strahlen); A, B: Punkte auf den Strahlen; A′, B′: Punkte auf den Parallelen; ZA usw.: Streckenlängen
+trig	α: Winkel im rechtwinkligen Dreieck; Gegenkathete: Seite gegenüber von α; Ankathete: Kathete an α; Hypotenuse: Seite gegenüber dem rechten Winkel
+sinsatz	a, b, c: Seiten (m); α, β, γ: die jeweils gegenüberliegenden Winkel (°)
+bogen	α: Winkel im Gradmaß (°); x: Winkel im Bogenmaß (rad)
+quader	V: Volumen (m³); O: Oberfläche (m²); a: Länge, b: Breite, c: Höhe (m)
+prisma	V: Volumen (m³); G: Grundfläche (m²); h: Höhe (m); r: Radius (m); O: Oberfläche (m²)
+pyramide	V: Volumen (m³); G: Grundfläche (m²); h: Höhe (m); r: Radius des Grundkreises (m)
+kugel	V: Volumen (m³); O: Oberfläche (m²); r: Radius (m)
+haeufig	h: relative Häufigkeit; H: absolute Häufigkeit; n: Anzahl aller Werte (Stichprobenumfang)
+mittel	x̄: arithmetisches Mittel; x₁ … xₙ: die Werte; n: Anzahl der Werte
+laplace	P(E): Wahrscheinlichkeit des Ereignisses E; |E|: Anzahl der günstigen Ergebnisse; |Ω|: Anzahl aller möglichen Ergebnisse
+pfad	p₁, p₂: Wahrscheinlichkeiten an den Ästen eines Pfades; P₁, P₂: Wahrscheinlichkeiten verschiedener Pfade
+vierfeld	P_A(B): Wahrscheinlichkeit von B unter der Bedingung A; P(A ∩ B): Wahrscheinlichkeit, dass A und B eintreten; P(A): Wahrscheinlichkeit von A
+unabh	A, B: Ereignisse; P(A ∩ B): Wahrscheinlichkeit, dass A und B eintreten
+kombi	n: Anzahl der Elemente; k: Anzahl der ausgewählten Elemente; n!: n Fakultät = 1 · 2 · … · n
+binvert	X: Anzahl der Treffer; n: Anzahl der Versuche; k: gewünschte Trefferzahl; p: Trefferwahrscheinlichkeit
+erwart	E(X), μ: Erwartungswert; xᵢ: Werte der Zufallsgröße; σ: Standardabweichung; n: Anzahl der Versuche; p: Trefferwahrscheinlichkeit
+sigma	μ: Erwartungswert; σ: Standardabweichung; X: normalverteilte Zufallsgröße
+test	α: Signifikanzniveau = Wahrscheinlichkeit für einen Fehler 1. Art (H₀ abgelehnt, obwohl wahr); β: Wahrscheinlichkeit für einen Fehler 2. Art (H₀ beibehalten, obwohl falsch)
+diffq	m: mittlere Änderungsrate; f′(x₀): Ableitung an der Stelle x₀; h: Abstand, der gegen 0 geht
+ableitregeln	n: Exponent; c: Konstante; f, g: Funktionen; ′: Ableitung
+produktregel	u, v: Funktionen; ′: Ableitung; u(v(x)): verkettete Funktion (äußere u, innere v)
+tangente	t: Tangente; x₀: Berührstelle; f(x₀): Funktionswert; f′(x₀): Steigung der Tangente
+kurven	f′: erste Ableitung; f″: zweite Ableitung
+newton	xₙ: aktuelle Näherung; xₙ₊₁: nächste Näherung; f′: Ableitung
+extrem	A(x): Zielfunktion (die Größe, die extremal werden soll); A′: ihre Ableitung
+vektor	A, B: Punkte; A⃗, B⃗: ihre Ortsvektoren; a₁, a₂, a₃: Koordinaten von a⃗; |a⃗|: Länge (Betrag)
+skalar	a⃗, b⃗: Vektoren; a₁ … b₃: ihre Koordinaten; φ: Winkel zwischen den Vektoren
+kreuz	a⃗, b⃗: Vektoren; a₁ … b₃: ihre Koordinaten
+gerade	X⃗: Ortsvektor eines beliebigen Punkts; A⃗: Ortsvektor des Aufpunkts; u⃗: Richtungsvektor; λ: Parameter; n⃗: Normalenvektor
+abstand	d: Abstand; P⃗: Ortsvektor des Punkts; A⃗: Ortsvektor eines Ebenenpunkts; n⃗: Normalenvektor der Ebene
+kugelgl	X⃗: Ortsvektor eines Kugelpunkts; M⃗: Ortsvektor des Mittelpunkts; r: Radius
+geschw	v: Geschwindigkeit (m/s); s: Weg (m); t: Zeit (s)
+beschl	a: Beschleunigung (m/s²); Δv: Änderung der Geschwindigkeit (m/s); Δt: Zeitspanne (s)
+gleichbeschl	s: Weg (m); a: Beschleunigung (m/s²); t: Zeit (s); v: Geschwindigkeit (m/s); v₀: Anfangsgeschwindigkeit (m/s)
+fall	s: Fallweg (m); g ≈ 9,81 m/s²: Fallbeschleunigung; t: Fallzeit (s); v: Geschwindigkeit (m/s)
+wurf	x: waagrechte Strecke (m); y: senkrechte Strecke (m); v₀: Abwurfgeschwindigkeit (m/s); t: Zeit (s); g ≈ 9,81 m/s²
+dichte	ρ: Dichte (kg/m³); m: Masse (kg); V: Volumen (m³)
+gewicht	F_G: Gewichtskraft (N); m: Masse (kg); g ≈ 9,81 N/kg: Ortsfaktor
+hooke	F: Kraft (N); D: Federkonstante (N/m); s: Verlängerung der Feder (m)
+newton2	F: Kraft (N); m: Masse (kg); a: Beschleunigung (m/s²)
+kraefte	F_res: resultierende Kraft (N); F₁, F₂: senkrecht zueinander wirkende Kräfte (N); F_H: Hangabtriebskraft (N); F_G: Gewichtskraft (N); α: Neigungswinkel (°)
+impuls	p: Impuls (kg·m/s); m: Masse (kg); v: Geschwindigkeit vor dem Stoß (m/s); v′: Geschwindigkeit nach dem Stoß (m/s)
+kreisbew	ω: Winkelgeschwindigkeit (1/s); T: Umlaufdauer (s); v: Bahngeschwindigkeit (m/s); r: Radius (m); F_Z: Zentripetalkraft (N); m: Masse (kg)
+gravitation	F: Gravitationskraft (N); G = 6,674 · 10⁻¹¹ m³/(kg·s²): Gravitationskonstante; m₁, m₂: Massen (kg); r: Abstand der Schwerpunkte (m)
+kepler	T₁, T₂: Umlaufzeiten (s); a₁, a₂: große Halbachsen der Bahnen (m)
+druck	p: Druck (Pa = N/m²); F: Kraft (N); A: Fläche (m²)
+schweredruck	p: Schweredruck (Pa); ρ: Dichte der Flüssigkeit (kg/m³); g ≈ 9,81 N/kg; h: Tiefe (m); F_A: Auftriebskraft (N); ρ_Fl: Dichte der Flüssigkeit (kg/m³); V: verdrängtes Volumen (m³)
+arbeit	W: Arbeit (J); F: Kraft in Wegrichtung (N); s: Weg (m)
+energie	E_pot: Höhenenergie (J); E_kin: kinetische Energie (J); m: Masse (kg); g ≈ 9,81 N/kg; h: Höhe (m); v: Geschwindigkeit (m/s)
+leistung	P: Leistung (W); W: Arbeit (J); E: Energie (J); t: Zeit (s)
+wirkung	η: Wirkungsgrad (ohne Einheit, oft in %); E_nutz: nutzbare Energie (J); E_zu: zugeführte Energie (J)
+waerme	Q: Wärme (J); c: spezifische Wärmekapazität (J/(kg·K)); m: Masse (kg); Δϑ: Temperaturänderung (K)
+gas	p: Druck (Pa); V: Volumen (m³); T: absolute Temperatur (K); ϑ: Temperatur in °C
+strom	I: Stromstärke (A); Q: Ladung (C); t: Zeit (s)
+ohm	R: Widerstand (Ω); U: Spannung (V); I: Stromstärke (A)
+schaltung	R: Gesamtwiderstand (Ω); R₁, R₂: Einzelwiderstände (Ω)
+eleistung	P: Leistung (W); U: Spannung (V); I: Stromstärke (A); E: Energie (J oder kWh); t: Zeit (s oder h)
+trafo	U₁, U₂: Spannung an Primär- und Sekundärspule (V); N₁, N₂: Windungszahlen; I₁, I₂: Stromstärken (A)
+efeld	E: elektrische Feldstärke (N/C = V/m); F: Kraft (N); q: Ladung (C); U: Spannung (V); d: Plattenabstand (m)
+coulomb	F: Kraft (N); ε₀ = 8,854 · 10⁻¹² C²/(N·m²): elektrische Feldkonstante; Q₁, Q₂: Ladungen (C); r: Abstand (m)
+kondensator	C: Kapazität (F); Q: Ladung (C); U: Spannung (V); ε₀: elektrische Feldkonstante; εᵣ: Dielektrizitätszahl (ohne Einheit); A: Plattenfläche (m²); d: Plattenabstand (m); E: gespeicherte Energie (J)
+bfeld	F: Kraft (N); q: Ladung (C); v: Geschwindigkeit senkrecht zum Feld (m/s); B: magnetische Flussdichte (T); I: Stromstärke (A); l: Leiterlänge im Feld (m)
+teilchenb	r: Bahnradius (m); m: Masse (kg); v: Geschwindigkeit (m/s); q: Ladung (C); B: Flussdichte (T); E: elektrische Feldstärke (V/m)
+induktion	U_ind: Induktionsspannung (V); N: Windungszahl; ΔΦ: Änderung des magnetischen Flusses (Wb = V·s); Δt: Zeitspanne (s); B: Flussdichte (T); A: Fläche (m²)
+spule	L: Induktivität (H); μ₀ = 1,257 · 10⁻⁶ V·s/(A·m): magnetische Feldkonstante; μᵣ: Permeabilitätszahl; N: Windungszahl; A: Querschnittsfläche (m²); l: Länge (m); U: Spannung (V); ΔI/Δt: Änderung der Stromstärke pro Zeit (A/s)
+rcglied	U(t): Spannung zur Zeit t (V); U₀: Anfangsspannung (V); R: Widerstand (Ω); C: Kapazität (F); τ: Zeitkonstante (s)
+wechsel	X_L: induktiver Widerstand (Ω); X_C: kapazitiver Widerstand (Ω); ω = 2πf: Kreisfrequenz (1/s); L: Induktivität (H); C: Kapazität (F)
+brechung	n₁, n₂: Brechzahlen der beiden Stoffe (ohne Einheit); α: Einfallswinkel (°); β: Brechungswinkel (°)
+linse	f: Brennweite (m); g: Gegenstandsweite (m); b: Bildweite (m); B: Bildgröße (m); G: Gegenstandsgröße (m)
+schwingung	y(t): Auslenkung (m); ŷ: Amplitude (m); ω: Kreisfrequenz (1/s); T: Periodendauer (s); m: Masse (kg); D: Federkonstante (N/m)
+lc	T: Periodendauer (s); L: Induktivität (H); C: Kapazität (F)
+welle	c: Ausbreitungsgeschwindigkeit (m/s); λ: Wellenlänge (m); f: Frequenz (Hz); T: Periodendauer (s); ŷ: Amplitude (m); x: Ort (m); t: Zeit (s)
+interferenz	Δs: Gangunterschied (m); k: Ordnung des Maximums; λ: Wellenlänge (m); d: Spalt- bzw. Gitterabstand (m); aₖ: Abstand des k-ten Maximums von der Mitte (m); e: Abstand Spalt–Schirm (m); αₖ: Winkel zum k-ten Maximum (°)
+bragg	d: Abstand der Netzebenen (m); ϑ: Glanzwinkel (°); k: Ordnung; λ: Wellenlänge (m)
+doppler	f′: wahrgenommene Frequenz (Hz); f: Frequenz der Quelle (Hz); c: Schallgeschwindigkeit (m/s); v: Geschwindigkeit der Quelle (m/s); −: Quelle kommt näher, +: Quelle entfernt sich
+schall	L: Schallpegel (dB); I: Schallintensität (W/m²); I₀ = 10⁻¹² W/m²: Hörschwelle
+kern	A: Massenzahl (Nukleonenzahl); Z: Kernladungszahl (Protonenzahl); N: Neutronenzahl
+zerfall	N(t): Anzahl der noch nicht zerfallenen Kerne; N₀: Anzahl zu Beginn; t: Zeit (s); T₁/₂: Halbwertszeit (s); A: Aktivität (Bq); λ: Zerfallskonstante (1/s)
+dosis	D: Energiedosis (Gy = J/kg); E: aufgenommene Energie (J); m: Masse (kg); H: Äquivalentdosis (Sv); w_R: Strahlungs-Wichtungsfaktor (ohne Einheit)
+masse	E: Energie (J); m: Masse (kg); c = 3,00 · 10⁸ m/s: Lichtgeschwindigkeit; E_B: Bindungsenergie (J); Δm: Massendefekt (kg)
+photon	E: Energie eines Photons (J); h = 6,626 · 10⁻³⁴ J·s: Plancksches Wirkungsquantum; f: Frequenz (Hz); W_A: Austrittsarbeit (J); E_kin: kinetische Energie des Elektrons (J)
+debroglie	λ: De-Broglie-Wellenlänge (m); h: Plancksches Wirkungsquantum (J·s); p: Impuls (kg·m/s); m: Masse (kg); v: Geschwindigkeit (m/s)
+unschaerfe	Δx: Ortsunschärfe (m); Δp: Impulsunschärfe (kg·m/s); h: Plancksches Wirkungsquantum (J·s)
+topf	Eₙ: Energie im n-ten Zustand (J); h: Plancksches Wirkungsquantum (J·s); m: Masse des Teilchens (kg); L: Breite des Topfs (m); n = 1, 2, 3, …: Quantenzahl
+wasserstoff	Eₙ: Energie des Elektrons im n-ten Zustand (eV); n = 1, 2, 3, …: Hauptquantenzahl; 1 eV = 1,602 · 10⁻¹⁹ J
+relativ	Δt: gemessene Zeit im bewegten System (s); Δt₀: Eigenzeit (s); l: gemessene Länge (m); l₀: Eigenlänge (m); v: Geschwindigkeit (m/s); c: Lichtgeschwindigkeit (m/s)
+parallaxe	r: Entfernung (pc); p: Parallaxe (Bogensekunden); pc: Parsec; Lj: Lichtjahr
+helligkeit	m: scheinbare Helligkeit (mag); M: absolute Helligkeit (mag); r: Entfernung (pc); E₁, E₂: Bestrahlungsstärken zweier Sterne (W/m²)
+strahlung	L: Leuchtkraft (W); R: Sternradius (m); σ = 5,670 · 10⁻⁸ W/(m²·K⁴): Stefan-Boltzmann-Konstante; T: Oberflächentemperatur (K); λ_max: Wellenlänge der stärksten Strahlung (m)
+umlauf	T_syn: synodische Umlaufzeit; T_sid: siderische Umlaufzeit des Planeten; T_Erde: siderische Umlaufzeit der Erde (alle in derselben Einheit, z. B. Jahre)
+cepheiden	M: absolute Helligkeit (mag); P: Periode des Helligkeitswechsels (d, Tage)
+hubble	v: Fluchtgeschwindigkeit (km/s); H₀ ≈ 70 km/(s·Mpc): Hubble-Konstante; r: Entfernung (Mpc)
+bahn	T: Umlaufzeit (s); G: Gravitationskonstante; M: Masse des Zentralkörpers (kg); r: Bahnradius (m); v: Bahngeschwindigkeit auf einer Kreisbahn (m/s); v_F: Fluchtgeschwindigkeit (m/s)
+masse2	T: Umlaufzeit (s); G: Gravitationskonstante; m₁, m₂: Massen der beiden Sterne (kg); a: große Halbachse der Relativbahn (m); a₁, a₂: Abstände vom gemeinsamen Schwerpunkt (m)
+stoffmenge	n: Stoffmenge (mol); m: Masse (g); M: molare Masse (g/mol); N: Teilchenzahl; N_A = 6,022 · 10²³ 1/mol: Avogadro-Konstante
+molvol	V: Volumen des Gases (L); n: Stoffmenge (mol); V_m: molares Volumen (L/mol)
+formel	N(A) : N(B): Anzahlverhältnis der Atome A und B; m: Masse im Stoff (g); M: molare Masse (g/mol)
+gleichung	Zahlen vor den Formeln: stöchiometrische Koeffizienten; tiefgestellte Zahlen: Anzahl der Atome im Teilchen
+stoffumsatz	n: Stoffmenge (mol); ν: Koeffizient in der Reaktionsgleichung; m: Masse (g); M: molare Masse (g/mol); A, B: zwei Stoffe der Reaktion
+oxzahl	Zahl über dem Elementsymbol: Oxidationszahl
+konz	c: Stoffmengenkonzentration (mol/L); n: Stoffmenge (mol); V: Volumen der Lösung (L); w: Massenanteil (ohne Einheit, oft in %); m: Masse (g)
+ph	pH: pH-Wert; c(H₃O⁺): Konzentration der Oxonium-Ionen (mol/L); pOH: pOH-Wert
+titration	c: Stoffmengenkonzentration (mol/L); V: Volumen (L) von Säure bzw. Base (für einprotonige Säuren und einwertige Basen)
+pks	K_S: Säurekonstante (mol/L); c: Gleichgewichtskonzentrationen (mol/L); HA: Säure; A⁻: korrespondierende Base; pK_S: negativer Zehnerlogarithmus von K_S
+puffer	pH: pH-Wert; pK_S: der Säure; c(A⁻): Konzentration der korrespondierenden Base (mol/L); c(HA): Konzentration der Säure (mol/L)
+mwg	K_c: Gleichgewichtskonstante; c: Gleichgewichtskonzentrationen (mol/L); a, b, c, d: Koeffizienten der Reaktionsgleichung aA + bB ⇌ cC + dD
+lp	K_L: Löslichkeitsprodukt; c(A⁺), c(B⁻): Ionenkonzentrationen in der gesättigten Lösung (mol/L)
+rgt	v: mittlere Reaktionsgeschwindigkeit (mol/(L·s)); Δc: Konzentrationsänderung (mol/L); Δt: Zeitspanne (s)
+enthalpie	Δ_rH: Reaktionsenthalpie (kJ/mol); Δ_fH: Standardbildungsenthalpien (kJ/mol)
+gibbs	ΔG: freie Reaktionsenthalpie (kJ/mol); ΔH: Reaktionsenthalpie (kJ/mol); T: Temperatur (K); ΔS: Reaktionsentropie (kJ/(mol·K))
+spannung	ΔE: Zellspannung (V); E: Elektrodenpotentiale (V)
+nernst	E: Elektrodenpotential (V); E⁰: Standardpotential (V); z: Anzahl der übertragenen Elektronen; c(Ox), c(Red): Konzentrationen der oxidierten und reduzierten Form (mol/L); gilt bei 25 °C
+faraday	Q: Ladung (C); n: Stoffmenge (mol); z: Ladungszahl der Ionen; F = 96 485 C/mol: Faraday-Konstante; I: Stromstärke (A); t: Zeit (s)
+beer	E: Extinktion (ohne Einheit); ε: molarer Extinktionskoeffizient (L/(mol·cm)); c: Konzentration (mol/L); d: Schichtdicke (cm)
+rf	R_f: Rf-Wert (zwischen 0 und 1, ohne Einheit)

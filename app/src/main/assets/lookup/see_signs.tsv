@@ -1,0 +1,324 @@
+group	A	Gebots- und Verbotszeichen
+sign	A.1	Überholverbot
+text	A.1	für alle Fahrzeuge / rechteckige weiße Tafel mit rotem Rand, rotem Schrägstrich und zwei senkrechten schwarzen Pfeilen / - Spitze nach oben;
+pic	A.1	see_gebotszeichen_a01a
+text	A.1	für Schleppverbände / rechteckige weiße Tafel mit rotem Rand, rotem Schrägstrich und zwei senkrechten schwarzen Doppelpfeilen / - Spitze nach oben;
+pic	A.1	see_gebotszeichen_a01b
+sign	A.2	Begegnungsverbot an Engstellen
+text	A.2	Engstellen, in denen das Begegnen verboten und die Vorfahrt nach § 25 Absatz 5 zu beachten ist: rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich und zwei senkrechten schwarzen Pfeilen - Spitzen entgegengesetzt
+pic	A.2	see_gebotszeichen_a02
+sign	A.3	Geschwindigkeitsbeschränkung
+text	A.3	Verbot, die angegebene Geschwindigkeit in der nachfolgenden Strecke zu überschreiten: quadratische weiße Tafeln mit rotem Rand und schwarzer Zahl, die die zulässige Höchstgeschwindigkeit durch das Wasser auf dem Nord-Ostsee-Kanal über Grund in Kilometern pro Stunde angibt (Beispiel: 12 km/h )
+pic	A.3	see_gebotszeichen_a03
+sign	A.4	Geschwindigkeitsbeschränkung wegen Gefährdung durch Sog oder Wellenschlag
+text	A.4	Verbot, in der nachfolgenden Strecke oder an der Stelle so schnell zu fahren, dass Gefährdungen durch Sog oder Wellenschlag eintreten: eine quadratische weiße Tafel mit rotem Rand, rotem Schrägstrich und zwei waagerechten schwarzen Wellenlinien
+pic	A.4	see_gebotszeichen_a04a
+text	A.4	oder / ein roter Zylinder
+pic	A.4	see_gebotszeichen_a04b
+text	A.4	oder / drei feste Lichter übereinander, das obere weiß, das mittlere rot, das untere weiß
+pic	A.4	see_gebotszeichen_a04c
+sign	A.5	Geschwindigkeitsbeschränkung vor Stellen mit Badebetrieb
+text	A.5	Verbot, vor Stellen mit erkennbarem Badebetrieb außerhalb des Fahrwassers in einem Abstand von weniger als 500 m von der jeweiligen Wasserlinie des Ufers mit einer Geschwindigkeit von mehr als 8 km (4,3 sm ) in der Stunde (Fahrt durch das Wasser) zu fahren: Stangen mit einem gelben liegenden Kreuz
+pic	A.5	see_gebotszeichen_a05
+sign	A.6	Einhalten eines Fahrabstandes
+text	A.6	Gebot, in der nachfolgenden Strecke einen Mindestabstand von dem Aufstellungsort des Zeichens einzuhalten: rechteckige weiße Tafel mit rotem Rand, deren eine Hälfte auf schwarzem Grund der dreieckig in die andere Hälfte auf der die Passierstelle liegt, weist, eine weiße Zahl zeigt, die den zu haltenden Abstand in Metern angibt (Beispiel 40 m von der in Fahrtrichtung rechten Seite)
+pic	A.6	see_gebotszeichen_a06
+sign	A.7	Anhalten vor beweglichen Brücken, Sperrwerken und Schleusen
+text	A.7	Gebot, vor beweglichen Brücken, Sperrwerken und Schleusen vor der Tafel anzuhalten, so lange die Durchfahrt nicht frei gegeben ist: quadratische weiße Tafel mit rotem Rand und einem waagerechten schwarzen Strich
+pic	A.7	see_gebotszeichen_a07
+sign	A.8	Ankerverbot
+text	A.8	Verbot, in einem Abstand von weniger als 300 m beiderseits der Linie, die die Tafeln verbindet oder die die Verlängerung der Verbindungslinie von Oberbake und Unterbake der Tafel an einem Ufer bildet, zu ankern und Anker, Trossen oder Ketten schleifen zu lassen (bei Entfernungs- und Streckenangaben nach Nummer 1c der Vorbemerkung gelten diese Angaben anstelle des beiderseitigen Absatndes von 300 m): rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich und umgekehrtem schwarzem Anker an beiden Ufern
+pic	A.8	see_gebotszeichen_a08a
+text	A.8	oder / an einem Ufer eine rechteckige weiße Tafel mit rotem Rand, rotem Schrägstrich und umgekehrtem schwarzem Anker und darüber eine weiße dreieckige Tafel mit rotem Rand - Spitze oben - als Unterbake sowie dahinter eine Stange mit einer weißen dreieckigen Tafel mit rotem Rand - Spitze unten - als Oberbake
+pic	A.8	see_gebotszeichen_a08b
+sign	A.9	Festmacheverbot
+text	A.9	Verbot, in der nachfolgenden Strecke an dem Ufer festzumachen, an dem die Tafel aufgestellt ist: quadratische weiße Tafel mit rotem Rand, rotem Schrägstrich und schwarzem Poller, um den eine Trosse gelegt ist
+pic	A.9	see_gebotszeichen_a09
+sign	A.10	Liegeverbot
+text	A.10	Verbot, in der nachfolgenden Strecke auf der Seite der Seeschifffahrtsstraße liegen zu bleiben (ankern oder festmachen), auf der das Zeichen steht: quadratische weiße Tafel mit rotem Rand, rotem Schrägstrich und einem schwarzen "P"
+pic	A.10	see_gebotszeichen_a10
+sign	A.11	Einhalten einer Fahrtrichtung
+text	A.11	Gebot, die durch den Pfeil angezeigte Richtung einzuschlagen: rechteckige weiße Tafel mit rotem Rand und waagerechtem schwarzem Pfeil
+pic	A.11	see_gebotszeichen_a11
+sign	A.12	Abgabe von Schallsignalen
+text	A.12	Gebot, an dieser Stelle das in dem zusätzlichen Teil angegebene Schallsignal zu geben: quadratische weiße Tafel mit rotem Rand und einem schwarzen Punkt
+pic	A.12	see_gebotszeichen_a12
+sign	A.13	Anhalten in Schleusen
+text	A.13	Gebot, vor den Tafeln an den Schleusenmauern anzuhalten, solange die Ausfahrt aus der Schleuse nicht freigegeben ist: senkrechter gelber Streifen an den Schleusenmauern vor den Schleusentoren vom Wasserspiegel bis zur Schleusenplattform, der auf der Schleusenplattform in einer Länge von 1 m weitergeführt ist
+pic	A.13	see_gebotszeichen_a13
+sign	A.14	Durchfahren von Brücken
+text	A.14	Verbot, die Brückenöffnung außerhalb des durch die beiden Tafeln begrenzten Raumes zu durchfahren (das Verbot gilt nicht für kleine Fahrzeuge im Sinne von § 10): zwei quadratische, auf der Spitze stehende rot-weiße Tafeln
+pic	A.14	see_gebotszeichen_a14
+sign	A.15	Ende einer Gebots- oder Verbotsstrecke in einer Richtung
+text	A.15	rechteckige blaue Tafel mit weißem Diagonalstreifen von links oben nach rechts unten
+pic	A.15	see_gebotszeichen_a15
+sign	A.16	Aufforderung zum Anhalten
+text	A.16	Gebot zum Anhalten durch Fahrzeuge des öffentlichen Dienstes: der als Lichtzeichen gegebene Buchstabe "L"
+pic	A.16	see_sichtzeichen_a16_ton
+text	A.16	oder / die Flagge "L" des Internationalen Signalbuches
+pic	A.16	see_sichtzeichen_a16_flagge
+sign	A.17	Gesperrte Wasserflächen
+text	A.17	Fahrverbot für Maschinenfahrzeuge, Wassermotorräder und Surffahrzeuge / Verbot für Maschinenfahrzeuge, Wassermotorräder und Surffahrzeuge, die wegen Badebetriebs gesperrten Wasserflächen zu befahren:
+pic	A.17	see_gebotszeichen_a17aa
+pic	A.17	see_gebotszeichen_a17ab
+pic	A.17	see_gebotszeichen_a17ac
+text	A.17	Farbe:
+text	A.17	bei Tonne / weiß mit einem - von oben gesehen - rechtwinkligen gelben Kreuz
+text	A.17	bei Stange / weiß mit einem breiten gelben Band / Form: Fasstonne, Kugeltonne oder Stange / Toppzeichen: Für Maschinenfahrzeuge geöffnete Durchfahrtschneisen können durch zusätzliche weiße Flaggen als Toppzeichen gekennzeichnet werden.
+text	A.17	Sperrgebiete / Verbot, die gesperrte Wasserfläche zu befahren - mit Ausnahme der berechtigten Fahrzeuge:
+pic	A.17	see_gebotszeichen_a17ba
+pic	A.17	see_gebotszeichen_a17bb
+pic	A.17	see_gebotszeichen_a17bc
+text	A.17	Farbe:
+text	A.17	bei Fasstonne und Leuchttonne / gelb mit einem - von oben gesehen - rechtwinkligen roten Kreuz
+text	A.17	bei Spierentonne und Stange / gelb mit einem breiten roten Band / Form: Fasstonne, Leuchttonne, Spierentonne oder Stange / Beschriftung: Nur auf Fasstonne und Leuchttonne mit schwarzen Buchstaben "Sperrgebiet" oder "Sperr-G". / Toppzeichen (wenn vorhanden): gelbes liegendes Kreuz. Spierentonne und Stange sind immer mit Toppzeichen versehen. / Feuer (wenn vorhanden): Farbe: gelb / Kennung: Fl/Blz., Oc (2)/Ubr. (2) oder Oc (3)/Ubr. (3).
+sign	A.18	Sperrung der gesamten Seeschifffahrtsstraße oder einer Teilstrecke
+text	A.18	Gebot, wegen Sperrung der Seeschifffahrtsstraße oder einer Teilstrecke vor dem Sichtzeichen anzuhalten:
+text	A.18	Dauernde Sperrung / drei Körperzeichen übereinander, oben ein schwarzer Ball, in der Mitte ein schwarzer Kegel - Spitze unten - unten ein schwarzer Kegel - Spitze oben -
+pic	A.18	see_gebotszeichen_a18aa
+text	A.18	oder / drei feste Lichter übereinander, das obere rot, das mittlere grün, das untere weiß.
+pic	A.18	see_gebotszeichen_a18ab
+text	A.18	Bei Sperrung einer Teilstrecke der Seeschifffahrtsstraße eine rechteckige rote Tafel mit waagerechtem weißem Streifen.
+pic	A.18	see_gebotszeichen_a18ac
+text	A.18	Vorübergehende Sperrung / Beginn: Schwenken eines roten Lichtes oder
+pic	A.18	see_gebotszeichen_a18ba
+text	A.18	einer roten Flagge
+pic	A.18	see_gebotszeichen_a18bb
+text	A.18	Ende: Schwenken eines grünen Lichtes oder
+pic	A.18	see_gebotszeichen_a18bc
+text	A.18	einer grünen Flagge
+pic	A.18	see_gebotszeichen_a18bd
+sign	A.19	Durchfahren beweglicher Brücken und Sperrwerke sowie Einfahren in Schleusen und Ausfahren sowie der Zufahrten von ihnen
+text	A.19	(Nord-Ostsee-Kanal siehe Zeichen A.21)
+text	A.19	Durchfahren/Einfahren verboten / (Brücken/Sperrwerk/Schleuse geschlossen) / ohne Einschränkungen: zwei feste rote Lichter nebeneinander
+pic	A.19	see_gebotszeichen_a19aa
+text	A.19	die Freigabe wird vorbereitet: (Die Herrenbrücke über die Trave darf von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe mit Sicherheit ausreicht). / ein festes rotes Licht
+pic	A.19	see_gebotszeichen_a19ab
+text	A.19	die Anlage (Brücke/Sperrwerk/Schleuse) kann unter Beachtung der Vorfahrt des Gegenverkehrs nach § 25 Absatz 5 von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe mit Sicherheit ausreicht: zusätzlich ein festes weißes Licht über dem linken roten Licht
+pic	A.19	see_gebotszeichen_a19ac
+text	A.19	die Hubbrücke steht in der ersten Hubstufe und kann von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe mit Sicherheit ausreicht: zusätzlich zwei feste weiße Lichter über den roten Lichtern
+pic	A.19	see_gebotszeichen_a19ad
+text	A.19	Durchfahren/Einfahren / (Brücke/Sperrwerk/Schleuse geöffnet. Hubbrücken dürfen jedoch nur von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe der letzten Hubstufe mit Sicherheit ausreicht.) / Gegenverkehr gesperrt: zwei feste grüne Lichter nebeneinander
+pic	A.19	see_gebotszeichen_a19ba
+text	A.19	Gegenverkehr, Vorfahrt nach § 25 Absatz 5 beachten: zusätzlich ein festes weißes Licht über dem linken grünen Licht
+pic	A.19	see_gebotszeichen_a19bb
+text	A.19	Ausfahren aus Schleusen / Ausfahren verboten / ein festes rotes Licht
+pic	A.19	see_gebotszeichen_a19ca
+text	A.19	Ausfahren: ein festes grünes Licht
+pic	A.19	see_gebotszeichen_a19cb
+text	A.19	Die Anlage ist für die Schifffahrt gesperrt: zwei feste rote Lichter übereinander
+pic	A.19	see_gebotszeichen_a19d
+sign	A.20	Einfahren in die Zufahrten zum Nord-Ostsee-Kanal
+text	A.20	(Nachstehende Regeln gelten nicht für Fahrzeuge der Strom- und Schifffahrtspolizei, Lotsenversetzfahrzeuge und Schlepper im Sinne des § 45 Satz 2 Nummer 4):
+text	A.20	Einfahren verboten: / ohne Einschränkungen: ein unterbrochenes rotes Licht
+pic	A.20	see_gebotszeichen_a20aa
+text	A.20	die Freigabe wird vorbereitet: ein unterbrochenes weißes Licht über einem unterbrochenen roten Licht
+pic	A.20	see_gebotszeichen_a20ab
+text	A.20	Einfahren / für Fahrzeuge mit Seelotsen: ein unterbrochenes grünes Licht
+pic	A.20	see_gebotszeichen_a20ba
+text	A.20	für Freifahrer: ein unterbrochenes weißes Licht über einem unterbrochenen grünen Licht
+pic	A.20	see_gebotszeichen_a20bb
+text	A.20	für Sportfahrzeuge: ein unterbrochenes weißes Licht
+pic	A.20	see_gebotszeichen_a20bc
+sign	A.21	Einfahren in die Schleusenvorhäfen und in die Schleusen des Nord-Ostsee-Kanals in Brunsbüttel und Kiel-Holtenau
+text	A.21	Nachstehende Regeln gelten nicht für Fahrzeuge der Strom- und Schifffahrtspolizei, Lotsenversetzfahrzeuge und Schlepper im Sinne des § 45 Satz 2 Nummer 4 für den Verkehr in den Vorhäfen. Die Lichter werden auf der Seite des Signalmastes gezeigt, auf der die Schleusenkammer liegt, für die die Einfahrt geregelt wird.
+text	A.21	Einfahren verboten / ohne Einschränkungen: ein unterbrochenes rotes Licht
+pic	A.21	see_gebotszeichen_a21aa
+text	A.21	die Freigabe wird vorbereitet: ein unterbrochenes weißes Licht über einem unterbrochenen roten Licht
+pic	A.21	see_gebotszeichen_a21ab
+text	A.21	Einfahren für Fahrzeuge mit Seelotsen / an der Mittelmauer festmachen: ein unterbrochenes grünes Licht
+pic	A.21	see_gebotszeichen_a21ba
+text	A.21	an der Seitenmauer festmachen: ein unterbrochenes weißes Licht neben einem unterbrochenen grünen Licht / (Das weiße Licht wird auf der Seite gezeigt, auf der die Seitenmauer liegt.)
+pic	A.21	see_gebotszeichen_a21bb
+text	A.21	Einfahren für Freifahrer / an der Mittelmauer festmachen: ein unterbrochenes weißes Licht über einem unterbrochenen grünen Licht
+pic	A.21	see_gebotszeichen_a21ca
+text	A.21	an der Seitenmauer festmachen: je ein unterbrochenes weißes Licht neben und über einem unterbrochenen grünen Licht / (Das weiße Licht neben dem grünen Licht wird auf der Seite gezeigt, auf der die Seitenmauer liegt.)
+pic	A.21	see_gebotszeichen_a21cb
+text	A.21	Einfahren für Sportfahrzeuge / ein unterbrochenes weißes Licht
+pic	A.21	see_gebotszeichen_a21d
+sign	A.22	Durchfahren der Weichengebiete des Nord-Ostsee-Kanals
+text	A.22	Einfahren in das Weichengebiet / (Die Lichter werden am Weicheneinfahrtsignalmast gezeigt.) / Einfahren verboten: ein rotes Funkellicht
+pic	A.22	see_gebotszeichen_a22aa
+text	A.22	Einfahren: / mit freier Durchfahrt kann gerechnet werden: ein unterbrochenes grünes Licht
+pic	A.22	see_gebotszeichen_a22ab
+text	A.22	mit Durchfahrtverbot für eine oder mehrere Verkehrsgruppen muss gerechnet werden: ein unterbrochenes weißes Licht
+pic	A.22	see_gebotszeichen_a22ac
+text	A.22	Ausfahren aus den Weichengebieten / (Die Lichter werden an den Weichenausfahrtsignalmasten gezeigt; die Lichter für Fahrzeuge der Verkehrsgruppen 1 und 2 unter 15 km/h und die Lichter für die Freigabe einer oder mehrerer Verkehrsgruppen werden allein oder zusätzlich seitlich neben den übrigen Lichtern gezeigt.) / Ausfahren verboten, / Weichengebietsgrenze darf nicht überfahren werden: / für Fahrzeuge der Verkehrsgruppen 1 und 2 unter 15 km/h: zwei weiße Gleichtaktlichter übereinander
+pic	A.22	see_gebotszeichen_a22ba
+text	A.22	für Fahrzeuge der Verkehrsgruppen 2 und höher: drei unterbrochene Lichter übereinander, das obere und das untere rot, das mittlere weiß
+pic	A.22	see_gebotszeichen_a22bb
+text	A.22	für Fahrzeuge der Verkehrsgruppen 3 und höher: ein unterbrochenes rotes Licht
+pic	A.22	see_gebotszeichen_a22bc
+text	A.22	für Fahrzeuge der Verkehrsgruppen 4 und höher: zwei unterbrochene rote Lichter übereinander
+pic	A.22	see_gebotszeichen_a22bd
+text	A.22	für Fahrzeuge der Verkehrsgruppen 5 und höher: drei unterbrochene Lichter übereinander, die beiden oberen rot, das untere weiß
+pic	A.22	see_gebotszeichen_a22be
+text	A.22	für Schleppverbände: ein unterbrochenes rotes Licht über einem unterbrochenen weißen Licht
+pic	A.22	see_gebotszeichen_a22bf
+text	A.22	für alle Fahrzeuge: drei unterbrochene rote Lichter übereinander
+pic	A.22	see_gebotszeichen_a22bg
+text	A.22	die Freigabe wird für eine oder mehrere Verkehrsgruppen in Kürze erfolgen: ein weißes Gleichtaktlicht
+pic	A.22	see_gebotszeichen_a22bh
+text	A.22	Ausfahren, für alle Fahrzeuge: ein unterbrochenes grünes Licht
+pic	A.22	see_gebotszeichen_a22bi
+sign	A.23	Verkehr beim Ölhafen Brunsbüttel
+text	A.23	Ausfahren aus dem Wendebecken vor dem Ölhafen in den Nord-Ostsee-Kanal / Ausfahren verboten / für alle Fahrzeuge: zwei feste rote Lichter nebeneinander
+pic	A.23	see_gebotszeichen_a23aa
+text	A.23	Fahrzeuge ohne Schlepperhilfe dürfen unter Beachtung der Vorfahrt des Verkehrs auf dem Nord-Ostsee-Kanal ausfahren: zwei feste rote Lichter nebeneinander und ein festes weißes Licht über dem linken roten Licht
+pic	A.23	see_gebotszeichen_a23ab
+text	A.23	Ausfahren: zwei feste grüne Lichter nebeneinander
+pic	A.23	see_gebotszeichen_a23ac
+text	A.23	Verkehr auf dem Nord-Ostsee-Kanal / beim Wendebecken / Weiterfahren verboten: zwei feste rote Lichter nebeneinander
+pic	A.23	see_gebotszeichen_a23ba
+text	A.23	Weiterfahren ohne Einschränkungen: zwei feste grüne Lichter nebeneinander
+pic	A.23	see_gebotszeichen_a23bb
+text	A.23	mit Verkehr aus dem Wendebecken ist zu rechnen: zwei feste grüne Lichter nebeneinander und ein festes weißes Licht über dem linken grünen Licht
+pic	A.23	see_gebotszeichen_a23bc
+sign	A.24	Ein- und Ausfahren Gieselaukanal und Toter Travearm (Altarm der Teerhofinsel)
+text	A.24	Ein- und Ausfahren verboten: ein festes rotes Licht
+pic	A.24	see_gebotszeichen_a24a
+text	A.24	Ein- und Ausfahren gestattet: kein besonderes Sichtzeichen
+sign	A.25	Einfahren in die Husumer Au
+text	A.25	Einfahren verboten: ein festes rotes Licht
+pic	A.25	see_gebotszeichen_a25
+sign	A.26	Einfahren in die Zufahrten zum Eidersperrwerk
+text	A.26	Einfahren verboten: ein rotes schnelles Funkellicht
+pic	A.26	see_gebotszeichen_a26
+group	B	Warn- und Hinweiszeichen
+sign	B.1	Fährstelle
+text	B.1	für freifahrende Fähren / eine rechteckige blaue Tafel mit weißem Symbol eines Fährschiffes
+pic	B.1	see_warnzeichen_b01a
+text	B.1	für nicht freifahrende Fähren / eine rechteckige blaue Tafel mit weißem Symbol eines Fährschiffes über einem waagerechten weißen Band
+pic	B.1	see_warnzeichen_b01b
+sign	B.2	Durchfahren von festen Brücken
+text	B.2	Öffnungen fester Brücken, deren Benutzung der Schifffahrt empfohlen wird:
+text	B.2	in beiden Richtungen befahrbar / eine quadratische auf der Spitze stehende gelbe Tafel
+pic	B.2	see_warnzeichen_b02a
+text	B.2	in einer Richtung befahrbar (Gegenverkehr gesperrt) / zwei quadratische auf der Spitze stehende gelbe Tafeln
+pic	B.2	see_warnzeichen_b02b
+sign	B.3	Fernsprechstelle
+text	B.3	Quadratische blaue Tafel mit weißem Symbol des Telefonhörers
+pic	B.3	see_warnzeichen_b03
+sign	B.4	Grenzen eines Weichengebietes am Nord-Ostsee-Kanal
+text	B.4	(§ 2 Absatz 1 Nummer 18 Buchstabe c) / Quadratische weiße Tafel mit schwarzem Rand / (Der Westteil der Weiche Audorf-Rade wird im Norden durch die Tonne 2/Obereider 1 begrenzt.)
+pic	B.4	see_warnzeichen_b04
+sign	B.5	Wasserski
+text	B.5	(§ 31 Absatz 1 Satz 1) / Wasserflächen im Fahrwasser, auf denen Wasserskilaufen erlaubt ist: rechteckige blaue Tafel mit dem weißen Symbol eines Wasserskiläufers
+pic	B.5	see_warnzeichen_b05
+sign	B.6	Außergewöhnliche Schifffahrtsbehinderung
+text	B.6	Bei Nacht: drei feste Lichter übereinander, die beiden oberen rot, das untere grün
+pic	B.6	see_warnzeichen_b06_nacht
+text	B.6	Am Tage: zwei schwarze Bälle übereinander und darunter ein schwarzer Kegel - Spitze unten
+pic	B.6	see_warnzeichen_b06_tag
+sign	B.7	Querströmung
+text	B.7	mit gefährlichen Querströmungen ist zu rechnen: zwei feste weiße senkrechte nebeneinander stehende Lichtbalken
+pic	B.7	see_warnzeichen_b07
+sign	B.8	Wassermotorräder
+text	B.8	(§ 31 Absatz 1 Satz 1) / Wasserflächen im Fahrwasser, auf denen das Fahren mit Wassermotorrädern erlaubt ist: rechteckige blaue Tafel mit dem weißen Symbol eines Wassermotorrades
+pic	B.8	see_warnzeichen_b08
+sign	B.9	Segelsurfbretter
+text	B.9	(§ 31 Absatz 1 Satz 1) / Wasserflächen im Fahrwasser, auf denen das Fahren mit Segelsurfbrettern erlaubt ist: rechteckige blaue Tafel mit dem weißen Symbol eines Segelsurfers
+pic	B.9	see_warnzeichen_b09
+sign	B.10	Kennzeichnung der Zufahrt zu Fahrwassern und der Mitte von Schifffahrtswegen
+text	B.10	Kennzeichnung der Zufahrt zu Fahrwassern von See aus sowie der Mitte von Schifffahrtswegen, sofern sie nicht durch Feuerschiffe, Großtonnen, Baken, Molen usw. erkennbar sind:
+pic	B.10	see_warnzeichen_b10a
+pic	B.10	see_warnzeichen_b10b
+text	B.10	Farbe: rote und weiße senkrechte Streifen / Form: Kugeltonne, Leuchttonne, Spierentonne oder Stange (gegebenenfalls ohne Farbe) / Beschriftung: fortlaufende Beschriftung und/oder Nummern, gegebenenfalls mit dem (auch abgekürzten) Namen des Fahrwassers / Toppzeichen (wenn vorhanden): roter Ball; Spierentonnen und Stangen sind immer mit Toppzeichen zu versehen / Feuer: (wenn vorhanden): / Farbe: weiß / Kennung: Iso/Glt. oder Oc/Ubr
+sign	B.11	Bezeichnung der Fahrwasserseiten
+text	B.11	(Laterale Zeichen)
+text	B.11	Steuerbordseite des Fahrwassers
+pic	B.11	see_warnzeichen_b11aa
+pic	B.11	see_warnzeichen_b11ab
+text	B.11	Farbe: grün / Form: Spitztonne, Leuchttonne oder Stange (gegebenenfalls ohne Farbe) / Beschriftung (wenn vorhanden): fortlaufende ungerade Nummern von See beginnend oder nach festgelegter Richtung gegebenenfalls mit einem angehängten kleinen Buchstaben, gegebenenfalls in Verbindung mit dem (auch abgekürzten) Namen des Fahrwassers / Toppzeichen (wenn vorhanden): grüner Kegel, Spitze oben, oder Besen abwärts / Stangen sind immer mit Toppzeichen versehen / Feuer (wenn vorhanden): / Farbe: grün / Kennung: Fl/Blz., Fl (2)/Blz. (2), / Oc (2)/Ubr. (2), / Oc (3)/Ubr. (3), Q/Fkl., / IQ/Fkl. unt. oder Iso/Glt.
+text	B.11	Backbordseite des Fahrwassers
+pic	B.11	see_warnzeichen_b11ba
+pic	B.11	see_warnzeichen_b11bb
+pic	B.11	see_warnzeichen_b11bc
+text	B.11	Farbe: rot / Form: Stumpftonne, Leuchttonne, Spierentonne, Stange (gegebenenfalls ohne Farbe) oder Pricke (ohne Farbe) / Beschriftung (wenn vorhanden): fortlaufende gerade Nummern von See beginnend oder nach festgelegter Richtung, gegebenenfalls mit einem angehängten kleinen Buchstaben, gegebenenfalls in Verbindung mit dem (auch abgekürzten) Namen des Fahrwassers / Toppzeichen (wenn vorhanden): roter Zylinder oder Besen aufwärts; / Stangen sind immer mit Toppzeichen versehen / Feuer (wenn vorhanden): / Farbe: rot / Kennung: Fl/Blz., Fl (2)/Blz. (2), / Oc (2)/Ubr. (2), / Oc (3)/Ubr. (3), Q/Fkl., / IQ/Fkl. unt. oder Iso/Glt.
+sign	B.13	Bezeichnung von abzweigenden oder einmündenden Fahrwassern
+text	B.13	Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers
+pic	B.13	see_warnzeichen_b13aa
+pic	B.13	see_warnzeichen_b13ab
+text	B.13	Farbe: grün mit einem waagerechten roten Band / Form: Spitztonne, Leuchttonne oder Stange / Beschriftung (wenn vorhanden): Unter der fortlaufenden ungeraden Nummer der Lateralbezeichnung des durchgehenden Fahrwassers, durch waagerechten Strich getrennt, der Name gegebenenfalls abgekürzt und die erste Nummer des abzweigenden oder die letzte Nummer des einmündenden Fahrwassers. / Toppzeichen: grüner Kegel, Spitze oben oder Besen abwärts / Feuer (wenn vorhanden): / Farbe: grün / Kennung: Fl (2+1)/Blz. (2+1)
+text	B.13	Backbordseite des durchgehenden Fahrwassers/Steuerbordseite des abzweigenden oder einmündenden Fahrwassers
+pic	B.13	see_warnzeichen_b13ba
+pic	B.13	see_warnzeichen_b13bb
+pic	B.13	see_warnzeichen_b13bc
+text	B.13	Farbe: rot mit einem waagerechten grünen Band / Form: Stumpftonne, Leuchttonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): Unter der fortlaufenden geraden Nummer der Lateralbezeichnung des durchgehenden Fahrwassers, durch waagerechten Strich getrennt, der Name gegebenenfalls abgekürzt und die erste Nummer des abzweigenden oder die letzte Nummer des einmündenden Fahrwassers. / Toppzeichen: roter Zylinder oder Besen aufwärts / Feuer (wenn vorhanden): / Farbe: rot / Kennung: Fl (2+1)/Blz. (2+1) / Die Positionen Steuerbordseite des durchgehenden Fahrwassers/Steuerbordseite des abzweigenden oder einmündenden Fahrwassers und Backbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers können mit lateralen Zeichen (Zeichen B.11) bezeichnet werden. Sie erhalten dann eine Beschriftung wie vorstehend beschrieben sowie ein Toppzeichen. / Außerdem können abzweigende oder einmündende Fahrwasser mit kardinalen Zeichen (Zeichen B.15) und der vorstehenden Beschriftung bezeichnet werden.
+sign	B.14	Reeden
+text	B.14	(§ 2 Absatz 1 Nummer 3)
+text	B.14	Kennzeichnung allgemeiner Reeden
+pic	B.14	see_warnzeichen_b14a
+text	B.14	Farbe: gelb / Form: Fasstonne oder Leuchttonne / Beschriftung: mit schwarzen Buchstaben ausgeschriebener oder abgekürzter Name der Reede und gegebenenfalls Nummer / Toppzeichen (wenn vorhanden): gelbes liegendes Kreuz / Feuer (wenn vorhanden): / Farbe: gelb / Kennung: Fl/Blz., Oc (2)/Ubr. (2) oder / Oc (3)/Ubr. (3) / Grenzt die Reede an die Steuerbord- oder Backbordseite eines Fahrwassers, so ist diese Seite der Reede mit der entsprechenden Fahrwasserbezeichnung gekennzeichnet (Zeichen B.11), die unter einem waagerechten Strich zusätzlich den ausgeschriebenen oder abgekürzten Namen der Reede und gegebenenfalls eine Nummer anzeigt.
+text	B.14	Kennzeichnung von Reeden für Fahrzeuge, die bestimmte gefährliche Güter befördern
+pic	B.14	see_warnzeichen_b14b
+text	B.14	Farbe: gelb / Form: Fasstonne / Beschriftung: großes schwarzes "P", gegebenenfalls mit Nummer / Toppzeichen (wenn vorhanden): gelbes liegendes Kreuz
+text	B.14	Kennzeichnung von Reeden für unter Quarantäne stehende Fahrzeuge
+pic	B.14	see_warnzeichen_b14c
+text	B.14	Farbe: gelb / Form: Fasstonne / Beschriftung: großes schwarzes "Q", gegebenenfalls mit Nummer / Toppzeichen (wenn vorhanden): gelbes liegendes Kreuz
+sign	B.15	Gefahrenstellen
+text	B.15	Allgemeine Gefahrenstellen ( z. B. Untiefen, Wracks, Buhnen und sonstige Schifffahrtshindernisse) / Eine allgemeine Gefahrenstelle ist in der Regel mit einem oder mehreren kardinalen Zeichen bezeichnet, die für die verschiedenen Quadranten den Bezug zur Lage der Gefahrenstelle angeben.
+pic	B.15	see_warnzeichen_b15
+text	B.15	Nord-Kardinal-Zeichen
+pic	B.15	see_warnzeichen_b15a
+text	B.15	Farbe: schwarz über gelb / Form: Leuchttonne, Bakentonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): Angabe des Bezuges, gegebenenfalls abgekürzt, und/oder Kompassrichtung / Toppzeichen: zwei schwarze Kegel übereinander, Spitzen oben / Feuer (wenn vorhanden): / Farbe: weiß / Kennung: VQ/SFkl. oder Q/Fkl.
+text	B.15	Ost-Kardinal-Zeichen
+pic	B.15	see_warnzeichen_b15b
+text	B.15	Farbe: schwarz mit einem breiten waagerechten gelben Band / Form: Leuchttonne, Bakentonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): Angabe des Bezuges, gegebenenfalls abgekürzt, und/oder Kompassrichtung / Toppzeichen: zwei schwarze Kegel übereinander, Spitzen voneinander / Feuer (wenn vorhanden): / Farbe: weiß / Kennung: VQ (3)/SFkl. (3) oder / Q (3)/Fkl. (3)
+text	B.15	Süd-Kardinal-Zeichen
+pic	B.15	see_warnzeichen_b15c
+text	B.15	Farbe: gelb über schwarz / Form: Leuchttonne, Bakentonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): Angabe des Bezuges, gegebenenfalls abgekürzt, und/oder Kompassrichtung / Toppzeichen: zwei schwarze Kegel übereinander, Spitzen unten / Feuer (wenn vorhanden): / Farbe: weiß / Kennung: VQ (6)+LFl/SFkl. (6)+Blk. oder / Q (6)+LFl/Fkl. (6)+Blk.
+text	B.15	West-Kardinal-Zeichen
+pic	B.15	see_warnzeichen_b15d
+text	B.15	Farbe: gelb mit einem breiten waagerechten schwarzen Band / Form: Leuchttonne, Bakentonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): Angabe des Bezuges, gegebenenfalls abgekürzt, und/oder Kompassrichtung / Toppzeichen: zwei schwarze Kegel übereinander, Spitzen zueinander / Feuer (wenn vorhanden): / Farbe: weiß / Kennung: VQ (9)/SFkl. (9) oder / Q (9)/Fkl. (9)
+text	B.15	Einzelgefahrenstellen
+pic	B.15	see_warnzeichen_b15e
+text	B.15	Die Gefahrenstelle kann an allen Seiten passiert werden. / Farbe: schwarz mit einem breiten waagerechten roten Band / Form: Leuchttonne, Bakentonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): Name der Gefahrenstelle / Toppzeichen: zwei schwarze Bälle übereinander / Feuer (wenn vorhanden): / Farbe: weiß / Kennung: Fl (2)/Blz. (2)
+text	B.15	Neue Gefahrenstellen / Bezeichnung wie allgemeine Gefahrenstellen oder Einzelgefahrenstellen, jedoch wegen besonderer Umstände mindestens ein Sichtzeichen doppelt und gegebenenfalls mit einer Radarantwortbake mit der Kennung "D" versehen.
+sign	B.16	Kennzeichnung besonderer Gebiete und Stellen
+text	B.16	Die Bedeutung ist den Seekarten oder anderen nautischen Veröffentlichungen zu entnehmen und gegebenenfalls auch aus der Beschriftung des Zeichens zu erkennen.
+pic	B.16	see_warnzeichen_b16
+text	B.16	Farbe: gelb / Form: beliebig, vorzugsweise Fasstonne, Leuchttonne, Spierentonne oder Stange / Beschriftung (wenn vorhanden): jeweilige Bedeutung in schwarzen Buchstaben / Toppzeichen (wenn vorhanden): gelbes liegendes Kreuz / Feuer (wenn vorhanden): / Farbe: gelb / Kennung: Fl/Blz., Oc (2)/Ubr. (2) oder / Oc (3)/Ubr. (3), / bei dem Beispiel g. nur Fl (5)/Blz. (5) / Beispiele:
+text	B.16	Warngebiet / Grenze eines Gebietes, vor dessen Befahren, z. B. wegen militärischer Übungen oder wegen Forschungs- und Vermessungsarbeiten, hydrographischer Untersuchungen und ähnlicher Arbeiten, gewarnt wird; / Beschriftung: "Warngebiet" oder "Warn-G." / Wenn das Warngebiet durch das Zeigen auf Grund besonderer Rechtsvorschriften eingeführter Sichtzeichen vorübergehend zum Sperrgebiet werden kann, tragen die Fasstonnen, Leuchttonnen, Spierentonnen oder Stangen ein Toppzeichen: gelbes liegendes Kreuz.
+text	B.16	Warnstelle / Stelle (z. B. für militärische Zwecke und für Forschungs- und Vermessungsarbeiten, hydrographische und ozeanographische Untersuchungen und ähnliche Arbeiten sowie die dazugehörigen Geräte), vor deren Annäherung oder Überfahren gewarnt wird; / Beschriftung / "Warnstelle" oder "Warn-St."
+text	B.16	Fischereigründe / Begrenzung von Fischereigründen, Schongebieten und Muschelkulturen sowie gegebenenfalls der Zufahrten zu ihnen; / Beschriftung: "Fischerei" oder "Fisch" / Toppzeichen: gelber Körper in Form eines Fisches.
+text	B.16	Baggerschüttstelle / Begrenzung eines Gebietes, in dem Baggergut verklappt wird; / Beschriftung: "Schüttstelle" oder "Schütt-St."
+text	B.16	Kabel und Rohrleitungen / Kennzeichnung von Trassen, Kabeln und Rohrleitungen; / Beschriftung: "Kabel", "K", "Pipeline" oder "Pipe".
+text	B.16	Gemessene Meile / Zeichen, die eine gemessene Meile bezeichnen; / Beschriftung: "Meile".
+text	B.16	Ozeanographische Messstation ( ODAS ) / Kennzeichnung schwimmender Einrichtungen, mit denen ozeanographische Daten gemessen werden; / Beschriftung: "ODAS" / Kennung: Fl (5)/Blz. (5)
+sign	B.17	Festmachetonne
+text	B.17	Tonne, an der festgemacht werden darf
+pic	B.17	see_warnzeichen_b17
+text	B.17	Farbe: gelb / Form: Fasstonne, Zylindertonne oder Tonne beliebiger Form / Beschriftung: mit schwarzen Buchstaben "Festmachen" oder " Festm. "
+group	C	Schallsignale
+sign	C.1	Anhalten
+text	C.1	von einem Fahrzeug des öffentlichen Dienstes / ein kurzer Ton, ein langer Ton, zwei kurze Töne
+pic	C.1	see_schallzeichen_c01
+sign	C.2	Durchfahren/Einfahren verboten
+text	C.2	(Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden) / vier kurze Töne
+pic	C.2	see_schallzeichen_c02
+sign	C.3	Durchfahren/Einfahren
+text	C.3	(Brücke, Sperrwerk, Schleuse geöffnet, Hubbrücken dürfen jedoch nur von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe der letzten Hubstufe mit Sicherheit ausreicht)
+text	C.3	für seewärts fahrende Fahrzeuge: zwei lange Töne, ein kurzer Ton, ein langer Ton
+pic	C.3	see_schallzeichen_c03a
+text	C.3	für binnenwärts fahrende Fahrzeuge: zwei lange Töne, zwei kurze Töne, ein langer Ton
+pic	C.3	see_schallzeichen_c03b
+sign	C.4	Sperrung der Seeschifffahrtsstraße
+text	C.4	zwei Gruppen von drei langen Tönen
+pic	C.4	see_schallzeichen_c04
+sign	C.5	Einfahren in die Zufahrten und Schleusen des Nord-Ostsee-Kanals von See
+text	C.5	Brunsbüttel (Neue Schleuse) / ein nach jeweils 7 Sekunden wiederkehrender Ton von 3 Sekunden Dauer
+pic	C.5	see_schallzeichen_c05a
+text	C.5	Kiel-Holtenau (Neue Schleuse) / in die rechte Schleusenkammer: ein nach jeweils 7 Sekunden wiederkehrender Ton von 3 Sekunden Dauer;
+pic	C.5	see_schallzeichen_c05ba
+text	C.5	in die linke Schleusenkammer: eine nach jeweils 5 Sekunden wiederkehrende Gruppe von zwei Tönen von je zwei Sekunden Dauer mit einer Unterbrechung von 1 Sekunde
+pic	C.5	see_schallzeichen_c05bb
+sign	C.6	Einfahren in die Schleusen des Nord-Ostsee-Kanals vom Kanal aus
+text	C.6	Brunsbüttel (Neue Schleuse) / in der rechten Schleusenkammer: dauernde Einzelschläge der Glocke
+pic	C.6	see_schallzeichen_c06aa
+text	C.6	in die linke Schleusenkammer: Doppelschläge der Glocke in Zwischenräumen von 4 Sekunden
+pic	C.6	see_schallzeichen_c06ab
+text	C.6	Kiel-Holtenau (Neue Schleuse) / in die rechte Schleusenkammer: Einzelschläge der Glocke alle 3 Sekunden
+pic	C.6	see_schallzeichen_c06ba
+text	C.6	in die linke Schleusenkammer: Doppelschläge der Glocke alle 3 Sekunden
+pic	C.6	see_schallzeichen_c06bb

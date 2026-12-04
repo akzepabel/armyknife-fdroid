@@ -1,0 +1,15 @@
+biquad	ax^4+bx^2+c=0\quad\text{with }z=x^2
+winkel	\alpha+\beta=180^\circ\ \text{(supplementary angles)}
+innenwinkel	\text{Triangle: }\alpha+\beta+\gamma=180^\circ\qquad\text{Quadrilateral: }360^\circ\qquad n\text{-gon: }(n-2)\cdot180^\circ
+thales	C\text{ on the circle over }[AB]\iff\gamma=\angle ACB=90^\circ
+trig	\sin\alpha=\frac{\text{opposite}}{\text{hypotenuse}}\qquad\cos\alpha=\frac{\text{adjacent}}{\text{hypotenuse}}\qquad\tan\alpha=\frac{\text{opposite}}{\text{adjacent}}
+test	\alpha=P(\text{type I error})\qquad\beta=P(\text{type II error})
+kurven	f'(x)=0\ \text{(extremum)}\qquad f''(x)=0\ \text{(inflection point)}
+gas	\frac{p\cdot V}{T}=\text{const.}\qquad T=\vartheta+273.15\,\mathrm{K}
+parallaxe	r=\frac{1}{p}\ \text{(r in pc, p in arcseconds)}\qquad 1\,\mathrm{pc}=3.26\,\mathrm{ly}
+umlauf	\frac{1}{T_{\text{syn}}}=\frac{1}{T_{\text{Erde}}}-\frac{1}{T_{\text{sid}}}\ \text{(outer planets)}
+konz	c=\frac{n}{V}\qquad w=\frac{m(\text{solute})}{m(\text{solution})}
+titration	c(\text{acid})\cdot V(\text{acid})=c(\text{base})\cdot V(\text{base})
+enthalpie	\Delta_rH=\sum\Delta_fH(\text{products})-\sum\Delta_fH(\text{reactants})
+spannung	\Delta E=E(\text{cathode})-E(\text{anode})
+rf	R_f=\frac{\text{distance travelled by the substance}}{\text{distance travelled by the solvent}}

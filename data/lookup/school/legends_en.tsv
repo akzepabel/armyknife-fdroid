@@ -1,0 +1,156 @@
+vorzeichen	a, b: any positive numbers
+rechengesetze	a, b, c: any numbers
+vorrang	a, b, c: any numbers
+primfaktor	Example: 60 as a product of prime numbers
+ggtkgv	ggT (GCF): greatest common factor; kgV (LCM): least common multiple; a, b: natural numbers
+kuerzen	a: numerator; b: denominator (b ≠ 0); k: number used to multiply or divide numerator and denominator (k ≠ 0)
+bruch	a, b: numerators; n: common denominator (n ≠ 0)
+bruchmal	a, c: numerators; b, d: denominators (not 0); d/c: reciprocal of c/d
+gemischt	2 ¾: mixed number (2 wholes and ¾); 11/4: the same value as an improper fraction
+dezimal	0.3̅: the 3 repeats indefinitely (repeating digit)
+potenz	a: base (a ≠ 0); m, n: exponents (powers)
+wurzel	a, b: radicands (a, b ≥ 0); n: root index
+prozent	W: percentage value; G: base value; p: percentage rate (in %)
+zinsen	Z: interest (€); K: principal (€); p: interest rate (in % per year); K₀: initial principal (€); Kₙ: principal after n years (€); n: number of years
+log	a: base (a > 0, a ≠ 1); b, u, v: positive numbers; x: exponent; r: any number
+binom	a, b: any numbers or terms
+ausmult	a, b, c, d: any numbers or terms
+lingl	x: unknown; a, b, c: known numbers (a ≠ 0)
+umstellen	Example: v speed, s distance, t time
+ungl	a, b, c: numbers; "<": less than; ">": greater than
+lgs	x, y: unknowns; a₁, b₁, c₁, a₂, b₂, c₂: known numbers
+quadrat	x: unknown; a, b, c: coefficients (a ≠ 0); x₁, x₂: solutions; b² − 4ac: discriminant D
+biquad	x: unknown; a, b, c: coefficients (a ≠ 0); z: auxiliary variable for x²
+bruchgl	x: unknown in the denominator (x ≠ 0); a, b: known numbers
+expgl	a: base (a > 0, a ≠ 1); b: positive number; x: sought exponent; lg: common logarithm
+linfkt	m: slope; t: y-intercept; (x₁|y₁), (x₂|y₂): two points on the line
+nullst	f, g: functions; x: position; f(x) = 0: zero; f(x) = g(x): intersection of two graphs
+quadfkt	a: scale factor (a ≠ 0); b, c: coefficients; S(d|e): vertex
+potfkt	a: scale factor; n: exponent
+expfkt	b: initial value (f(0)); a: growth factor (a > 0, a ≠ 1); x: variable in the exponent
+trigfkt	a: amplitude; b: factor determining the period; c: shift in the x-direction; d: shift in the y-direction; T: period
+umkehr	f: function; f⁻¹: inverse function
+elnfkt	e ≈ 2.718: Euler's number; ln: natural logarithm (base e); ′: derivative
+winkel	α, β: angles (°)
+innenwinkel	α, β, γ: interior angles of the triangle (°); n: number of vertices
+rechteck	A: area (m²); u: perimeter (m); a, b: side lengths (m)
+vierecke	A: area (m²); g: base (m); h: height (m); a, c: parallel sides of the trapezoid (m)
+kreis	u: circumference (m); A: area (m²); r: radius (m); π ≈ 3.14159
+pythagoras	a, b: legs (m); c: hypotenuse, the side opposite the right angle (m)
+thales	A, B: endpoints of a circle's diameter; C: any other point on the circle; γ: angle at C in triangle ABC, opposite the diameter. If C is on the circle, γ = 90°; conversely, every point C with γ = 90° lies on this circle (Thales circle).
+strahlen	Z: vertex (intersection of the rays); A, B: points on the rays; A′, B′: points on the parallel lines; ZA etc.: segment lengths
+trig	α: angle in the right triangle; opposite side: side opposite α; adjacent side: leg next to α; hypotenuse: side opposite the right angle
+sinsatz	a, b, c: sides (m); α, β, γ: the respective opposite angles (°)
+bogen	α: angle in degrees (°); x: angle in radians (rad)
+quader	V: volume (m³); O: surface area (m²); a: length, b: width, c: height (m)
+prisma	V: volume (m³); G: base area (m²); h: height (m); r: radius (m); O: surface area (m²)
+pyramide	V: volume (m³); G: base area (m²); h: height (m); r: radius of the base circle (m)
+kugel	V: volume (m³); O: surface area (m²); r: radius (m)
+haeufig	h: relative frequency; H: absolute frequency; n: number of all values (sample size)
+mittel	x̄: arithmetic mean; x₁ … xₙ: the values; n: number of values
+laplace	P(E): probability of event E; |E|: number of favorable outcomes; |Ω|: number of all possible outcomes
+pfad	p₁, p₂: probabilities on the branches of a path; P₁, P₂: probabilities of different paths
+vierfeld	P_A(B): probability of B given A; P(A ∩ B): probability that A and B occur; P(A): probability of A
+unabh	A, B: events; P(A ∩ B): probability that A and B occur
+kombi	n: number of elements; k: number of selected elements; n!: n factorial = 1 · 2 · … · n
+binvert	X: number of successes; n: number of trials; k: desired number of successes; p: probability of success
+erwart	E(X), μ: expected value; xᵢ: values of the random variable; σ: standard deviation; n: number of trials; p: probability of success
+sigma	μ: expected value; σ: standard deviation; X: normally distributed random variable
+test	α: significance level = probability of a type 1 error (H₀ rejected although true); β: probability of a type 2 error (H₀ retained although false)
+diffq	m: average rate of change; f′(x₀): derivative at x₀; h: interval approaching 0
+ableitregeln	n: exponent; c: constant; f, g: functions; ′: derivative
+produktregel	u, v: functions; ′: derivative; u(v(x)): composite function (outer u, inner v)
+tangente	t: tangent; x₀: point of tangency; f(x₀): function value; f′(x₀): slope of the tangent
+kurven	f′: first derivative; f″: second derivative
+newton	xₙ: current approximation; xₙ₊₁: next approximation; f′: derivative
+extrem	A(x): objective function (the quantity to be optimized); A′: its derivative
+vektor	A, B: points; A⃗, B⃗: their position vectors; a₁, a₂, a₃: coordinates of a⃗; |a⃗|: length (magnitude)
+skalar	a⃗, b⃗: vectors; a₁ … b₃: their coordinates; φ: angle between the vectors
+kreuz	a⃗, b⃗: vectors; a₁ … b₃: their coordinates
+gerade	X⃗: position vector of any point; A⃗: position vector of a point on the line; u⃗: direction vector; λ: parameter; n⃗: normal vector
+abstand	d: distance; P⃗: position vector of the point; A⃗: position vector of a point on the plane; n⃗: normal vector of the plane
+kugelgl	X⃗: position vector of a point on the sphere; M⃗: position vector of the center; r: radius
+geschw	v: speed (m/s); s: distance (m); t: time (s)
+beschl	a: acceleration (m/s²); Δv: change in velocity (m/s); Δt: time interval (s)
+gleichbeschl	s: distance (m); a: acceleration (m/s²); t: time (s); v: velocity (m/s); v₀: initial velocity (m/s)
+fall	s: distance fallen (m); g ≈ 9.81 m/s²: acceleration due to gravity; t: fall time (s); v: velocity (m/s)
+wurf	x: horizontal distance (m); y: vertical distance (m); v₀: launch velocity (m/s); t: time (s); g ≈ 9.81 m/s²
+dichte	ρ: density (kg/m³); m: mass (kg); V: volume (m³)
+gewicht	F_G: weight (N); m: mass (kg); g ≈ 9.81 N/kg: gravitational field strength
+hooke	F: force (N); D: spring constant (N/m); s: extension of the spring (m)
+newton2	F: force (N); m: mass (kg); a: acceleration (m/s²)
+kraefte	F_res: resultant force (N); F₁, F₂: perpendicular forces (N); F_H: force down the slope (N); F_G: weight (N); α: angle of inclination (°)
+impuls	p: momentum (kg·m/s); m: mass (kg); v: velocity before the collision (m/s); v′: velocity after the collision (m/s)
+kreisbew	ω: angular velocity (1/s); T: period of revolution (s); v: tangential speed (m/s); r: radius (m); F_Z: centripetal force (N); m: mass (kg)
+gravitation	F: gravitational force (N); G = 6.674 · 10⁻¹¹ m³/(kg·s²): gravitational constant; m₁, m₂: masses (kg); r: distance between centers of mass (m)
+kepler	T₁, T₂: orbital periods (s); a₁, a₂: semimajor axes of the orbits (m)
+druck	p: pressure (Pa = N/m²); F: force (N); A: area (m²)
+schweredruck	p: hydrostatic pressure (Pa); ρ: density of the liquid (kg/m³); g ≈ 9.81 N/kg; h: depth (m); F_A: buoyant force (N); ρ_Fl: density of the liquid (kg/m³); V: displaced volume (m³)
+arbeit	W: work (J); F: force in the direction of displacement (N); s: displacement (m)
+energie	E_pot: gravitational potential energy (J); E_kin: kinetic energy (J); m: mass (kg); g ≈ 9.81 N/kg; h: height (m); v: speed (m/s)
+leistung	P: power (W); W: work (J); E: energy (J); t: time (s)
+wirkung	η: efficiency (dimensionless, often in %); E_nutz: useful energy (J); E_zu: input energy (J)
+waerme	Q: heat (J); c: specific heat capacity (J/(kg·K)); m: mass (kg); Δϑ: temperature change (K)
+gas	p: pressure (Pa); V: volume (m³); T: absolute temperature (K); ϑ: temperature in °C
+strom	I: electric current (A); Q: charge (C); t: time (s)
+ohm	R: resistance (Ω); U: voltage (V); I: electric current (A)
+schaltung	R: total resistance (Ω); R₁, R₂: individual resistances (Ω)
+eleistung	P: power (W); U: voltage (V); I: electric current (A); E: energy (J or kWh); t: time (s or h)
+trafo	U₁, U₂: voltage across primary and secondary coils (V); N₁, N₂: numbers of turns; I₁, I₂: electric currents (A)
+efeld	E: electric field strength (N/C = V/m); F: force (N); q: charge (C); U: voltage (V); d: plate separation (m)
+coulomb	F: force (N); ε₀ = 8.854 · 10⁻¹² C²/(N·m²): vacuum permittivity; Q₁, Q₂: charges (C); r: distance (m)
+kondensator	C: capacitance (F); Q: charge (C); U: voltage (V); ε₀: vacuum permittivity; εᵣ: relative permittivity (dimensionless); A: plate area (m²); d: plate separation (m); E: stored energy (J)
+bfeld	F: force (N); q: charge (C); v: velocity perpendicular to the field (m/s); B: magnetic flux density (T); I: electric current (A); l: length of conductor in the field (m)
+teilchenb	r: radius of the path (m); m: mass (kg); v: speed (m/s); q: charge (C); B: magnetic flux density (T); E: electric field strength (V/m)
+induktion	U_ind: induced voltage (V); N: number of turns; ΔΦ: change in magnetic flux (Wb = V·s); Δt: time interval (s); B: magnetic flux density (T); A: area (m²)
+spule	L: inductance (H); μ₀ = 1.257 · 10⁻⁶ V·s/(A·m): magnetic constant; μᵣ: relative permeability; N: number of turns; A: cross-sectional area (m²); l: length (m); U: voltage (V); ΔI/Δt: change in electric current per unit time (A/s)
+rcglied	U(t): voltage at time t (V); U₀: initial voltage (V); R: resistance (Ω); C: capacitance (F); τ: time constant (s)
+wechsel	X_L: inductive reactance (Ω); X_C: capacitive reactance (Ω); ω = 2πf: angular frequency (1/s); L: inductance (H); C: capacitance (F)
+brechung	n₁, n₂: refractive indices of the two media (dimensionless); α: angle of incidence (°); β: angle of refraction (°)
+linse	f: focal length (m); g: object distance (m); b: image distance (m); B: image height (m); G: object height (m)
+schwingung	y(t): displacement (m); ŷ: amplitude (m); ω: angular frequency (1/s); T: period (s); m: mass (kg); D: spring constant (N/m)
+lc	T: period (s); L: inductance (H); C: capacitance (F)
+welle	c: wave speed (m/s); λ: wavelength (m); f: frequency (Hz); T: period (s); ŷ: amplitude (m); x: position (m); t: time (s)
+interferenz	Δs: path difference (m); k: order of the maximum; λ: wavelength (m); d: slit or grating spacing (m); aₖ: distance of the k-th maximum from the center (m); e: slit–screen distance (m); αₖ: angle to the k-th maximum (°)
+bragg	d: spacing between lattice planes (m); ϑ: Bragg angle (°); k: order; λ: wavelength (m)
+doppler	f′: observed frequency (Hz); f: source frequency (Hz); c: speed of sound (m/s); v: source velocity (m/s); −: source approaches, +: source moves away
+schall	L: sound level (dB); I: sound intensity (W/m²); I₀ = 10⁻¹² W/m²: threshold of hearing
+kern	A: mass number (number of nucleons); Z: atomic number (number of protons); N: number of neutrons
+zerfall	N(t): number of undecayed nuclei; N₀: initial number; t: time (s); T₁/₂: half-life (s); A: activity (Bq); λ: decay constant (1/s)
+dosis	D: absorbed dose (Gy = J/kg); E: absorbed energy (J); m: mass (kg); H: equivalent dose (Sv); w_R: radiation weighting factor (dimensionless)
+masse	E: energy (J); m: mass (kg); c = 3.00 · 10⁸ m/s: speed of light; E_B: binding energy (J); Δm: mass defect (kg)
+photon	E: photon energy (J); h = 6.626 · 10⁻³⁴ J·s: Planck constant; f: frequency (Hz); W_A: work function (J); E_kin: kinetic energy of the electron (J)
+debroglie	λ: de Broglie wavelength (m); h: Planck constant (J·s); p: momentum (kg·m/s); m: mass (kg); v: velocity (m/s)
+unschaerfe	Δx: position uncertainty (m); Δp: momentum uncertainty (kg·m/s); h: Planck constant (J·s)
+topf	Eₙ: energy in the n-th state (J); h: Planck constant (J·s); m: mass of the particle (kg); L: width of the well (m); n = 1, 2, 3, …: quantum number
+wasserstoff	Eₙ: energy of the electron in the n-th state (eV); n = 1, 2, 3, …: principal quantum number; 1 eV = 1.602 · 10⁻¹⁹ J
+relativ	Δt: measured time in the moving frame (s); Δt₀: proper time (s); l: measured length (m); l₀: proper length (m); v: velocity (m/s); c: speed of light (m/s)
+parallaxe	r: distance (pc); p: parallax (arcseconds); pc: parsec; Lj (ly): light-year
+helligkeit	m: apparent magnitude (mag); M: absolute magnitude (mag); r: distance (pc); E₁, E₂: irradiances of two stars (W/m²)
+strahlung	L: luminosity (W); R: stellar radius (m); σ = 5.670 · 10⁻⁸ W/(m²·K⁴): Stefan–Boltzmann constant; T: surface temperature (K); λ_max: wavelength of peak radiation (m)
+umlauf	T_syn: synodic orbital period; T_sid: sidereal orbital period of the planet; T_Erde: sidereal orbital period of Earth (all in the same unit, e.g. years)
+cepheiden	M: absolute magnitude (mag); P: period of brightness variation (d, days)
+hubble	v: recession velocity (km/s); H₀ ≈ 70 km/(s·Mpc): Hubble constant; r: distance (Mpc)
+bahn	T: orbital period (s); G: gravitational constant; M: mass of the central body (kg); r: orbital radius (m); v: speed in a circular orbit (m/s); v_F: escape velocity (m/s)
+masse2	T: orbital period (s); G: gravitational constant; m₁, m₂: masses of the two stars (kg); a: semimajor axis of the relative orbit (m); a₁, a₂: distances from the common center of mass (m)
+stoffmenge	n: amount of substance (mol); m: mass (g); M: molar mass (g/mol); N: number of particles; N_A = 6.022 · 10²³ 1/mol: Avogadro constant
+molvol	V: volume of the gas (L); n: amount of substance (mol); V_m: molar volume (L/mol)
+formel	N(A) : N(B): ratio of the numbers of atoms A and B; m: mass in the substance (g); M: molar mass (g/mol)
+gleichung	Numbers before the formulas: stoichiometric coefficients; subscript numbers: number of atoms in the particle
+stoffumsatz	n: amount of substance (mol); ν: coefficient in the reaction equation; m: mass (g); M: molar mass (g/mol); A, B: two substances in the reaction
+oxzahl	Number above the element symbol: oxidation number
+konz	c: molar concentration (mol/L); n: amount of substance (mol); V: volume of the solution (L); w: mass fraction (dimensionless, often in %); m: mass (g)
+ph	pH: pH value; c(H₃O⁺): concentration of hydronium ions (mol/L); pOH: pOH value
+titration	c: molar concentration (mol/L); V: volume (L) of acid or base (for monoprotic acids and monovalent bases)
+pks	K_S: acid dissociation constant (mol/L); c: equilibrium concentrations (mol/L); HA: acid; A⁻: conjugate base; pK_S: negative common logarithm of K_S
+puffer	pH: pH value; pK_S: of the acid; c(A⁻): concentration of the conjugate base (mol/L); c(HA): concentration of the acid (mol/L)
+mwg	K_c: equilibrium constant; c: equilibrium concentrations (mol/L); a, b, c, d: coefficients of the reaction equation aA + bB ⇌ cC + dD
+lp	K_L: solubility product; c(A⁺), c(B⁻): ion concentrations in the saturated solution (mol/L)
+rgt	v: average reaction rate (mol/(L·s)); Δc: concentration change (mol/L); Δt: time interval (s)
+enthalpie	Δ_rH: reaction enthalpy (kJ/mol); Δ_fH: standard enthalpies of formation (kJ/mol)
+gibbs	ΔG: Gibbs free energy of reaction (kJ/mol); ΔH: reaction enthalpy (kJ/mol); T: temperature (K); ΔS: reaction entropy (kJ/(mol·K))
+spannung	ΔE: cell voltage (V); E: electrode potentials (V)
+nernst	E: electrode potential (V); E⁰: standard potential (V); z: number of transferred electrons; c(Ox), c(Red): concentrations of the oxidized and reduced forms (mol/L); applies at 25 °C
+faraday	Q: charge (C); n: amount of substance (mol); z: charge number of the ions; F = 96 485 C/mol: Faraday constant; I: electric current (A); t: time (s)
+beer	E: absorbance (dimensionless); ε: molar absorption coefficient (L/(mol·cm)); c: concentration (mol/L); d: path length (cm)
+rf	R_f: Rf value (between 0 and 1, dimensionless)

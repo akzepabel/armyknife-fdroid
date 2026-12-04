@@ -1,0 +1,7 @@
+SELECT ?p ?v (SAMPLE(?de) AS ?nameDe) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?mul) AS ?nameMul) (SAMPLE(?any) AS ?nameAny) WHERE {
+  ?p wdt:P3035 ?v .
+  OPTIONAL { ?p rdfs:label ?de FILTER(LANG(?de) = "de") }
+  OPTIONAL { ?p rdfs:label ?en FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?p rdfs:label ?mul FILTER(LANG(?mul) = "mul") }
+  OPTIONAL { ?p rdfs:label ?any }
+} GROUP BY ?p ?v

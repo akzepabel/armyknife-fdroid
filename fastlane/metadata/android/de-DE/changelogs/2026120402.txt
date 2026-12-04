@@ -1,0 +1,3 @@
+Binnenschifffahrt auf Englisch: Zeichen, Lichter und Schallzeichen zeigen jetzt die Bilder der deutschen Verordnung mit unserer englischen Übersetzung. Aus (c) wird im Text kein © mehr, aus -> kein Pfeil. Open-Source-Lizenzen: Die Lizenz von Army Knife selbst (GPL 3.0 oder neuer) steht jetzt dabei.
+
+Kleine Änderungen hinter den Kulissen; in der App ändert sich nichts.
