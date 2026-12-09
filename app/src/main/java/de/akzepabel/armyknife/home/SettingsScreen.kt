@@ -1,6 +1,14 @@
 package de.akzepabel.armyknife.home
 
+import android.Manifest
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Build
+import android.provider.Settings
 import androidx.activity.compose.LocalActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -26,6 +34,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -45,6 +54,7 @@ import de.akzepabel.armyknife.Feedback
 import de.akzepabel.armyknife.R
 import java.io.File
 import de.akzepabel.armyknife.tools.LocationSettings
+import de.akzepabel.armyknife.tools.hasAnyLocationPermission
 import de.akzepabel.armyknife.tools.lookup.UnicodeFonts
 import de.akzepabel.armyknife.tools.money.CurrencyRates
 import de.akzepabel.armyknife.tools.timer.TimerSound
@@ -130,6 +140,7 @@ fun SettingsScreen(layout: HomeLayout, onDone: () -> Unit, onOpen: (String) -> U
                     picture = Tool.TIMER.picture,
                     onClick = { onOpen(SettingsRoutes.TIMER_SOUND) },
                 )
+                SunWidgetLocationRow()
             }
 
             SettingsGroup(stringResource(R.string.settings_internet)) {
@@ -204,11 +215,15 @@ private fun SettingNavRow(title: String, value: String, onClick: () -> Unit, hin
 
 /** A switch with its title and what it does; [extra] adds a line of state under the hint. */
 @Composable
-private fun SettingSwitchRow(title: String, hint: String, checked: Boolean, onChange: (Boolean) -> Unit, extra: String? = null) {
+private fun SettingSwitchRow(title: String, hint: String, checked: Boolean, onChange: (Boolean) -> Unit, extra: String? = null, @DrawableRes picture: Int? = null) {
     Row(
         Modifier.fillMaxWidth().padding(start = 16.dp, end = 12.dp, top = 16.dp, bottom = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        if (picture != null) {
+            ToolPicture(picture, 32.dp)
+            Box(Modifier.size(12.dp))
+        }
         Column(Modifier.weight(1f).padding(end = 12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(title, style = RowTitle, color = appColors.text)
             Text(hint, style = RowHint, color = appColors.muted)
@@ -259,6 +274,48 @@ private fun CurrencyRow() {
         }
     }
     SettingSwitchRow(stringResource(R.string.currency_setting), stringResource(R.string.currency_setting_hint), enabled, CurrencyRates::setEnabled, extra = line)
+}
+
+/**
+ * "Here" in the Sun widget while the app is closed. The switch is the background location
+ * permission itself, from Android 10 on (before, the foreground one already covers the widget).
+ * On asks for location first if the app hasn't got it, then for "Allow all the time" (from
+ * Android 11 on the system's own page). After a refusal, and to switch it off, it opens the app's
+ * system settings, as the app can't ask again or give a permission back itself.
+ */
+@Composable
+private fun SunWidgetLocationRow() {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return
+    val context = LocalContext.current
+    fun granted() = context.checkSelfPermission(Manifest.permission.ACCESS_BACKGROUND_LOCATION) == PackageManager.PERMISSION_GRANTED
+    var on by remember { mutableStateOf(granted()) }
+    var refused by rememberSaveable { mutableStateOf(false) }
+    val background = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
+        on = granted()
+        refused = !on
+    }
+    val foreground = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
+        if (hasAnyLocationPermission(context)) background.launch(Manifest.permission.ACCESS_BACKGROUND_LOCATION) else refused = true
+    }
+    // back from the system settings: show what was chosen there
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        on = granted()
+        if (on) refused = false
+    }
+    SettingDivider()
+    SettingSwitchRow(
+        stringResource(R.string.sun_widget_location_setting),
+        stringResource(R.string.sun_widget_location_setting_hint),
+        on,
+        onChange = { want ->
+            when {
+                !want || refused -> context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null)))
+                !hasAnyLocationPermission(context) -> foreground.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))
+                else -> background.launch(Manifest.permission.ACCESS_BACKGROUND_LOCATION)
+            }
+        },
+        picture = Tool.SUN.picture,
+    )
 }
 
 /** The app's version, and the open-source licences of what it ships. */

@@ -26,6 +26,9 @@
          Shown on screen, copied or shared only when tapped; never sent by the app. -->
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Sun widget: "Here" follows the phone's last position while the app is closed. Asked for only
+         when its switch in Settings is turned on; the widget never requests a position itself. -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
     <uses-feature android:name="android.hardware.location.gps" android:required="false" />
 
     <!-- Every tool is optional hardware-wise: tools whose hardware is missing are hidden. -->

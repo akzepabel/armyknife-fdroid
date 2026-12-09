@@ -42,6 +42,10 @@ import kotlinx.coroutines.flow.asStateFlow
 fun hasLocationPermission(context: Context) =
     context.checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
 
+/** Precise or approximate: enough for the phone's last known position, as "Here" in Sun takes it. */
+fun hasAnyLocationPermission(context: Context) = hasLocationPermission(context) ||
+    context.checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+
 /** Milliseconds since the fix was taken. */
 fun Location.ageMillis() = SystemClock.elapsedRealtime() - elapsedRealtimeNanos / 1_000_000
 
@@ -83,7 +87,7 @@ object LocationSettings {
 /** The newest cached fix from any provider, without requesting a new one. */
 @SuppressLint("MissingPermission")
 fun freshestKnownLocation(context: Context): Location? = runCatching {
-    if (!hasLocationPermission(context)) return@runCatching null
+    if (!hasAnyLocationPermission(context)) return@runCatching null
     val manager = context.getSystemService(LocationManager::class.java) ?: return@runCatching null
     manager.getProviders(false).mapNotNull { provider ->
         runCatching { manager.getLastKnownLocation(provider) }.getOrNull()

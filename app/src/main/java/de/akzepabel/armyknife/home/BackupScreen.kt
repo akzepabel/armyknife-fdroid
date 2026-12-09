@@ -125,14 +125,15 @@ fun BackupScreen(onBack: () -> Unit) {
                     }
                 }
             }
-            if (page == BackupPage.Import && imported != null) Segmented(ImportMode.entries, mode, { mode = it },
-                label = { stringResource(if (it == ImportMode.Add) R.string.backup_add else R.string.backup_replace) }, modifier = Modifier.fillMaxWidth())
             status?.let { Text(stringResource(it), style = AppType.body, color = appColors.text) }
         }
+        // Below the list, not in it: Add or Replace stays in sight next to the button it changes.
         if (page == BackupPage.Export) {
-            PillButton(stringResource(R.string.backup_export), { if (chosen.isNotEmpty() && !busy) save.launch("armyknife-${LocalDate.now()}.json") }, height = 56.dp)
+            PillButton(stringResource(R.string.backup_export), { if (chosen.isNotEmpty() && !busy) save.launch("armyknife-${LocalDate.now()}.json") }, Modifier.padding(top = 12.dp), height = 56.dp)
         } else if (imported != null) {
-            PillButton(stringResource(R.string.backup_import), { if (chosen.isNotEmpty() && !busy) { if (mode == ImportMode.Replace) confirm = true else performImport() } }, height = 56.dp)
+            Segmented(ImportMode.entries, mode, { mode = it },
+                label = { stringResource(if (it == ImportMode.Add) R.string.backup_add else R.string.backup_replace) }, modifier = Modifier.fillMaxWidth().padding(top = 12.dp))
+            PillButton(stringResource(R.string.backup_import), { if (chosen.isNotEmpty() && !busy) { if (mode == ImportMode.Replace) confirm = true else performImport() } }, Modifier.padding(top = 12.dp), height = 56.dp)
         }
     }
 }

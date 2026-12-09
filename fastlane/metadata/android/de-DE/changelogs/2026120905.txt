@@ -1,0 +1,3 @@
+Neuer Schalter in den Einstellungen: „Ort im Sonnen-Widget aktuell halten“. Mit dem Standortzugriff „Immer zulassen“ wandert „Hier“ im Sonnen-Widget mit, ohne dass du die App öffnest.
+Daten sichern: Sicherungen mit Einstellungen von Schild, Pomodoro oder Vortrag oder mit laufenden Pomodoro- und Vortrag-Timern lassen sich wieder importieren.
+Daten sichern: Beim Importieren stehen „Hinzufügen“ und „Ersetzen“ jetzt immer direkt über dem Knopf.

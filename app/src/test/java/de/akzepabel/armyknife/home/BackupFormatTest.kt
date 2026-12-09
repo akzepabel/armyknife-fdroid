@@ -4,7 +4,9 @@ import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.File
 import java.time.Instant
 
 class BackupFormatTest {
@@ -16,8 +18,9 @@ class BackupFormatTest {
                 (if (file to key in setOf("spots" to "spots", "counter" to "counters", "decide" to "lists", "codes" to "history")) "[]"
                 else if (file == "timers" && key == "state") "{\"extras\":[],\"presets\":[]}"
                 else if (file == "home" && key == "hidden") JSONArray()
-                else if (file to key in setOf("spots" to "next", "counter" to "active", "decide" to "list", "decide" to "dice", "decide" to "min", "decide" to "max", "decide" to "finger_count", "decide" to "sides", "timer_ui" to "egg_yolk", "timer_ui" to "egg_grams", "timer_ui" to "egg_from", "torch" to "strobe_hz", "torch" to "auto_off", "ruler" to "scale", "level" to "zx", "level" to "zy", "level" to "ze", "dates" to "amount", "lookup" to "morse_wpm", "lookup" to "paper_group", "lookup" to "cipher_shift", "lookup" to "cipher_rails", "calculator" to "di_basis")) 2
-                else if (file to key in setOf("decide" to "no_repeat", "decide" to "list_no_repeat", "vibration" to "always", "location" to "network", "location" to "address", "location" to "sun_map", "currency" to "enabled", "dates" to "earlier", "dates" to "both_days", "dates" to "saturdays", "dates" to "calendars_open", "calculator" to "angle_degrees", "calculator" to "int_yearly", "money" to "tip_round", "kitchen" to "oven_f", "lookup" to "morse_receive", "firstaid" to "firstaid_voice")) true
+                else if (file to key in BackupFormat.longFields) 3_000_000_000L
+                else if (file to key in BackupFormat.numberFields) 2
+                else if (file to key in BackupFormat.booleanFields) true
                 else "test-$key") as Any
             } }
         }
@@ -31,6 +34,52 @@ class BackupFormatTest {
                     assertEquals(JSONObject(value.toString()).getJSONArray("presets").toString(), JSONObject(actual.toString()).getJSONArray("presets").toString())
                 } else assertEquals(value.toString(), actual?.toString())
             } }
+        }
+    }
+
+    /**
+     * The format's types must match what the stores write: a key written with putInt but declared a
+     * string made every backup that had it unreadable. Looks for put calls with the key as a literal in
+     * the sources that open that preferences file.
+     */
+    @Test fun declaredTypesMatchTheStores() {
+        val sources = File("src").walkTopDown().filter { it.isFile && it.extension == "kt" && "/test/" !in it.path }.map { it.readText() }.toList()
+        assertTrue("no sources found from ${File("").absolutePath}", sources.size > 50)
+        val wrong = BackupFormat.groups.flatMap { group -> group.files.flatMap { (file, keys) ->
+            val stores = sources.filter { "getSharedPreferences(\"$file\"" in it }
+            keys.mapNotNull { key ->
+                val written = stores.flatMap { source -> Regex("""put(Int|Long|Float|Boolean|String|StringSet)\(\s*"${Regex.escape(key)}"""").findAll(source).map { it.groupValues[1] }.toList() }.toSet()
+                val declared = when (file to key) {
+                    in BackupFormat.floatFields -> "Float"
+                    in BackupFormat.longFields -> "Long"
+                    in BackupFormat.numberFields -> "Int"
+                    in BackupFormat.booleanFields -> "Boolean"
+                    else -> "String"
+                }
+                if (written.isEmpty() || written == setOf(declared)) null else "$file.$key: written as $written, declared $declared"
+            }
+        } }
+        assertEquals(emptyList<String>(), wrong)
+    }
+
+    /** Pomodoro and Vortrag timers carry their plan and no name, as the app writes them; such files were refused before. */
+    @Test fun pomodoroAndTalkTimersImport() {
+        val state = JSONObject().put("mainSetMs", 0).put("nextId", 3).put("presets", JSONArray(listOf(60_000)))
+            .put("extras", JSONArray()
+                .put(JSONObject().put("id", 1).put("name", "").put("total", 1_500_000).put("paused", 900_000)
+                    .put("pomo", JSONObject().put("work", 1_500_000).put("break", 300_000).put("long", 900_000).put("rounds", 4).put("phase", "work").put("round", 2)))
+                .put(JSONObject().put("id", 2).put("name", "").put("total", 1_200_000).put("endsAt", 1L)
+                    .put("talk", JSONObject().put("first", 300_000).put("last", 60_000))))
+            .toString()
+        val restored = BackupFormat.parse(BackupFormat.export(mapOf("timers" to mapOf("timers" to mapOf("state" to state))), setOf("timers"), time))
+        val extras = JSONObject(restored.getValue("timers").getValue("timers").getValue("state") as String).getJSONArray("extras")
+        assertEquals(2, extras.getJSONObject(0).getJSONObject("pomo").getInt("round"))
+        assertEquals(60_000, extras.getJSONObject(1).getJSONObject("talk").getInt("last"))
+        listOf<JSONObject.() -> Unit>({ put("phase", "lunch") }, { put("rounds", 1_000_000) }, { put("round", 5) }).forEach { forge ->
+            val bad = JSONObject(state).apply { getJSONArray("extras").getJSONObject(0).getJSONObject("pomo").forge() }.toString()
+            assertThrows(IllegalArgumentException::class.java) {
+                BackupFormat.parse(BackupFormat.export(mapOf("timers" to mapOf("timers" to mapOf("state" to bad))), setOf("timers"), time))
+            }
         }
     }
 

@@ -1,0 +1,3 @@
+New switch in Settings: “Keep the Sun widget’s place current”. With location access “Allow all the time”, “Here” in the Sun widget follows you without opening the app.
+Back up data: backups with Sign, Pomodoro or Talk settings, or with Pomodoro and Talk timers in the list, can be imported again.
+Back up data: when importing, “Add” and “Replace” now always sit right above the button.

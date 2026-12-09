@@ -1599,6 +1599,8 @@
     <string name="emergency_poison_source">In eigenen Worten, nach dem Flyer „Erste Hilfe bei Vergiftungen“ des Giftinformationszentrums Mainz</string>
     <string name="location_address_setting">Adresse automatisch nachschlagen</string>
     <string name="location_address_setting_hint">Notruf und Kompass zeigen unter deiner Position die Anschrift. Dafür gehen die Koordinaten an OpenStreetMap (Nominatim). Ohne Netz bleiben Koordinaten und der nächste Ort.</string>
+    <string name="sun_widget_location_setting">Ort im Sonnen-Widget aktuell halten</string>
+    <string name="sun_widget_location_setting_hint">Damit „Hier“ im Sonnen-Widget mitwandert, auch wenn die App zu ist. Braucht den Standortzugriff „Immer zulassen“. Das Widget nimmt die letzte bekannte Position des Handys.</string>
     <string name="emergency_near">%1$d km %2$s von %3$s</string>
     <string name="emergency_near_at">Bei %1$s</string>
     <string name="emergency_address_lookup">Adresse nachschlagen · online</string>

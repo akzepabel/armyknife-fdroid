@@ -65,6 +65,7 @@ internal class BackupRepository(private val context: Context) {
                 if (replace) BackupFormat.groups.first { group -> file in group.files }.files.getValue(file).forEach(editor::remove)
                 values.forEach { (key, value) -> when {
                     (file to key) in BackupFormat.floatFields -> editor.putFloat(key, (value as Number).toFloat())
+                    (file to key) in BackupFormat.longFields -> editor.putLong(key, (value as Number).toLong())
                     value is Number -> editor.putInt(key, value.toInt())
                     value is String -> editor.putString(key, value)
                     value is Boolean -> editor.putBoolean(key, value)

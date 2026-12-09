@@ -147,6 +147,8 @@ private val parts: List<Part> by lazy {
         } +
         Part(null, R.string.settings_arrange, SearchTarget(SettingsRoutes.TOOLS)) +
         Part(null, R.string.timer_sound, SearchTarget(SettingsRoutes.TIMER_SOUND)) +
+        // the switch is there from Android 10 on
+        listOfNotNull(Part(null, R.string.sun_widget_location_setting, SearchTarget(SettingsRoutes.MAIN)).takeIf { android.os.Build.VERSION.SDK_INT >= 29 }) +
         Part(null, R.string.unicode_font, SearchTarget(SettingsRoutes.UNICODE_FONT)) +
         Part(null, R.string.licences, SearchTarget(SettingsRoutes.LICENCES))
 }

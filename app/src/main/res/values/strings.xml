@@ -1610,6 +1610,8 @@
     <string name="emergency_poison_source">In our own words, after the Mainz poison centre’s flyer “Erste Hilfe bei Vergiftungen”</string>
     <string name="location_address_setting">Look up the address automatically</string>
     <string name="location_address_setting_hint">Emergency and Compass show the street address under your position. For that, the coordinates go to OpenStreetMap (Nominatim). Without a connection you still get coordinates and the nearest town.</string>
+    <string name="sun_widget_location_setting">Keep the Sun widget’s place current</string>
+    <string name="sun_widget_location_setting_hint">So that “Here” in the Sun widget follows you while the app is closed. Needs location access “Allow all the time”. The widget uses the phone’s last known position.</string>
     <string name="emergency_near">%1$d km %2$s of %3$s</string>
     <string name="emergency_near_at">Near %1$s</string>
     <string name="emergency_address_lookup">Look up the address · online</string>

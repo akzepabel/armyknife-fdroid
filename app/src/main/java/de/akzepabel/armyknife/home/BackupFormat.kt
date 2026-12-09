@@ -104,9 +104,11 @@ internal object BackupFormat {
                     require(when {
                         field == ("home" to "hidden") -> value is JSONArray && (0 until value.length()).all { value.get(it) is String }
                         field in booleanFields -> value is Boolean
-                        field in numberFields -> value is Number && value.toDouble().isFinite() &&
-                            (if (field in floatFields) kotlin.math.abs(value.toDouble()) <= Float.MAX_VALUE.toDouble()
-                            else value.toDouble() in Int.MIN_VALUE.toDouble()..Int.MAX_VALUE.toDouble() && value.toDouble() % 1.0 == 0.0)
+                        field in numberFields -> value is Number && value.toDouble().isFinite() && when (field) {
+                            in floatFields -> kotlin.math.abs(value.toDouble()) <= Float.MAX_VALUE.toDouble()
+                            in longFields -> kotlin.math.abs(value.toDouble()) <= 9.0e18 && value.toDouble() % 1.0 == 0.0
+                            else -> value.toDouble() in Int.MIN_VALUE.toDouble()..Int.MAX_VALUE.toDouble() && value.toDouble() % 1.0 == 0.0
+                        }
                         else -> value is String
                     })
                     if (value is String && (file to key) in jsonLists) {
@@ -125,31 +127,44 @@ internal object BackupFormat {
                         }
                     }
                     if (file == "timers" && key == "state") validateTimers(JSONObject(value as String))
+                    if (field == ("timer_ui" to "pomo_rounds")) require((value as Number).toInt() in 1..MAX_POMO_ROUNDS)
                     value
                 }
             }
         }
     }
 
+    private const val MAX_POMO_ROUNDS = 8
     private val jsonLists = setOf("spots" to "spots", "counter" to "counters", "decide" to "lists", "codes" to "history")
-    private val booleanFields = setOf(
+    /**
+     * Each key's type, as its store writes it (putBoolean; putInt, putLong or putFloat); every other key is
+     * a string. A key with the wrong type here makes every file that has it unreadable, so
+     * BackupFormatTest checks these against the stores' put calls.
+     */
+    internal val booleanFields = setOf(
         "decide" to "no_repeat", "decide" to "list_no_repeat", "vibration" to "always",
         "location" to "network", "location" to "address", "location" to "sun_map",
         "currency" to "enabled", "dates" to "earlier", "dates" to "both_days",
         "dates" to "saturdays", "dates" to "calendars_open", "calculator" to "angle_degrees",
         "money" to "tip_round", "kitchen" to "oven_f", "lookup" to "morse_receive",
         "calculator" to "int_yearly",
-        "firstaid" to "firstaid_voice",
+        "firstaid" to "firstaid_voice", "sign" to "scroll",
     )
-    private val numberFields = setOf(
+    /** Number fields written with putFloat, and with putLong (durations in milliseconds). */
+    internal val floatFields = setOf("ruler" to "scale", "level" to "zx", "level" to "zy", "level" to "ze")
+    internal val longFields = setOf(
+        "timer_ui" to "pomo_work", "timer_ui" to "pomo_break", "timer_ui" to "pomo_long",
+        "timer_ui" to "talk_total", "timer_ui" to "talk_first", "timer_ui" to "talk_last",
+    )
+    internal val numberFields = setOf(
         "spots" to "next", "counter" to "active", "decide" to "list", "decide" to "dice",
         "decide" to "min", "decide" to "max", "decide" to "finger_count", "decide" to "sides",
         "timer_ui" to "egg_yolk", "timer_ui" to "egg_grams", "timer_ui" to "egg_from",
         "torch" to "strobe_hz", "torch" to "auto_off", "ruler" to "scale",
         "level" to "zx", "level" to "zy", "level" to "ze", "dates" to "amount",
         "lookup" to "morse_wpm", "lookup" to "paper_group", "lookup" to "cipher_shift", "lookup" to "cipher_rails",
-    )
-    internal val floatFields = setOf("ruler" to "scale", "level" to "zx", "level" to "zy", "level" to "ze")
+        "sign" to "speed", "timer_ui" to "pomo_rounds",
+    ) + floatFields + longFields
 
     private fun portableTimers(raw: String): String = JSONObject(raw).apply {
         remove("main")
@@ -167,9 +182,24 @@ internal object BackupFormat {
         val extras = state.getJSONArray("extras")
         for (i in 0 until extras.length()) {
             val timer = extras.getJSONObject(i)
-            require(timer.fieldNames().all { it in setOf("id", "name", "total", "paused") })
-            require(timer.getLong("id") > 0 && timer.getLong("total") > 0 && timer.getString("name").isNotBlank())
+            require(timer.fieldNames().all { it in setOf("id", "name", "total", "paused", "talk", "pomo") })
+            // Pomodoro and Vortrag timers have no name of their own: the list shows their type or length.
+            require(timer.getLong("id") > 0 && timer.getLong("total") > 0 && timer.get("name") is String)
             require(timer.optLong("paused", -1) >= 0 && !timer.has("endsAt"))
+            // A Vortrag timer's signal times, and a Pomodoro's plan and where it stands (TimerRepository).
+            if (timer.has("talk")) {
+                val talk = timer.getJSONObject("talk")
+                require(talk.fieldNames().all { it in setOf("first", "last") } && talk.fieldNames().all { talk.getLong(it) >= 0 })
+            }
+            if (timer.has("pomo")) {
+                val pomo = timer.getJSONObject("pomo")
+                require(pomo.fieldNames().all { it in setOf("work", "break", "long", "rounds", "phase", "round") })
+                require(listOf("work", "break", "long").all { !pomo.has(it) || pomo.getLong(it) > 0 })
+                // The timer draws a mark per round; the app sets 2 to 8.
+                val rounds = if (pomo.has("rounds")) pomo.getInt("rounds") else 4
+                require(rounds in 1..MAX_POMO_ROUNDS && (!pomo.has("round") || pomo.getInt("round") in 1..rounds))
+                if (pomo.has("phase")) require(pomo.get("phase") in setOf("work", "break", "long"))
+            }
         }
         val presets = state.getJSONArray("presets")
         for (i in 0 until presets.length()) require(presets.getLong(i) > 0)
